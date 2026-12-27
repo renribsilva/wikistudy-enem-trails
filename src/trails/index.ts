@@ -5,7 +5,6 @@ import type {
   LearningTrail,
   LearningModule,
   LearningUnit,
-  LearningActivity,
 } from "../types/index.js";
 
 // ============================================================
@@ -99,24 +98,4 @@ export function getUnitById(
   id: string
 ): LearningUnit | undefined {
   return getUnits().find((unit) => unit.id === id);
-}
-
-// ============================================================
-// ATIVIDADES
-// ============================================================
-
-export function getActivities(): LearningActivity[] {
-  return getUnits().flatMap((unit) => unit.activities);
-}
-
-export function getActivitiesByUnit(
-  unitId: string
-): LearningActivity[] {
-  return getUnitById(unitId)?.activities ?? [];
-}
-
-export function getActivityById(
-  id: string
-): LearningActivity | undefined {
-  return getActivities().find((activity) => activity.id === id);
 }

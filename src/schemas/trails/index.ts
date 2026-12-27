@@ -100,10 +100,6 @@ export const LearningActivitySchema = z.object({
 export const LearningUnitSchema = z.object({
   id: z.string().min(1),
   title: z.string().min(1),
-  description: z.string().min(1),
-  content: z.string(),
-  objectives: z.array(z.string()),
-  activities: z.array(LearningActivitySchema),
 });
 
 // ============================================================
@@ -113,8 +109,6 @@ export const LearningUnitSchema = z.object({
 export const LearningModuleSchema = z.object({
   id: z.string().min(1),
   title: z.string().min(1),
-  description: z.string().min(1),
-  objectives: z.array(z.string()),
   skills: z.array(z.string()),
   units: z.array(LearningUnitSchema),
 });
@@ -126,9 +120,7 @@ export const LearningModuleSchema = z.object({
 export const LearningTrailSchema = z.object({
   id: z.string().min(1),
   title: z.string().min(1),
-  description: z.string().min(1),
   area: z.enum(["LC", "CH", "CN", "MT"]),
-  objectives: z.array(z.string()),
   competencies: z.array(z.number().int().positive()),
   skills: z.array(z.string()),
   modules: z.array(LearningModuleSchema),
