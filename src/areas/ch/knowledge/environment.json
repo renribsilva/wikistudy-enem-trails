@@ -1,0 +1,152 @@
+{
+  "id": "sociedade-natureza-e-sustentabilidade",
+  "title": "Sociedade, natureza e sustentabilidade",
+  "description": "Estudo das relações históricas e geográficas entre sociedade e natureza, considerando a ocupação e transformação dos espaços físicos, o uso dos recursos naturais, os impactos socioambientais e os desafios relacionados à preservação da vida no planeta.",
+  "topics": [
+    {
+      "id": "ocupacao-do-espaco-e-paisagem",
+      "title": "Ocupação do espaço e transformação da paisagem",
+      "subtopics": [
+        "Conceitos de espaço geográfico, paisagem e lugar",
+        "Processos históricos de ocupação dos espaços físicos",
+        "Relações entre sociedade e paisagem",
+        "Transformações naturais e humanas da paisagem",
+        "Ocupação territorial e formação dos espaços urbanos e rurais",
+        "Registros históricos e geográficos da ocupação do espaço"
+      ],
+      "skills": {
+        "direct": [
+          "CH_H26"
+        ],
+        "pedagogical": [
+          "CH_H27"
+        ]
+      }
+    },
+    {
+      "id": "sociedade-e-meio-fisico",
+      "title": "Sociedade e meio físico",
+      "subtopics": [
+        "Interações entre sociedade e natureza",
+        "Condições naturais e organização das sociedades",
+        "Relevo, clima, vegetação e hidrografia na organização do espaço",
+        "Apropriação e transformação dos ambientes naturais",
+        "Relações entre processos históricos e características ambientais",
+        "Impactos das atividades humanas sobre os sistemas naturais"
+      ],
+      "skills": {
+        "direct": [
+          "CH_H27"
+        ],
+        "pedagogical": [
+          "CH_H26"
+        ]
+      }
+    },
+    {
+      "id": "recursos-naturais-e-producao-do-espaco",
+      "title": "Recursos naturais e produção do espaço geográfico",
+      "subtopics": [
+        "Recursos naturais renováveis e não renováveis",
+        "Exploração e utilização dos recursos naturais",
+        "Recursos naturais e atividades econômicas",
+        "Distribuição geográfica dos recursos naturais",
+        "Apropriação dos recursos naturais e relações de poder",
+        "Transformações do espaço geográfico pelas atividades produtivas",
+        "Conflitos relacionados ao acesso e ao controle dos recursos naturais"
+      ],
+      "skills": {
+        "direct": [
+          "CH_H29"
+        ],
+        "pedagogical": [
+          "CH_H27"
+        ]
+      }
+    },
+    {
+      "id": "tecnologia-e-impactos-ambientais",
+      "title": "Tecnologia e impactos socioambientais",
+      "subtopics": [
+        "Desenvolvimento tecnológico e transformação ambiental",
+        "Tecnologias aplicadas à exploração dos recursos naturais",
+        "Impactos ambientais das atividades industriais e agropecuárias",
+        "Tecnologias de produção e consumo de energia",
+        "Poluição e contaminação dos ambientes",
+        "Mudanças ambientais associadas aos processos tecnológicos",
+        "Tecnologias e alternativas para redução dos impactos ambientais"
+      ],
+      "skills": {
+        "direct": [
+          "CH_H28"
+        ],
+        "pedagogical": []
+      }
+    },
+    {
+      "id": "problemas-ambientais-e-degradacao",
+      "title": "Problemas ambientais e degradação",
+      "subtopics": [
+        "Desmatamento e perda da biodiversidade",
+        "Degradação dos solos e desertificação",
+        "Poluição atmosférica, hídrica e do solo",
+        "Mudanças climáticas e aquecimento global",
+        "Crise hídrica e escassez de recursos",
+        "Degradação dos ecossistemas",
+        "Consequências sociais e econômicas dos problemas ambientais"
+      ],
+      "skills": {
+        "direct": [
+          "CH_H30"
+        ],
+        "pedagogical": [
+          "CH_H27",
+          "CH_H28"
+        ]
+      }
+    },
+    {
+      "id": "preservacao-e-conservacao-ambiental",
+      "title": "Preservação e conservação ambiental",
+      "subtopics": [
+        "Preservação e conservação dos ambientes naturais",
+        "Unidades de conservação e áreas protegidas",
+        "Proteção da biodiversidade",
+        "Recuperação de áreas degradadas",
+        "Legislação e políticas ambientais",
+        "Desenvolvimento sustentável",
+        "Conflitos entre conservação ambiental e atividades econômicas"
+      ],
+      "skills": {
+        "direct": [
+          "CH_H30"
+        ],
+        "pedagogical": [
+          "CH_H29"
+        ]
+      }
+    },
+    {
+      "id": "sustentabilidade-e-responsabilidade-socioambiental",
+      "title": "Sustentabilidade e responsabilidade socioambiental",
+      "subtopics": [
+        "Conceitos e dimensões da sustentabilidade",
+        "Consumo consciente e padrões de consumo",
+        "Produção sustentável e economia circular",
+        "Justiça ambiental e desigualdades socioambientais",
+        "Responsabilidade socioambiental de governos, empresas e cidadãos",
+        "Acordos internacionais e governança ambiental",
+        "Desafios para a preservação da vida em escala local e global"
+      ],
+      "skills": {
+        "direct": [
+          "CH_H30"
+        ],
+        "pedagogical": [
+          "CH_H27",
+          "CH_H28"
+        ]
+      }
+    }
+  ]
+}

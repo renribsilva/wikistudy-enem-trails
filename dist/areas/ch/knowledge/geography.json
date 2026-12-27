@@ -1,0 +1,126 @@
+{
+    "id": "espaco-geografico-e-poder",
+    "title": "Espaço geográfico, território e poder",
+    "description": "Estudo da organização e transformação do espaço geográfico, das relações de poder entre territórios e nações, dos fluxos populacionais e das formas de organização política, econômica e social em diferentes escalas.",
+    "topics": [
+        {
+            "id": "representacoes-do-espaco-geografico",
+            "title": "Representações do espaço geográfico",
+            "subtopics": [
+                "Representações cartográficas e seus elementos",
+                "Mapas, plantas, cartas e croquis",
+                "Escala cartográfica e escala geográfica",
+                "Coordenadas geográficas e orientação espacial",
+                "Gráficos, tabelas e outras representações de fenômenos geográficos",
+                "Interpretação de mapas temáticos e dados espaciais"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H6"
+                ],
+                "pedagogical": []
+            }
+        },
+        {
+            "id": "territorio-e-relacoes-de-poder",
+            "title": "Território e relações de poder",
+            "subtopics": [
+                "Território, territorialidade e fronteiras",
+                "Estado, soberania e controle territorial",
+                "Relações geopolíticas entre nações",
+                "Conflitos territoriais e disputas por recursos",
+                "Colonialismo, imperialismo e neocolonialismo",
+                "Organização geopolítica mundial",
+                "Blocos econômicos e organizações internacionais"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H7"
+                ],
+                "pedagogical": [
+                    "CH_H9"
+                ]
+            }
+        },
+        {
+            "id": "populacao-e-fluxos-migratorios",
+            "title": "População e fluxos migratórios",
+            "subtopics": [
+                "Dinâmica demográfica e distribuição populacional",
+                "Migrações internas e internacionais",
+                "Migrações voluntárias e forçadas",
+                "Refugiados e deslocamentos populacionais",
+                "Políticas migratórias e controle de fronteiras",
+                "Fluxos populacionais e desigualdades socioeconômicas",
+                "Urbanização e mobilidade populacional"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H8"
+                ],
+                "pedagogical": []
+            }
+        },
+        {
+            "id": "organizacao-politica-e-economica",
+            "title": "Organização política e econômica do espaço",
+            "subtopics": [
+                "Formas de organização do Estado e do governo",
+                "Sistemas políticos e relações internacionais",
+                "Organização econômica em escala local, regional e mundial",
+                "Capitalismo e suas transformações espaciais",
+                "Globalização e integração econômica",
+                "Desigualdades regionais e desenvolvimento",
+                "Redes de circulação e integração territorial"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H9"
+                ],
+                "pedagogical": [
+                    "CH_H7"
+                ]
+            }
+        },
+        {
+            "id": "movimentos-sociais-e-transformacao-territorial",
+            "title": "Movimentos sociais e transformação territorial",
+            "subtopics": [
+                "Conceitos e formas de organização dos movimentos sociais",
+                "Movimentos sociais urbanos e rurais",
+                "Lutas por terra, moradia e território",
+                "Movimentos indígenas e quilombolas",
+                "Participação coletiva e mobilização social",
+                "Movimentos sociais e políticas públicas",
+                "Transformações da realidade socioespacial pela ação coletiva"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H10"
+                ],
+                "pedagogical": []
+            }
+        },
+        {
+            "id": "estado-e-problemas-socioeconomicos",
+            "title": "Estado e enfrentamento de problemas socioeconômicos",
+            "subtopics": [
+                "Papel do Estado na organização do território",
+                "Políticas públicas e desigualdades sociais",
+                "Intervenção estatal nos fluxos populacionais",
+                "Problemas socioeconômicos e planejamento territorial",
+                "Desenvolvimento regional e políticas de integração",
+                "Conflitos sociais relacionados à distribuição de recursos e oportunidades"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H8"
+                ],
+                "pedagogical": [
+                    "CH_H9",
+                    "CH_H10"
+                ]
+            }
+        }
+    ]
+}

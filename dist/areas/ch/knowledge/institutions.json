@@ -1,0 +1,145 @@
+{
+    "id": "instituicoes-e-movimentos-sociais",
+    "title": "Instituições, conflitos e movimentos sociais",
+    "description": "Estudo da formação e atuação das instituições sociais, políticas e econômicas, das relações de poder e dos conflitos entre grupos sociais, considerando os processos históricos, as disputas por direitos e as transformações das sociedades.",
+    "topics": [
+        {
+            "id": "grupos-sociais-e-registros-historicos",
+            "title": "Grupos sociais e registros históricos",
+            "subtopics": [
+                "Grupos sociais e formas de organização coletiva",
+                "Registros históricos das práticas sociais",
+                "Cotidiano, costumes e relações sociais em diferentes períodos",
+                "Organização das sociedades ao longo da história",
+                "Fontes históricas e identificação de práticas de grupos sociais",
+                "Transformações nas relações entre grupos e classes sociais"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H11"
+                ],
+                "pedagogical": []
+            }
+        },
+        {
+            "id": "instituicoes-sociais-politicas-e-economicas",
+            "title": "Instituições sociais, políticas e econômicas",
+            "subtopics": [
+                "Origem e formação histórica das instituições",
+                "Família, escola e outras instituições sociais",
+                "Estado e instituições políticas",
+                "Instituições econômicas e organização da sociedade",
+                "Poder, autoridade e legitimidade institucional",
+                "Instituições e reprodução das relações sociais",
+                "Transformações institucionais em diferentes contextos históricos"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H11"
+                ],
+                "pedagogical": [
+                    "CH_H14"
+                ]
+            }
+        },
+        {
+            "id": "justica-e-organizacao-social",
+            "title": "Justiça e organização das sociedades",
+            "subtopics": [
+                "Justiça como instituição social",
+                "Direito, leis e normas sociais",
+                "Formação histórica dos sistemas jurídicos",
+                "Justiça, poder e organização política",
+                "Acesso à justiça e desigualdades sociais",
+                "Instituições jurídicas e garantia de direitos",
+                "Conflitos sociais e atuação das instituições de justiça"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H12"
+                ],
+                "pedagogical": []
+            }
+        },
+        {
+            "id": "poder-e-conflitos-sociais",
+            "title": "Poder e conflitos sociais",
+            "subtopics": [
+                "Relações de poder entre grupos sociais",
+                "Conflitos políticos, econômicos e culturais",
+                "Disputas por direitos, recursos e reconhecimento",
+                "Dominação, resistência e contestação social",
+                "Revoluções e rupturas na organização das sociedades",
+                "Conflitos sociais em diferentes contextos históricos",
+                "Transformações nas estruturas de poder"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H13",
+                    "CH_H15"
+                ],
+                "pedagogical": []
+            }
+        },
+        {
+            "id": "movimentos-sociais-e-lutas-politicas",
+            "title": "Movimentos sociais e lutas políticas",
+            "subtopics": [
+                "Formação e organização dos movimentos sociais",
+                "Movimentos trabalhistas e sindicais",
+                "Movimentos por direitos civis e políticos",
+                "Movimentos feministas e de igualdade de gênero",
+                "Movimentos antirracistas",
+                "Movimentos indígenas e quilombolas",
+                "Participação popular e disputas pelo poder",
+                "Movimentos sociais e transformações institucionais"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H13"
+                ],
+                "pedagogical": [
+                    "CH_H15"
+                ]
+            }
+        },
+        {
+            "id": "interpretacoes-e-perspectivas-sobre-instituicoes",
+            "title": "Interpretações e perspectivas sobre as instituições",
+            "subtopics": [
+                "Diferentes interpretações sobre instituições sociais e políticas",
+                "Análise comparativa de textos históricos e sociológicos",
+                "Perspectivas sobre conflitos e transformações institucionais",
+                "Ideologias e interpretações das relações de poder",
+                "Contextualização de argumentos sobre processos histórico-geográficos"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H14"
+                ],
+                "pedagogical": []
+            }
+        },
+        {
+            "id": "analise-critica-dos-conflitos",
+            "title": "Análise crítica dos conflitos sociais",
+            "subtopics": [
+                "Conflitos culturais e identitários",
+                "Conflitos sociais e desigualdades",
+                "Conflitos políticos e disputas institucionais",
+                "Conflitos econômicos e relações de trabalho",
+                "Conflitos ambientais e territoriais",
+                "Causas, agentes e consequências dos conflitos",
+                "Avaliação crítica de processos de disputa e transformação social"
+            ],
+            "skills": {
+                "direct": [
+                    "CH_H15"
+                ],
+                "pedagogical": [
+                    "CH_H14"
+                ]
+            }
+        }
+    ]
+}

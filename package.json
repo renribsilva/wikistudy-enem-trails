@@ -1,0 +1,37 @@
+{
+  "name": "wikistudy-enem-trails",
+  "version": "1.0.0",
+  "description": "Trilhas de estudo baseadas na Matriz de Referência do ENEM, organizadas por áreas do conhecimento, competências e habilidades.",
+  "keywords": [
+    "wikistudy",
+    "enem",
+    "trilhas",
+    "estudos",
+    "educação",
+    "matriz-enem",
+    "competências",
+    "habilidades"
+  ],
+  "license": "GPL-2.0",
+  "author": "Renato Ribeiro",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "validate": "npm run build && node dist/validate.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}
