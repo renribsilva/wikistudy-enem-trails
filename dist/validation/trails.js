@@ -60,21 +60,10 @@ export function validateLearningTrail(trail) {
     // ==========================================================
     validateSkills(validatedTrail.skills, `Trilha "${validatedTrail.id}"`);
     // ==========================================================
-    // MÓDULOS, UNIDADES E ATIVIDADES
+    // MÓDULOS
     // ==========================================================
     for (const module of validatedTrail.modules) {
         validateSkills(module.skills, `Módulo "${module.id}"`);
-        for (const unit of module.units) {
-            for (const activity of unit.activities) {
-                validateSkills(activity.skills, `Atividade "${activity.id}"`);
-                // ====================================================
-                // QUESTÕES
-                // ====================================================
-                for (const question of activity.questions ?? []) {
-                    validateSkills(question.skills, `Questão "${question.id}"`);
-                }
-            }
-        }
     }
     // ==========================================================
     // RESULTADO

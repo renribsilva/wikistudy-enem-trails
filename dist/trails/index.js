@@ -51,16 +51,4 @@ export function getUnitsByModule(moduleId) {
 export function getUnitById(id) {
     return getUnits().find((unit) => unit.id === id);
 }
-// ============================================================
-// ATIVIDADES
-// ============================================================
-export function getActivities() {
-    return getUnits().flatMap((unit) => unit.activities);
-}
-export function getActivitiesByUnit(unitId) {
-    return getUnitById(unitId)?.activities ?? [];
-}
-export function getActivityById(id) {
-    return getActivities().find((activity) => activity.id === id);
-}
 //# sourceMappingURL=index.js.map
