@@ -1,8 +1,4 @@
 export {
-  validateKnowledgeCategory,
-} from "./knowledge.js";
-
-export {
   validateEnemMatrix,
 } from "./matrix.js";
 

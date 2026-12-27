@@ -36,6 +36,9 @@ export function getModulesByTrail(trailId) {
 export function getModuleById(id) {
     return getModules().find((module) => module.id === id);
 }
+export function getModuleBySkill(skillCode) {
+    return getModules().find((module) => module.skills.includes(skillCode));
+}
 // ============================================================
 // UNIDADES
 // ============================================================

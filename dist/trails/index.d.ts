@@ -8,6 +8,7 @@ export declare function getTrailsBySkill(skillCode: string): LearningTrail[];
 export declare function getModules(): LearningModule[];
 export declare function getModulesByTrail(trailId: string): LearningModule[];
 export declare function getModuleById(id: string): LearningModule | undefined;
+export declare function getModuleBySkill(skillCode: string): LearningModule | undefined;
 export declare function getUnits(): LearningUnit[];
 export declare function getUnitsByModule(moduleId: string): LearningUnit[];
 export declare function getUnitById(id: string): LearningUnit | undefined;

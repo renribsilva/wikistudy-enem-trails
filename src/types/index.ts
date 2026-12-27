@@ -1,8 +1,3 @@
-import type {
-  EnemMatrix,
-  LearningTrail,
-} from "../schemas/index.js";
-
 // ============================================================
 // MATRIZ DE REFERÊNCIA DO ENEM
 // ============================================================
@@ -32,27 +27,4 @@ export type {
   LearningEvaluation,
   LearningActivityType,
   LearningActivity,
-} from "../schemas/index.js";
-
-// ============================================================
-// PACOTE
-// ============================================================
-
-export interface EnemTrailsPackage {
-  id: string;
-  name: string;
-  description: string;
-  version: string;
-  matrix: EnemMatrix;
-  trails: LearningTrail[];
-}
-
-// ============================================================
-// OBJETOS DE CONHECIMENTO
-// ============================================================
-
-export type {
-  KnowledgeSkillRelations,
-  KnowledgeTopic,
-  KnowledgeCategory,
 } from "../schemas/index.js";

@@ -9,5 +9,4 @@ export interface EnemTrailsPackage {
     matrix: EnemMatrix;
     trails: LearningTrail[];
 }
-export type { KnowledgeSkillRelations, KnowledgeTopic, KnowledgeCategory, } from "../schemas/index.js";
 //# sourceMappingURL=index.d.ts.map

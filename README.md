@@ -2,7 +2,18 @@
 
 Biblioteca TypeScript para organização de trilhas de aprendizagem baseadas na Matriz de Referência do Exame Nacional do Ensino Médio (ENEM).
 
-O pacote disponibiliza estruturas e funções para consultar áreas do conhecimento, competências, habilidades, conhecimentos e percursos de aprendizagem organizados em trilhas, módulos, unidades e atividades.
+O pacote disponibiliza estruturas e funções para consultar áreas do conhecimento, competências, habilidades e percursos de aprendizagem organizados em trilhas, módulos, unidades e atividades.
+
+## Cobertura atual
+
+| Área | Matriz | Trilhas |
+|---|---|---|
+| Linguagens (`LC`) | 9 competências, 30 habilidades | 30 habilidades |
+| Ciências Humanas (`CH`) | 6 competências, 30 habilidades | ainda não há |
+| Ciências da Natureza (`CN`) | 8 competências, 30 habilidades | ainda não há |
+| Matemática (`MT`) | 7 competências, 30 habilidades | ainda não há |
+
+As 30 habilidades de Linguagens têm o mesmo formato: um módulo por habilidade, com tópicos em ordem de progressão. As trilhas não incluem conteúdo: em todas as unidades, `content` é uma string vazia e `activities` é uma lista vazia.
 
 ## Instalação
 
@@ -37,6 +48,7 @@ import {
   getModules,
   getModulesByTrail,
   getModuleById,
+  getModuleBySkill,
 
   // Unidades
   getUnits,
@@ -48,14 +60,6 @@ import {
   getActivitiesByUnit,
   getActivityById,
 
-  // Conhecimentos — Linguagens
-  linguagensKnowledge,
-  linguagensGrammar,
-  getKnowledgeCategories,
-  getKnowledgeTopics,
-  getKnowledgeTopicById,
-  getKnowledgeTopicsBySkill,
-  getKnowledgeSkills,
 } from "wikistudy-enem-trails";
 ```
 
@@ -76,8 +80,6 @@ import type {
 
   EnemTrailsPackage,
 
-  KnowledgeCategory,
-  KnowledgeTopic,
 } from "wikistudy-enem-trails";
 ```
 
@@ -128,7 +130,7 @@ const linguagens = getArea("LC");
 
 ### `getCompetencies(areaCode)`
 
-Retorna os números das competências identificadas nas habilidades de uma área.
+Retorna as competências de uma área (código, número e descrição).
 
 ```ts
 import { getCompetencies } from "wikistudy-enem-trails";
@@ -183,6 +185,22 @@ Cada trilha possui:
 - Habilidades relacionadas;
 - Módulos de aprendizagem.
 
+### Trilhas disponíveis
+
+Há uma trilha por competência de Linguagens. Cada módulo corresponde a uma habilidade, e suas unidades são apresentadas em ordem de progressão.
+
+| Identificador | Título | Habilidades |
+|---|---|---|
+| `lc-c1-trilha` | Linguagens e sistemas de comunicação | H1 a H4 |
+| `lc-c2-trilha` | Língua estrangeira moderna | H5 a H8 |
+| `lc-c3-trilha` | Linguagem corporal | H9 a H11 |
+| `lc-c4-trilha` | Arte e diversidade cultural | H12 a H14 |
+| `lc-c5-trilha` | Texto literário | H15 a H17 |
+| `lc-c6-trilha` | Organização do texto | H18 a H20 |
+| `lc-c7-trilha` | Argumentação e persuasão | H21 a H24 |
+| `lc-c8-trilha` | Variação linguística | H25 a H27 |
+| `lc-c9-trilha` | Tecnologias da comunicação e informação | H28 a H30 |
+
 ### `getTrails()`
 
 Retorna todas as trilhas cadastradas.
@@ -201,7 +219,7 @@ Localiza uma trilha pelo identificador.
 import { getTrailById } from "wikistudy-enem-trails";
 
 const trail = getTrailById(
-  "linguagens-e-sistemas-de-comunicacao"
+  "lc-c1-trilha"
 );
 ```
 
@@ -268,7 +286,7 @@ Retorna os módulos de uma trilha.
 import { getModulesByTrail } from "wikistudy-enem-trails";
 
 const modules = getModulesByTrail(
-  "linguagens-e-sistemas-de-comunicacao"
+  "lc-c1-trilha"
 );
 ```
 
@@ -280,8 +298,20 @@ Localiza um módulo pelo identificador.
 import { getModuleById } from "wikistudy-enem-trails";
 
 const module = getModuleById(
-  "linguagens-e-sistemas-de-comunicacao"
+  "lc-h1-modulo"
 );
+```
+
+### `getModuleBySkill(skillCode)`
+
+Retorna o módulo de uma habilidade, com seus tópicos em ordem. Retorna `undefined` quando a habilidade não tem módulo.
+
+```ts
+import { getModuleBySkill } from "wikistudy-enem-trails";
+
+const module = getModuleBySkill("LC_H6");
+
+module?.units.forEach((unit) => console.log(unit.title));
 ```
 
 ---
@@ -317,7 +347,7 @@ Retorna as unidades de um módulo.
 import { getUnitsByModule } from "wikistudy-enem-trails";
 
 const units = getUnitsByModule(
-  "linguagens-e-sistemas-de-comunicacao"
+  "lc-h1-modulo"
 );
 ```
 
@@ -329,13 +359,15 @@ Localiza uma unidade pelo identificador.
 import { getUnitById } from "wikistudy-enem-trails";
 
 const unit = getUnitById(
-  "linguagens-e-suas-manifestacoes"
+  "lc-h1-t1"
 );
 ```
 
 ---
 
 ## 5. Atividades de aprendizagem
+
+> Nenhuma trilha inclui atividades. Por isso, `getActivities()` e `getActivitiesByUnit()` retornam listas vazias, e `getActivityById()` retorna `undefined`.
 
 As atividades representam as experiências de aprendizagem propostas dentro das unidades.
 
@@ -376,7 +408,7 @@ Retorna as atividades de uma unidade.
 import { getActivitiesByUnit } from "wikistudy-enem-trails";
 
 const activities = getActivitiesByUnit(
-  "linguagens-e-suas-manifestacoes"
+  "lc-h1-t1"
 );
 ```
 
@@ -388,91 +420,21 @@ Localiza uma atividade pelo identificador.
 import { getActivityById } from "wikistudy-enem-trails";
 
 const activity = getActivityById(
-  "introducao-ao-conceito-de-linguagem"
+  "id-da-atividade"
 );
 ```
 
 ---
 
-## 6. Conhecimentos — Linguagens
+## 6. Validação
 
-A biblioteca disponibiliza conteúdos organizados por categorias e tópicos de conhecimento.
+| Função | O que valida |
+|---|---|
+| `validateAllData()` | Os dados do pacote. |
+| `validateEnemMatrix(matrix)` | A matriz. |
+| `validateLearningTrail(trail)` | Uma trilha e as habilidades que ela referencia. |
 
-Esses conteúdos podem ser associados às habilidades da Matriz de Referência, estabelecendo relações pedagógicas entre o que é estudado e as habilidades que se pretende desenvolver.
-
-### `linguagensKnowledge`
-
-Objeto que reúne as categorias de conhecimento cadastradas para Linguagens.
-
-```ts
-import { linguagensKnowledge } from "wikistudy-enem-trails";
-
-console.log(linguagensKnowledge);
-```
-
-### `linguagensGrammar`
-
-Acessa diretamente a categoria de Gramática e Conhecimentos Linguísticos.
-
-```ts
-import { linguagensGrammar } from "wikistudy-enem-trails";
-
-console.log(linguagensGrammar);
-```
-
-### `getKnowledgeCategories()`
-
-Retorna todas as categorias de conhecimento cadastradas.
-
-```ts
-import { getKnowledgeCategories } from "wikistudy-enem-trails";
-
-const categories = getKnowledgeCategories();
-```
-
-### `getKnowledgeTopics()`
-
-Retorna todos os tópicos de conhecimento.
-
-```ts
-import { getKnowledgeTopics } from "wikistudy-enem-trails";
-
-const topics = getKnowledgeTopics();
-```
-
-### `getKnowledgeTopicById(id)`
-
-Localiza um tópico pelo identificador.
-
-```ts
-import { getKnowledgeTopicById } from "wikistudy-enem-trails";
-
-const topic = getKnowledgeTopicById(
-  "variacao_linguistica"
-);
-```
-
-### `getKnowledgeTopicsBySkill(skillCode)`
-
-Retorna os tópicos associados a determinada habilidade.
-
-```ts
-import { getKnowledgeTopicsBySkill } from "wikistudy-enem-trails";
-
-const topics = getKnowledgeTopicsBySkill("LC_H25");
-```
-
-### `getKnowledgeSkills(topicId)`
-
-Retorna as habilidades associadas a determinado tópico.
-
-```ts
-import { getKnowledgeSkills } from "wikistudy-enem-trails";
-
-const skills = getKnowledgeSkills(
-  "variacao_linguistica"
-);
-```
+As funções lançam um erro quando encontram inconsistências. A validação confere estrutura e referências, não a qualidade do conteúdo.
 
 ---
 
@@ -498,12 +460,6 @@ const skills = getKnowledgeSkills(
 | `LearningActivityType` | Tipos de atividades disponíveis. |
 | `EnemTrailsPackage` | Estrutura de um pacote de trilhas. |
 
-## Conhecimentos
-
-| Tipo | Descrição |
-|---|---|
-| `KnowledgeCategory` | Estrutura de uma categoria de conhecimento. |
-| `KnowledgeTopic` | Estrutura de um tópico de conhecimento. |
 
 ---
 
@@ -517,7 +473,7 @@ import {
 } from "wikistudy-enem-trails";
 
 const trail = getTrailById(
-  "linguagens-e-sistemas-de-comunicacao"
+  "lc-c1-trilha"
 );
 
 if (trail) {
@@ -547,39 +503,18 @@ if (trail) {
 
 ```text
 src/
-├── areas/
-│   └── lc/
-│       └── knowledge/
-│           ├── grammar.json
-│           └── index.ts
 ├── constants/
-│   └── index.ts
-├── matrix/
-│   ├── areas/
-│   │   └── index.ts
-│   ├── competencies/
-│   │   └── index.ts
-│   ├── skills/
-│   │   └── index.ts
-│   ├── data.json
-│   ├── data.ts
-│   └── index.ts
+├── matrix/                  # Matriz de Referência
+├── schemas/                 # esquemas Zod
 ├── trails/
-│   ├── activities/
-│   │   └── lc/
-│   │       └── index.ts
-│   ├── data/
-│   │   └── lc/
-│   │       └── index.ts
-│   ├── modules/
-│   │   └── lc/
-│   │       └── index.ts
-│   ├── units/
-│   │   └── lc/
-│   │       └── index.ts
+│   ├── activities/lc/       # atividades (não ligadas às trilhas)
+│   ├── data/lc/             # trilhas
+│   ├── modules/lc/          # módulos, um por habilidade
+│   ├── units/lc/            # unidades (tópicos)
 │   └── index.ts
 ├── types/
-│   └── index.ts
+├── validation/
+├── validate.ts
 └── index.ts
 ```
 
@@ -609,6 +544,12 @@ Compile o projeto:
 
 ```bash
 npm run build
+```
+
+Para compilar e validar os dados:
+
+```bash
+npm run validate
 ```
 
 Os arquivos JavaScript e as declarações de tipos são gerados no diretório `dist/`.

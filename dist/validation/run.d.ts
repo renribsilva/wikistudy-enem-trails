@@ -3,8 +3,7 @@
  *
  * Ordem de execução:
  * 1. Matriz do ENEM;
- * 2. Objetos de conhecimento;
- * 3. Trilhas de aprendizagem.
+ * 2. Trilhas de aprendizagem.
  *
  * Lança um erro caso alguma validação falhe.
  */

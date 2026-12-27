@@ -75,6 +75,12 @@ export function getModuleById(
   return getModules().find((module) => module.id === id);
 }
 
+export function getModuleBySkill(
+  skillCode: string
+): LearningModule | undefined {
+  return getModules().find((module) => module.skills.includes(skillCode));
+}
+
 // ============================================================
 // UNIDADES
 // ============================================================

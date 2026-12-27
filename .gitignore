@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+
+# Logs
+npm-debug.log*
+*.log
+
+# Ambiente
+.env
+.env.*
+!.env.example
+
+# Pacote gerado pelo npm pack
+*.tgz
+
+# Cache do TypeScript
+*.tsbuildinfo
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
