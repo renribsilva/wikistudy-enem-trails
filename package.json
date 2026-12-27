@@ -1,16 +1,17 @@
 {
   "name": "wikistudy-enem-trails",
   "version": "1.0.0",
-  "description": "Trilhas de estudo baseadas na Matriz de Referência do ENEM, organizadas por áreas do conhecimento, competências e habilidades.",
+  "description": "Matriz de Referência do ENEM e sugestões de trilhas de aprendizagem para orientar o desenvolvimento de competências e habilidades.",
   "keywords": [
     "wikistudy",
     "enem",
-    "trilhas",
-    "estudos",
+    "trilhas-de-aprendizagem",
+    "quickstart",
     "educação",
-    "matriz-enem",
-    "competências",
-    "habilidades"
+    "matriz-de-referencia",
+    "competencias",
+    "habilidades",
+    "áreas-do-conhecimento"
   ],
   "license": "GPL-2.0",
   "author": "Renato Ribeiro",

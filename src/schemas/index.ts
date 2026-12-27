@@ -23,30 +23,14 @@ export type {
 // ============================================================
 
 export {
-  LearningMaterialTypeSchema,
-  LearningMaterialSchema,
-  LearningQuestionTypeSchema,
-  LearningQuestionOptionSchema,
-  LearningQuestionSchema,
-  LearningEvaluationCriterionSchema,
-  LearningEvaluationSchema,
-  LearningActivityTypeSchema,
-  LearningActivitySchema,
+  LearningTopicSchema,
   LearningUnitSchema,
   LearningModuleSchema,
   LearningTrailSchema,
 } from "./trails/index.js";
 
 export type {
-  LearningMaterialType,
-  LearningMaterial,
-  LearningQuestionType,
-  LearningQuestionOption,
-  LearningQuestion,
-  LearningEvaluationCriterion,
-  LearningEvaluation,
-  LearningActivityType,
-  LearningActivity,
+  LearningTopic,
   LearningUnit,
   LearningModule,
   LearningTrail,

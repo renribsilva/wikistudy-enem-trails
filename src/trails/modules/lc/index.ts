@@ -40,25 +40,25 @@ import {
 export const linguagensC1Modules: LearningModule[] = [
   {
     id: "lc-h1-modulo",
-    title: "Linguagens e recursos expressivos",
+    title: "Linguagens, sistemas simbólicos e recursos expressivos",
     skills: ["LC_H1"],
     units: linguagensH1Units,
   },
   {
     id: "lc-h2-modulo",
-    title: "Linguagens e problemas sociais",
+    title: "Linguagens e intervenção social",
     skills: ["LC_H2"],
     units: linguagensH2Units,
   },
   {
     id: "lc-h3-modulo",
-    title: "Informação e função social",
+    title: "Gêneros, informação e sistemas de comunicação",
     skills: ["LC_H3"],
     units: linguagensH3Units,
   },
   {
     id: "lc-h4-modulo",
-    title: "Usos sociais e posicionamento crítico",
+    title: "Usos sociais, ideologia e crítica dos sistemas de comunicação",
     skills: ["LC_H4"],
     units: linguagensH4Units,
   },
@@ -71,25 +71,25 @@ export const linguagensC1Modules: LearningModule[] = [
 export const linguagensC2Modules: LearningModule[] = [
   {
     id: "lc-h5-modulo",
-    title: "Vocabulário e tema",
+    title: "Vocabulário e construção de sentidos em língua estrangeira",
     skills: ["LC_H5"],
     units: linguagensH5Units,
   },
   {
     id: "lc-h6-modulo",
-    title: "Língua estrangeira como acesso",
+    title: "Leitura e compreensão de textos em língua estrangeira",
     skills: ["LC_H6"],
     units: linguagensH6Units,
   },
   {
     id: "lc-h7-modulo",
-    title: "Estrutura, função e uso social",
+    title: "Gêneros discursivos e funções comunicativas em língua estrangeira",
     skills: ["LC_H7"],
     units: linguagensH7Units,
   },
   {
     id: "lc-h8-modulo",
-    title: "Diversidade cultural e linguística",
+    title: "Língua estrangeira, diversidade e interculturalidade",
     skills: ["LC_H8"],
     units: linguagensH8Units,
   },
@@ -102,19 +102,19 @@ export const linguagensC2Modules: LearningModule[] = [
 export const linguagensC3Modules: LearningModule[] = [
   {
     id: "lc-h9-modulo",
-    title: "Movimento e grupos sociais",
+    title: "Cultura corporal, práticas e identidades sociais",
     skills: ["LC_H9"],
     units: linguagensH9Units,
   },
   {
     id: "lc-h10-modulo",
-    title: "Hábitos corporais",
+    title: "Corpo, movimento, saúde e qualidade de vida",
     skills: ["LC_H10"],
     units: linguagensH10Units,
   },
   {
     id: "lc-h11-modulo",
-    title: "Interação social, limites e adaptação",
+    title: "Linguagem corporal, diferenças e inclusão",
     skills: ["LC_H11"],
     units: linguagensH11Units,
   },
@@ -127,19 +127,19 @@ export const linguagensC3Modules: LearningModule[] = [
 export const linguagensC4Modules: LearningModule[] = [
   {
     id: "lc-h12-modulo",
-    title: "Funções da arte",
+    title: "Arte, criação e funções socioculturais",
     skills: ["LC_H12"],
     units: linguagensH12Units,
   },
   {
     id: "lc-h13-modulo",
-    title: "Arte, culturas e padrões",
+    title: "Linguagens artísticas, estética e diversidade cultural",
     skills: ["LC_H13"],
     units: linguagensH13Units,
   },
   {
     id: "lc-h14-modulo",
-    title: "Diversidade artística",
+    title: "Matrizes estéticas, patrimônio e diversidade cultural",
     skills: ["LC_H14"],
     units: linguagensH14Units,
   },
@@ -152,19 +152,19 @@ export const linguagensC4Modules: LearningModule[] = [
 export const linguagensC5Modules: LearningModule[] = [
   {
     id: "lc-h15-modulo",
-    title: "Literatura e contexto",
+    title: "Literatura, história e contexto sociocultural",
     skills: ["LC_H15"],
     units: linguagensH15Units,
   },
   {
     id: "lc-h16-modulo",
-    title: "Construção do texto literário",
+    title: "Gêneros literários e procedimentos de construção textual",
     skills: ["LC_H16"],
     units: linguagensH16Units,
   },
   {
     id: "lc-h17-modulo",
-    title: "Patrimônio literário nacional",
+    title: "Literatura, identidade e patrimônio cultural",
     skills: ["LC_H17"],
     units: linguagensH17Units,
   },
@@ -177,19 +177,19 @@ export const linguagensC5Modules: LearningModule[] = [
 export const linguagensC6Modules: LearningModule[] = [
   {
     id: "lc-h18-modulo",
-    title: "Progressão e estrutura textual",
+    title: "Gêneros discursivos, organização e progressão textual",
     skills: ["LC_H18"],
     units: linguagensH18Units,
   },
   {
     id: "lc-h19-modulo",
-    title: "Funções da linguagem",
+    title: "Comunicação, interlocução e funções da linguagem",
     skills: ["LC_H19"],
     units: linguagensH19Units,
   },
   {
     id: "lc-h20-modulo",
-    title: "Patrimônio linguístico",
+    title: "Língua portuguesa, história e patrimônio linguístico",
     skills: ["LC_H20"],
     units: linguagensH20Units,
   },
@@ -202,25 +202,25 @@ export const linguagensC6Modules: LearningModule[] = [
 export const linguagensC7Modules: LearningModule[] = [
   {
     id: "lc-h21-modulo",
-    title: "Recursos para mudar comportamentos",
+    title: "Publicidade, propaganda e recursos persuasivos",
     skills: ["LC_H21"],
     units: linguagensH21Units,
   },
   {
     id: "lc-h22-modulo",
-    title: "Relação entre textos",
+    title: "Intertextualidade, opiniões e pontos de vista",
     skills: ["LC_H22"],
     units: linguagensH22Units,
   },
   {
     id: "lc-h23-modulo",
-    title: "Objetivo e público-alvo",
+    title: "Argumentação, implícitos e intencionalidade discursiva",
     skills: ["LC_H23"],
     units: linguagensH23Units,
   },
   {
     id: "lc-h24-modulo",
-    title: "Estratégias de convencimento",
+    title: "Persuasão, estratégias argumentativas e convencimento",
     skills: ["LC_H24"],
     units: linguagensH24Units,
   },
@@ -233,19 +233,19 @@ export const linguagensC7Modules: LearningModule[] = [
 export const linguagensC8Modules: LearningModule[] = [
   {
     id: "lc-h25-modulo",
-    title: "Marcas das variedades",
+    title: "Variação linguística e diversidade sociocultural",
     skills: ["LC_H25"],
     units: linguagensH25Units,
   },
   {
     id: "lc-h26-modulo",
-    title: "Variedade e situação de uso",
+    title: "Adequação linguística e contextos de comunicação",
     skills: ["LC_H26"],
     units: linguagensH26Units,
   },
   {
     id: "lc-h27-modulo",
-    title: "Norma-padrão",
+    title: "Norma-padrão e recursos gramaticais",
     skills: ["LC_H27"],
     units: linguagensH27Units,
   },
@@ -258,19 +258,19 @@ export const linguagensC8Modules: LearningModule[] = [
 export const linguagensC9Modules: LearningModule[] = [
   {
     id: "lc-h28-modulo",
-    title: "Função e impacto das tecnologias",
+    title: "Tecnologias da informação e transformações sociais",
     skills: ["LC_H28"],
     units: linguagensH28Units,
   },
   {
     id: "lc-h29-modulo",
-    title: "Linguagens das tecnologias",
+    title: "Gêneros digitais e linguagens dos ambientes virtuais",
     skills: ["LC_H29"],
     units: linguagensH29Units,
   },
   {
     id: "lc-h30-modulo",
-    title: "Tecnologia, sociedade e conhecimento",
+    title: "Tecnologias digitais, produção e circulação do conhecimento",
     skills: ["LC_H30"],
     units: linguagensH30Units,
   },

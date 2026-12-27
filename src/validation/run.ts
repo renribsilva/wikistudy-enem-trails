@@ -39,8 +39,8 @@ function validateUniqueIds<T extends { readonly id: string }>(
  *
  * Ordem de execução:
  * 1. Matriz do ENEM;
- * 2. Identificadores das trilhas, módulos e unidades;
- * 3. Trilhas de aprendizagem.
+ * 2. Validação estrutural e semântica das trilhas;
+ * 3. Identificadores das trilhas, módulos, unidades e tópicos.
  *
  * Lança um erro caso alguma validação falhe.
  */
@@ -57,12 +57,28 @@ export function validateAllData(): void {
 
   const trails = getTrails();
 
+  // ==========================================================
+  // VALIDAÇÃO DAS TRILHAS
+  // ==========================================================
+
+  for (const trail of trails) {
+    validateLearningTrail(trail);
+  }
+
+  // ==========================================================
+  // COLETA DOS DADOS
+  // ==========================================================
+
   const modules = trails.flatMap(
     (trail) => trail.modules
   );
 
   const units = modules.flatMap(
     (module) => module.units
+  );
+
+  const topics = units.flatMap(
+    (unit) => unit.topics
   );
 
   // ==========================================================
@@ -72,12 +88,5 @@ export function validateAllData(): void {
   validateUniqueIds(trails, "trilhas");
   validateUniqueIds(modules, "módulos");
   validateUniqueIds(units, "unidades");
-
-  // ==========================================================
-  // TRILHAS DE APRENDIZAGEM
-  // ==========================================================
-
-  for (const trail of trails) {
-    validateLearningTrail(trail);
-  }
+  validateUniqueIds(topics, "tópicos");
 }

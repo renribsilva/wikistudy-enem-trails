@@ -3,8 +3,8 @@
  *
  * Ordem de execução:
  * 1. Matriz do ENEM;
- * 2. Identificadores das trilhas, módulos e unidades;
- * 3. Trilhas de aprendizagem.
+ * 2. Validação estrutural e semântica das trilhas;
+ * 3. Identificadores das trilhas, módulos, unidades e tópicos.
  *
  * Lança um erro caso alguma validação falhe.
  */
