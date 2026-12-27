@@ -1,29 +1,37 @@
 # WikiStudy ENEM Trails
 
-Biblioteca TypeScript para organização de trilhas de aprendizagem baseadas na Matriz de Referência do Exame Nacional do Ensino Médio (ENEM).
+Biblioteca TypeScript para organização e consulta de trilhas de aprendizagem baseadas na Matriz de Referência do Exame Nacional do Ensino Médio (ENEM).
 
-O pacote disponibiliza estruturas e funções para consultar áreas do conhecimento, competências, habilidades e percursos de aprendizagem organizados em trilhas, módulos, unidades e atividades.
+O pacote disponibiliza estruturas e funções para consultar áreas do conhecimento, competências, habilidades e percursos de aprendizagem organizados em trilhas, módulos e unidades.
+
+A biblioteca utiliza TypeScript e Zod para estruturar e validar os dados, mantendo a organização pedagógica vinculada à Matriz de Referência do ENEM.
 
 ## Cobertura atual
 
 | Área | Matriz | Trilhas |
 |---|---|---|
-| Linguagens (`LC`) | 9 competências, 30 habilidades | 30 habilidades |
-| Ciências Humanas (`CH`) | 6 competências, 30 habilidades | ainda não há |
-| Ciências da Natureza (`CN`) | 8 competências, 30 habilidades | ainda não há |
-| Matemática (`MT`) | 7 competências, 30 habilidades | ainda não há |
+| Linguagens, Códigos e suas Tecnologias (`LC`) | 9 competências, 30 habilidades | 9 trilhas |
+| Ciências Humanas e suas Tecnologias (`CH`) | 6 competências, 30 habilidades | Ainda não disponíveis |
+| Ciências da Natureza e suas Tecnologias (`CN`) | 8 competências, 30 habilidades | Ainda não disponíveis |
+| Matemática e suas Tecnologias (`MT`) | 7 competências, 30 habilidades | Ainda não disponíveis |
 
-As 30 habilidades de Linguagens têm o mesmo formato: um módulo por habilidade, com tópicos em ordem de progressão. As trilhas não incluem conteúdo: em todas as unidades, `content` é uma string vazia e `activities` é uma lista vazia.
+Atualmente, a área de Linguagens possui nove trilhas, uma para cada competência. Cada trilha organiza suas habilidades em módulos, e cada módulo contém unidades de aprendizagem identificadas por um identificador e um título.
 
-## Instalação
+A biblioteca disponibiliza a estrutura dos percursos, mas não fornece conteúdos ou atividades de aprendizagem associados às unidades.
+
+---
+
+# Instalação
+
+Instale o pacote utilizando npm:
 
 ```bash
 npm install wikistudy-enem-trails
 ```
 
-## Importação
+# Importação
 
-As funcionalidades podem ser importadas diretamente da raiz do pacote:
+As funcionalidades podem ser importadas diretamente da raiz do pacote.
 
 ```ts
 import {
@@ -55,11 +63,10 @@ import {
   getUnitsByModule,
   getUnitById,
 
-  // Atividades
-  getActivities,
-  getActivitiesByUnit,
-  getActivityById,
-
+  // Validação
+  validateAllData,
+  validateEnemMatrix,
+  validateLearningTrail,
 } from "wikistudy-enem-trails";
 ```
 
@@ -68,6 +75,7 @@ Os tipos TypeScript também estão disponíveis:
 ```ts
 import type {
   EnemAreaCode,
+  EnemCompetency,
   EnemSkill,
   EnemArea,
   EnemMatrix,
@@ -75,11 +83,20 @@ import type {
   LearningTrail,
   LearningModule,
   LearningUnit,
+
+  LearningMaterial,
+  LearningMaterialType,
+  LearningQuestion,
+  LearningQuestionType,
+  LearningQuestionOption,
+  LearningEvaluation,
+  LearningEvaluationCriterion,
   LearningActivity,
   LearningActivityType,
 
-  EnemTrailsPackage,
-
+  ReadonlyLearningTrail,
+  ReadonlyLearningModule,
+  ReadonlyLearningUnit,
 } from "wikistudy-enem-trails";
 ```
 
@@ -100,7 +117,7 @@ A matriz está organizada em quatro áreas do conhecimento:
 
 ### `enemMatrix`
 
-Disponibiliza o objeto completo da Matriz de Referência.
+Disponibiliza o objeto completo da Matriz de Referência do ENEM.
 
 ```ts
 import { enemMatrix } from "wikistudy-enem-trails";
@@ -130,7 +147,7 @@ const linguagens = getArea("LC");
 
 ### `getCompetencies(areaCode)`
 
-Retorna as competências de uma área (código, número e descrição).
+Retorna as competências de uma área.
 
 ```ts
 import { getCompetencies } from "wikistudy-enem-trails";
@@ -176,18 +193,16 @@ As trilhas representam percursos pedagógicos organizados a partir das áreas, c
 
 Cada trilha possui:
 
-- Identificador;
-- Título;
-- Descrição;
-- Área do conhecimento;
-- Objetivos de aprendizagem;
-- Competências relacionadas;
-- Habilidades relacionadas;
-- Módulos de aprendizagem.
+| Propriedade | Descrição |
+|---|---|
+| `id` | Identificador único da trilha. |
+| `title` | Título da trilha. |
+| `area` | Código da área do conhecimento. |
+| `competencies` | Números das competências relacionadas. |
+| `skills` | Códigos das habilidades contempladas. |
+| `modules` | Módulos de aprendizagem da trilha. |
 
 ### Trilhas disponíveis
-
-Há uma trilha por competência de Linguagens. Cada módulo corresponde a uma habilidade, e suas unidades são apresentadas em ordem de progressão.
 
 | Identificador | Título | Habilidades |
 |---|---|---|
@@ -215,17 +230,17 @@ const trails = getTrails();
 
 Localiza uma trilha pelo identificador.
 
+Retorna a trilha encontrada ou `undefined`.
+
 ```ts
 import { getTrailById } from "wikistudy-enem-trails";
 
-const trail = getTrailById(
-  "lc-c1-trilha"
-);
+const trail = getTrailById("lc-c1-trilha");
 ```
 
 ### `getTrailsByArea(area)`
 
-Filtra as trilhas por área do conhecimento.
+Retorna as trilhas associadas a determinada área do conhecimento.
 
 ```ts
 import { getTrailsByArea } from "wikistudy-enem-trails";
@@ -235,7 +250,7 @@ const trails = getTrailsByArea("LC");
 
 ### `getTrailsByCompetence(area, competence)`
 
-Retorna as trilhas relacionadas a determinada competência.
+Retorna as trilhas relacionadas a determinada competência de uma área.
 
 ```ts
 import { getTrailsByCompetence } from "wikistudy-enem-trails";
@@ -257,16 +272,16 @@ const trails = getTrailsBySkill("LC_H1");
 
 ## 3. Módulos de aprendizagem
 
-Os módulos organizam o desenvolvimento dos objetivos de uma trilha em conjuntos de unidades de aprendizagem.
+Os módulos organizam as habilidades contempladas por uma trilha em conjuntos de unidades de aprendizagem.
 
 Cada módulo possui:
 
-- Identificador;
-- Título;
-- Descrição;
-- Objetivos;
-- Habilidades relacionadas;
-- Unidades de aprendizagem.
+| Propriedade | Descrição |
+|---|---|
+| `id` | Identificador único do módulo. |
+| `title` | Título do módulo. |
+| `skills` | Habilidades relacionadas ao módulo. |
+| `units` | Unidades de aprendizagem do módulo. |
 
 ### `getModules()`
 
@@ -280,54 +295,52 @@ const modules = getModules();
 
 ### `getModulesByTrail(trailId)`
 
-Retorna os módulos de uma trilha.
+Retorna os módulos pertencentes a determinada trilha.
 
 ```ts
 import { getModulesByTrail } from "wikistudy-enem-trails";
 
-const modules = getModulesByTrail(
-  "lc-c1-trilha"
-);
+const modules = getModulesByTrail("lc-c1-trilha");
 ```
 
 ### `getModuleById(id)`
 
 Localiza um módulo pelo identificador.
 
+Retorna o módulo encontrado ou `undefined`.
+
 ```ts
 import { getModuleById } from "wikistudy-enem-trails";
 
-const module = getModuleById(
-  "lc-h1-modulo"
-);
+const module = getModuleById("lc-h1-modulo");
 ```
 
 ### `getModuleBySkill(skillCode)`
 
-Retorna o módulo de uma habilidade, com seus tópicos em ordem. Retorna `undefined` quando a habilidade não tem módulo.
+Localiza o módulo associado a determinada habilidade.
+
+Retorna o módulo encontrado ou `undefined`.
 
 ```ts
 import { getModuleBySkill } from "wikistudy-enem-trails";
 
-const module = getModuleBySkill("LC_H6");
-
-module?.units.forEach((unit) => console.log(unit.title));
+const module = getModuleBySkill("LC_H1");
 ```
 
 ---
 
 ## 4. Unidades de aprendizagem
 
-As unidades organizam os conteúdos e as atividades que compõem um módulo.
+As unidades representam os tópicos que compõem um módulo de aprendizagem.
 
-Cada unidade possui:
+Cada unidade possui somente duas propriedades:
 
-- Identificador;
-- Título;
-- Descrição;
-- Conteúdo;
-- Objetivos de aprendizagem;
-- Atividades.
+| Propriedade | Descrição |
+|---|---|
+| `id` | Identificador único da unidade. |
+| `title` | Título do tópico de aprendizagem. |
+
+As unidades são organizadas dentro dos módulos e podem representar etapas de progressão na aprendizagem.
 
 ### `getUnits()`
 
@@ -341,110 +354,123 @@ const units = getUnits();
 
 ### `getUnitsByModule(moduleId)`
 
-Retorna as unidades de um módulo.
+Retorna as unidades pertencentes a determinado módulo.
 
 ```ts
 import { getUnitsByModule } from "wikistudy-enem-trails";
 
-const units = getUnitsByModule(
-  "lc-h1-modulo"
-);
+const units = getUnitsByModule("lc-h1-modulo");
 ```
 
 ### `getUnitById(id)`
 
 Localiza uma unidade pelo identificador.
 
+Retorna a unidade encontrada ou `undefined`.
+
 ```ts
 import { getUnitById } from "wikistudy-enem-trails";
 
-const unit = getUnitById(
-  "lc-h1-t1"
-);
+const unit = getUnitById("lc-h1-t1");
 ```
 
 ---
 
-## 5. Atividades de aprendizagem
+# Validação
 
-> Nenhuma trilha inclui atividades. Por isso, `getActivities()` e `getActivitiesByUnit()` retornam listas vazias, e `getActivityById()` retorna `undefined`.
+A biblioteca disponibiliza funções para verificar a integridade estrutural e semântica dos dados.
 
-As atividades representam as experiências de aprendizagem propostas dentro das unidades.
+| Função | Descrição |
+|---|---|
+| `validateAllData()` | Executa todas as validações do pacote. |
+| `validateEnemMatrix(matrix)` | Valida a estrutura da Matriz de Referência. |
+| `validateLearningTrail(trail)` | Valida a estrutura e as referências de uma trilha. |
 
-A biblioteca possui cinco tipos de atividade:
+### `validateAllData()`
+
+Executa a validação completa dos dados da biblioteca.
+
+A validação contempla:
+
+- Estrutura da Matriz de Referência do ENEM;
+- Identificadores duplicados de trilhas;
+- Identificadores duplicados de módulos;
+- Identificadores duplicados de unidades;
+- Existência das competências referenciadas;
+- Existência das habilidades referenciadas;
+- Compatibilidade das habilidades com a área da trilha;
+- Compatibilidade das habilidades com as competências declaradas;
+- Correspondência entre as habilidades dos módulos e as habilidades declaradas na trilha.
+
+```ts
+import { validateAllData } from "wikistudy-enem-trails";
+
+validateAllData();
+```
+
+As funções de validação lançam erros quando encontram inconsistências.
+
+A validação verifica a estrutura e a integridade das referências. Ela não avalia a qualidade pedagógica dos títulos ou dos percursos.
+
+---
+
+# Imutabilidade dos dados
+
+Os dados das trilhas, módulos e unidades são disponibilizados como estruturas somente para leitura.
+
+A biblioteca utiliza dois mecanismos complementares:
+
+- Tipos `readonly` no TypeScript;
+- `Object.freeze()` recursivo em tempo de execução.
+
+Isso impede que consumidores modifiquem os dados internos da biblioteca.
+
+Os tipos públicos específicos para os retornos imutáveis são:
 
 | Tipo | Descrição |
 |---|---|
-| `lesson` | Aula ou conteúdo expositivo. |
-| `exercise` | Exercício de fixação. |
-| `question` | Questão contextualizada. |
-| `practice` | Atividade prática. |
-| `assessment` | Avaliação da aprendizagem. |
+| `ReadonlyLearningTrail` | Trilha com propriedades e estruturas aninhadas somente para leitura. |
+| `ReadonlyLearningModule` | Módulo com propriedades e estruturas aninhadas somente para leitura. |
+| `ReadonlyLearningUnit` | Unidade com propriedades somente para leitura. |
 
-Cada atividade pode conter:
-
-- Identificador;
-- Título;
-- Descrição;
-- Tipo;
-- Conteúdo;
-- Habilidades relacionadas.
-
-### `getActivities()`
-
-Retorna todas as atividades cadastradas.
+### Exemplo
 
 ```ts
-import { getActivities } from "wikistudy-enem-trails";
+import {
+  getTrailById,
+} from "wikistudy-enem-trails";
 
-const activities = getActivities();
+const trail = getTrailById("lc-c1-trilha");
+
+if (trail) {
+  console.log(trail.title);
+
+  for (const module of trail.modules) {
+    console.log(module.title);
+
+    for (const unit of module.units) {
+      console.log(unit.title);
+    }
+  }
+}
 ```
 
-### `getActivitiesByUnit(unitId)`
+As consultas podem retornar novos arrays de resultados, mas os objetos internos continuam protegidos contra modificações.
 
-Retorna as atividades de uma unidade.
-
-```ts
-import { getActivitiesByUnit } from "wikistudy-enem-trails";
-
-const activities = getActivitiesByUnit(
-  "lc-h1-t1"
-);
-```
-
-### `getActivityById(id)`
-
-Localiza uma atividade pelo identificador.
-
-```ts
-import { getActivityById } from "wikistudy-enem-trails";
-
-const activity = getActivityById(
-  "id-da-atividade"
-);
-```
-
----
-
-## 6. Validação
-
-| Função | O que valida |
-|---|---|
-| `validateAllData()` | Os dados do pacote. |
-| `validateEnemMatrix(matrix)` | A matriz. |
-| `validateLearningTrail(trail)` | Uma trilha e as habilidades que ela referencia. |
-
-As funções lançam um erro quando encontram inconsistências. A validação confere estrutura e referências, não a qualidade do conteúdo.
+Essa abordagem preserva a integridade dos dados compartilhados e evita cópias desnecessárias das estruturas pedagógicas.
 
 ---
 
 # Tipos TypeScript
+
+Os tipos são inferidos diretamente dos schemas Zod, mantendo a validação e a tipagem sincronizadas.
 
 ## Matriz do ENEM
 
 | Tipo | Descrição |
 |---|---|
 | `EnemAreaCode` | Códigos das quatro áreas do ENEM. |
+| `EnemCompetency` | Estrutura de uma competência. |
 | `EnemSkill` | Estrutura de uma habilidade. |
 | `EnemArea` | Estrutura de uma área do conhecimento. |
 | `EnemMatrix` | Estrutura completa da matriz. |
@@ -456,42 +482,56 @@ As funções lançam um erro quando encontram inconsistências. A validação co
 | `LearningTrail` | Estrutura de uma trilha. |
 | `LearningModule` | Estrutura de um módulo. |
 | `LearningUnit` | Estrutura de uma unidade. |
+
+## Estruturas complementares
+
+A biblioteca também disponibiliza schemas e tipos para estruturas que podem ser utilizadas em futuras extensões dos percursos de aprendizagem.
+
+| Tipo | Descrição |
+|---|---|
+| `LearningMaterial` | Estrutura de um material de aprendizagem. |
+| `LearningMaterialType` | Tipos de materiais disponíveis. |
+| `LearningQuestion` | Estrutura de uma questão. |
+| `LearningQuestionType` | Tipos de questões disponíveis. |
+| `LearningQuestionOption` | Alternativa de uma questão. |
+| `LearningEvaluation` | Estrutura de uma avaliação. |
+| `LearningEvaluationCriterion` | Critério de avaliação. |
 | `LearningActivity` | Estrutura de uma atividade. |
 | `LearningActivityType` | Tipos de atividades disponíveis. |
-| `EnemTrailsPackage` | Estrutura de um pacote de trilhas. |
 
+## Tipos imutáveis
+
+| Tipo | Descrição |
+|---|---|
+| `ReadonlyLearningTrail` | Representação imutável de uma trilha. |
+| `ReadonlyLearningModule` | Representação imutável de um módulo. |
+| `ReadonlyLearningUnit` | Representação imutável de uma unidade. |
 
 ---
 
 # Exemplo de utilização
 
-O exemplo abaixo demonstra como percorrer a estrutura de uma trilha e acessar seus módulos, unidades e atividades.
+O exemplo abaixo demonstra como consultar uma trilha e percorrer seus módulos e unidades.
 
 ```ts
 import {
   getTrailById,
 } from "wikistudy-enem-trails";
 
-const trail = getTrailById(
-  "lc-c1-trilha"
-);
+const trail = getTrailById("lc-c1-trilha");
 
 if (trail) {
   console.log("Trilha:", trail.title);
+  console.log("Área:", trail.area);
+  console.log("Competências:", trail.competencies);
+  console.log("Habilidades:", trail.skills);
 
   for (const module of trail.modules) {
     console.log("Módulo:", module.title);
+    console.log("Habilidades:", module.skills);
 
     for (const unit of module.units) {
       console.log("Unidade:", unit.title);
-
-      for (const activity of unit.activities) {
-        console.log(
-          "Atividade:",
-          activity.title,
-          activity.type
-        );
-      }
     }
   }
 }
@@ -504,58 +544,78 @@ if (trail) {
 ```text
 src/
 ├── constants/
-├── matrix/                  # Matriz de Referência
-├── schemas/                 # esquemas Zod
+├── matrix/
+│   ├── areas/
+│   ├── competencies/
+│   ├── skills/
+│   └── index.ts
+├── schemas/
+│   ├── matrix/
+│   ├── trails/
+│   └── index.ts
 ├── trails/
-│   ├── activities/lc/       # atividades (não ligadas às trilhas)
-│   ├── data/lc/             # trilhas
-│   ├── modules/lc/          # módulos, um por habilidade
-│   ├── units/lc/            # unidades (tópicos)
+│   ├── data/
+│   │   └── lc/
 │   └── index.ts
 ├── types/
+│   └── index.ts
 ├── validation/
+│   ├── matrix.ts
+│   ├── trails.ts
+│   ├── run.ts
+│   └── index.ts
 ├── validate.ts
 └── index.ts
 ```
+
+O diretório `dist/` contém os arquivos JavaScript e as declarações de tipos gerados durante a compilação.
 
 ---
 
 # Desenvolvimento
 
-Clone o repositório:
+## Clonar o repositório
 
 ```bash
 git clone https://github.com/renribsilva/wikistudy-enem-trails.git
 ```
 
-Entre no diretório:
+## Entrar no diretório
 
 ```bash
 cd wikistudy-enem-trails
 ```
 
-Instale as dependências:
+## Instalar as dependências
 
 ```bash
 npm install
 ```
 
-Compile o projeto:
+## Compilar o projeto
 
 ```bash
 npm run build
 ```
 
-Para compilar e validar os dados:
+## Validar os dados
 
 ```bash
 npm run validate
 ```
 
-Os arquivos JavaScript e as declarações de tipos são gerados no diretório `dist/`.
+O comando de validação executa a compilação e, em seguida, as verificações de integridade dos dados.
+
+---
+
+# Tecnologias
+
+- **TypeScript:** tipagem estática e desenvolvimento da biblioteca.
+- **Zod:** definição e validação dos schemas.
+- **Node.js:** ambiente de execução e compilação.
 
 ---
 
 # Licença
 
-Este projeto está licenciado sob a licença GNU General Public License v2.0 (GPL-2.0).
+Este projeto está licenciado sob a GNU General Public License v2.0 (GPL-2.0).

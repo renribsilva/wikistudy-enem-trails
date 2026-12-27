@@ -13,7 +13,8 @@ import { getSkillByCode } from "../matrix/skills/index.js";
  * - Verifica a existência das competências;
  * - Verifica a existência das habilidades;
  * - Verifica a compatibilidade das habilidades com a área;
- * - Verifica a compatibilidade das habilidades com as competências.
+ * - Verifica a compatibilidade das habilidades com as competências;
+ * - Verifica se as habilidades dos módulos estão declaradas na trilha.
  *
  * Lança um erro caso encontre inconsistências.
  */
@@ -34,6 +35,7 @@ export function validateLearningTrail(trail) {
         }
     }
     const declaredCompetencies = new Set(validatedTrail.competencies);
+    const declaredTrailSkills = new Set(validatedTrail.skills);
     // ==========================================================
     // HABILIDADES
     // ==========================================================
@@ -64,6 +66,11 @@ export function validateLearningTrail(trail) {
     // ==========================================================
     for (const module of validatedTrail.modules) {
         validateSkills(module.skills, `Módulo "${module.id}"`);
+        for (const skillCode of module.skills) {
+            if (!declaredTrailSkills.has(skillCode)) {
+                errors.push(`Módulo "${module.id}": habilidade "${skillCode}" não está declarada na trilha "${validatedTrail.id}".`);
+            }
+        }
     }
     // ==========================================================
     // RESULTADO

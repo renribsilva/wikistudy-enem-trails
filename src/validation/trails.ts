@@ -1,6 +1,6 @@
 import { LearningTrailSchema } from "../schemas/index.js";
 
-import type { LearningTrail } from "../types/index.js";
+import type { ReadonlyLearningTrail } from "../trails/index.js";
 
 import { getCompetencies } from "../matrix/competencies/index.js";
 import { getSkillByCode } from "../matrix/skills/index.js";
@@ -17,12 +17,13 @@ import { getSkillByCode } from "../matrix/skills/index.js";
  * - Verifica a existência das competências;
  * - Verifica a existência das habilidades;
  * - Verifica a compatibilidade das habilidades com a área;
- * - Verifica a compatibilidade das habilidades com as competências.
+ * - Verifica a compatibilidade das habilidades com as competências;
+ * - Verifica se as habilidades dos módulos estão declaradas na trilha.
  *
  * Lança um erro caso encontre inconsistências.
  */
 export function validateLearningTrail(
-  trail: LearningTrail
+  trail: ReadonlyLearningTrail
 ): void {
   // ==========================================================
   // VALIDAÇÃO ESTRUTURAL
@@ -54,12 +55,16 @@ export function validateLearningTrail(
     validatedTrail.competencies
   );
 
+  const declaredTrailSkills = new Set(
+    validatedTrail.skills
+  );
+
   // ==========================================================
   // HABILIDADES
   // ==========================================================
 
   function validateSkills(
-    skills: string[] | undefined,
+    skills: readonly string[] | undefined,
     location: string
   ): void {
     if (!skills) return;
@@ -109,6 +114,14 @@ export function validateLearningTrail(
       module.skills,
       `Módulo "${module.id}"`
     );
+
+    for (const skillCode of module.skills) {
+      if (!declaredTrailSkills.has(skillCode)) {
+        errors.push(
+          `Módulo "${module.id}": habilidade "${skillCode}" não está declarada na trilha "${validatedTrail.id}".`
+        );
+      }
+    }
   }
 
   // ==========================================================

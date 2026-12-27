@@ -3,11 +3,33 @@ import { getTrails } from "../trails/index.js";
 import { validateEnemMatrix } from "./matrix.js";
 import { validateLearningTrail } from "./trails.js";
 /**
+ * Verifica se existem identificadores duplicados em uma coleção.
+ *
+ * Lança um erro caso encontre duplicidades.
+ */
+function validateUniqueIds(items, entityName) {
+    const ids = new Set();
+    const duplicates = new Set();
+    for (const item of items) {
+        if (ids.has(item.id)) {
+            duplicates.add(item.id);
+        }
+        ids.add(item.id);
+    }
+    if (duplicates.size > 0) {
+        throw new Error([
+            `Foram encontrados identificadores duplicados em ${entityName}:`,
+            ...Array.from(duplicates).map((id) => `- "${id}"`),
+        ].join("\n"));
+    }
+}
+/**
  * Executa todas as validações do pacote.
  *
  * Ordem de execução:
  * 1. Matriz do ENEM;
- * 2. Trilhas de aprendizagem.
+ * 2. Identificadores das trilhas, módulos e unidades;
+ * 3. Trilhas de aprendizagem.
  *
  * Lança um erro caso alguma validação falhe.
  */
@@ -17,9 +39,21 @@ export function validateAllData() {
     // ==========================================================
     validateEnemMatrix(enemMatrix);
     // ==========================================================
+    // DADOS DAS TRILHAS
+    // ==========================================================
+    const trails = getTrails();
+    const modules = trails.flatMap((trail) => trail.modules);
+    const units = modules.flatMap((module) => module.units);
+    // ==========================================================
+    // IDENTIFICADORES
+    // ==========================================================
+    validateUniqueIds(trails, "trilhas");
+    validateUniqueIds(modules, "módulos");
+    validateUniqueIds(units, "unidades");
+    // ==========================================================
     // TRILHAS DE APRENDIZAGEM
     // ==========================================================
-    for (const trail of getTrails()) {
+    for (const trail of trails) {
         validateLearningTrail(trail);
     }
 }
