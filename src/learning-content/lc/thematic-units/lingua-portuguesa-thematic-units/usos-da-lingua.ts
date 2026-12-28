@@ -1,5 +1,6 @@
 import { usosDaLinguaThematicUnitIds } from "../../../../ids/lc/thematic-unit-ids/lingua-portuguesa-theme-ids/usos-da-lingua-ids.js";
 import { linguaPortuguesaThemeIds } from "../../../../ids/lc/themes-ids/lingua-portuguesa-ids.js";
+import { conceptUnitIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/concept-unit-ids.js";
 import type { ThematicUnit } from "../../../../schemas/index.js";
 
 export const usosDaLinguaThematicUnits: ThematicUnit[] = [
@@ -9,7 +10,7 @@ export const usosDaLinguaThematicUnits: ThematicUnit[] = [
     title:
       "Língua falada e língua escrita; gramática natural; automatização e estranhamento",
     order: 1,
-    prerequisiteUnitIds: [],
+    prerequisiteUnitIds: [conceptUnitIds.linguagens, conceptUnitIds.gramatica],
   },
   {
     id: usosDaLinguaThematicUnitIds.linguagemTipologiaTextual,

@@ -11,6 +11,7 @@ import {
   conceptsOfLanguages,
   linguaPortuguesaThemes,
   usosDaLinguaThematicUnits,
+  linguaFaladaEscritaThematicUnitTopics,
   linguaPortuguesaThematicUnitTopics,
   representacaoComunicacaoThematicUnits,
   investigacaoCompreensaoThematicUnits,
@@ -38,6 +39,7 @@ export const lcThematicUnits: ThematicUnit[] = [
 ];
 
 export const lcThematicUnitTopics: ThematicUnitTopic[] = [
+  ...linguaFaladaEscritaThematicUnitTopics,
   ...linguaPortuguesaThematicUnitTopics,
 ];
 
