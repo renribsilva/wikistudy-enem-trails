@@ -1,1 +1,1 @@
-{"version":3,"file":"index.d.ts","sources":["../../../src/matrix/areas/index.ts"],"names":[],"mappings":"AAEA,OAAO,KAAK,EAAE,YAAY,EAAE,MAAM,sBAAsB,CAAC;AAEzD,wBAAgB,QAAQ;UAEN,YAAY;;IAG7B;AAED,wBAAgB,OAAO,CAAC,IAAI,EAAE,YAAY;;;;;;;;;;;;EAEzC"}
+{"version":3,"file":"index.d.ts","sources":["../../../src/matrix/areas/index.ts"],"names":[],"mappings":"AAEA,OAAO,KAAK,EAAE,YAAY,EAAE,MAAM,sBAAsB,CAAC;AAEzD,wBAAgB,QAAQ;UAEN,YAAY;;IAG7B;AAED,6DAA6D;AAC7D,wBAAgB,OAAO,CAAC,IAAI,EAAE,YAAY;;;;;;;;;;;;cAIzC"}

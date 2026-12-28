@@ -1,4 +1,5 @@
 import type { EnemMatrix } from "../types/index.js";
+import type { DeepReadonly } from "../utils/immutable.js";
 /**
  * Valida estrutural e semanticamente a matriz do ENEM.
  *
@@ -18,5 +19,5 @@ import type { EnemMatrix } from "../types/index.js";
  *
  * Lança um erro caso encontre inconsistências.
  */
-export declare function validateEnemMatrix(matrix: EnemMatrix): void;
+export declare function validateEnemMatrix(matrix: DeepReadonly<EnemMatrix>): void;
 //# sourceMappingURL=matrix.d.ts.map

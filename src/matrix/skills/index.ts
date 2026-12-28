@@ -1,16 +1,18 @@
 import { enemMatrix } from "../data.js";
+import { getArea } from "../areas/index.js";
 
 import type { EnemAreaCode } from "../../types/index.js";
 
+/** Retorna uma lista vazia quando o código não é de uma área. */
 export function getSkills(areaCode: EnemAreaCode) {
-  return enemMatrix.areas[areaCode].skills;
+  return getArea(areaCode)?.skills ?? [];
 }
 
 export function getSkillsByCompetence(
   areaCode: EnemAreaCode,
   competence: number
 ) {
-  return enemMatrix.areas[areaCode].skills.filter(
+  return getSkills(areaCode).filter(
     (skill) => skill.competence === competence
   );
 }

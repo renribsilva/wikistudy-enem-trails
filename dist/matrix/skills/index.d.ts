@@ -1,17 +1,18 @@
 import type { EnemAreaCode } from "../../types/index.js";
-export declare function getSkills(areaCode: EnemAreaCode): {
-    code: string;
-    competence: number;
-    description: string;
+/** Retorna uma lista vazia quando o código não é de uma área. */
+export declare function getSkills(areaCode: EnemAreaCode): readonly {
+    readonly code: string;
+    readonly competence: number;
+    readonly description: string;
 }[];
 export declare function getSkillsByCompetence(areaCode: EnemAreaCode, competence: number): {
-    code: string;
-    competence: number;
-    description: string;
+    readonly code: string;
+    readonly competence: number;
+    readonly description: string;
 }[];
 export declare function getSkillByCode(code: string): {
-    code: string;
-    competence: number;
-    description: string;
+    readonly code: string;
+    readonly competence: number;
+    readonly description: string;
 } | undefined;
 //# sourceMappingURL=index.d.ts.map

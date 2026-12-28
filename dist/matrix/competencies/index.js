@@ -1,8 +1,9 @@
-import { enemMatrix } from "../data.js";
+import { getArea } from "../areas/index.js";
+/** Retorna uma lista vazia quando o código não é de uma área. */
 export function getCompetencies(areaCode) {
-    return enemMatrix.areas[areaCode].competencies;
+    return getArea(areaCode)?.competencies ?? [];
 }
 export function getCompetency(areaCode, competencyCode) {
-    return enemMatrix.areas[areaCode].competencies.find((competency) => competency.code === competencyCode);
+    return getCompetencies(areaCode).find((competency) => competency.code === competencyCode);
 }
 //# sourceMappingURL=index.js.map

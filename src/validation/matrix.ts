@@ -4,6 +4,7 @@ import type {
   EnemAreaCode,
   EnemMatrix,
 } from "../types/index.js";
+import type { DeepReadonly } from "../utils/immutable.js";
 
 const REQUIRED_AREAS: EnemAreaCode[] = [
   "LC",
@@ -31,7 +32,7 @@ const REQUIRED_AREAS: EnemAreaCode[] = [
  *
  * Lança um erro caso encontre inconsistências.
  */
-export function validateEnemMatrix(matrix: EnemMatrix): void {
+export function validateEnemMatrix(matrix: DeepReadonly<EnemMatrix>): void {
   // ==========================================================
   // VALIDAÇÃO ESTRUTURAL
   // ==========================================================

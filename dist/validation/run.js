@@ -2,6 +2,7 @@ import { enemMatrix } from "../matrix/index.js";
 import { getTrails } from "../trails/index.js";
 import { validateEnemMatrix } from "./matrix.js";
 import { validateLearningTrail } from "./trails.js";
+import { validateSkillCoverage } from "./coverage.js";
 /**
  * Verifica se existem identificadores duplicados em uma coleção.
  *
@@ -29,7 +30,8 @@ function validateUniqueIds(items, entityName) {
  * Ordem de execução:
  * 1. Matriz do ENEM;
  * 2. Validação estrutural e semântica das trilhas;
- * 3. Identificadores das trilhas, módulos, unidades e tópicos.
+ * 3. Identificadores das trilhas, módulos, unidades e tópicos;
+ * 4. Um módulo por habilidade.
  *
  * Lança um erro caso alguma validação falhe.
  */
@@ -61,5 +63,9 @@ export function validateAllData() {
     validateUniqueIds(modules, "módulos");
     validateUniqueIds(units, "unidades");
     validateUniqueIds(topics, "tópicos");
+    // ==========================================================
+    // UM MÓDULO POR HABILIDADE
+    // ==========================================================
+    validateSkillCoverage(trails);
 }
 //# sourceMappingURL=run.js.map

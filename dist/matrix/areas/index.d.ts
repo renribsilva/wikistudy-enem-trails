@@ -3,17 +3,18 @@ export declare function getAreas(): {
     code: EnemAreaCode;
     name: string;
 }[];
+/** Retorna `undefined` quando o código não é de uma área. */
 export declare function getArea(code: EnemAreaCode): {
-    name: string;
-    competencies: {
-        code: string;
-        number: number;
-        description: string;
+    readonly name: string;
+    readonly competencies: readonly {
+        readonly code: string;
+        readonly number: number;
+        readonly description: string;
     }[];
-    skills: {
-        code: string;
-        competence: number;
-        description: string;
+    readonly skills: readonly {
+        readonly code: string;
+        readonly competence: number;
+        readonly description: string;
     }[];
-};
+} | undefined;
 //# sourceMappingURL=index.d.ts.map

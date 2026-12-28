@@ -1,7 +1,5 @@
+import { type DeepReadonly } from "../utils/immutable.js";
 import type { EnemAreaCode, LearningTrail, LearningModule, LearningUnit } from "../types/index.js";
-type DeepReadonly<T> = T extends (...args: never[]) => unknown ? T : T extends readonly (infer U)[] ? readonly DeepReadonly<U>[] : T extends object ? {
-    readonly [K in keyof T]: DeepReadonly<T[K]>;
-} : T;
 export type ReadonlyLearningTrail = DeepReadonly<LearningTrail>;
 export type ReadonlyLearningModule = DeepReadonly<LearningModule>;
 export type ReadonlyLearningUnit = DeepReadonly<LearningUnit>;
@@ -18,5 +16,4 @@ export declare function getModuleBySkill(skillCode: string): ReadonlyLearningMod
 export declare function getUnits(): readonly ReadonlyLearningUnit[];
 export declare function getUnitsByModule(moduleId: string): readonly ReadonlyLearningUnit[];
 export declare function getUnitById(id: string): ReadonlyLearningUnit | undefined;
-export {};
 //# sourceMappingURL=index.d.ts.map

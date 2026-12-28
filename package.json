@@ -27,7 +27,7 @@
   "scripts": {
     "build": "tsc",
     "validate": "npm run build && node dist/validate.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "npm run build && node --test \"tests/*.test.js\""
   },
   "devDependencies": {
     "typescript": "^7.1.2"

@@ -5,7 +5,10 @@ export function getAreas() {
         name: area.name,
     }));
 }
+/** Retorna `undefined` quando o código não é de uma área. */
 export function getArea(code) {
-    return enemMatrix.areas[code];
+    return Object.hasOwn(enemMatrix.areas, code)
+        ? enemMatrix.areas[code]
+        : undefined;
 }
 //# sourceMappingURL=index.js.map
