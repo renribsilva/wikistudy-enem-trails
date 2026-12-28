@@ -1,5 +1,4 @@
 import type {
-  Concept,
   Module,
   Theme,
   ThematicUnit,
@@ -16,14 +15,18 @@ import {
 import { getSkillByCode } from "../matrix/index.js";
 
 import {
-  linguagensModule,
-  linguagensThemes,
+  conceptOfLanguagesModule,
+  linguaPortuguesaModule,
+  conceptsOfLanguages,
+  linguaPortuguesaThemes,
   linguagensThematicUnits,
-  linguagensThematicUnitTopics,
-} from "../learning-content/index.js";
+  signosThematicUnits,
+  usosDaLinguaThematicUnits,
+  linguaPortuguesaThematicUnitTopics,
+} from "../learning-content/lc/index.js";
 
 function validateUniqueIds(
-  records: { id: string }[],
+  records: readonly { id: string }[],
   ids: Set<string>
 ): void {
   for (const record of records) {
@@ -35,10 +38,8 @@ function validateUniqueIds(
   }
 }
 
-function validateUniqueOrders<
-  T extends { order: number }
->(
-  records: T[],
+function validateUniqueOrders<T extends { order: number }>(
+  records: readonly T[],
   parentId: (record: T) => string
 ): void {
   const orders = new Map<string, Set<number>>();
@@ -62,25 +63,32 @@ function validateUniqueOrders<
   }
 }
 
-export function validateLearningContent(
-  concepts: Concept[]
-): void {
-  const modules: Module[] = [linguagensModule];
-  const themes: Theme[] = linguagensThemes;
-  const thematicUnits: ThematicUnit[] =
-    linguagensThematicUnits;
-  const thematicUnitTopics: ThematicUnitTopic[] =
-    linguagensThematicUnitTopics;
+export function validateLearningContent(): void {
+  const modules: Module[] = [
+    conceptOfLanguagesModule,
+    linguaPortuguesaModule,
+  ];
+
+  const themes: Theme[] = [
+    ...conceptsOfLanguages,
+    ...linguaPortuguesaThemes,
+  ];
+
+  const thematicUnits: ThematicUnit[] = [
+    ...linguagensThematicUnits,
+    ...signosThematicUnits,
+    ...usosDaLinguaThematicUnits,
+  ];
+
+  const thematicUnitTopics: ThematicUnitTopic[] = [
+    ...linguaPortuguesaThematicUnitTopics,
+  ];
 
   const ids = new Set<string>();
 
   // ==========================================================
   // SCHEMAS E IDENTIFICADORES
   // ==========================================================
-
-  for (const concept of concepts) {
-    validateUniqueIds([concept], ids);
-  }
 
   for (const module of modules) {
     ModuleSchema.parse(module);
@@ -106,10 +114,6 @@ export function validateLearningContent(
   // REFERÊNCIAS
   // ==========================================================
 
-  const conceptIds = new Set(
-    concepts.map((concept) => concept.id)
-  );
-
   const moduleIds = new Set(
     modules.map((module) => module.id)
   );
@@ -127,24 +131,6 @@ export function validateLearningContent(
       throw new Error(
         `Módulo inexistente no tema "${theme.id}": "${theme.moduleId}".`
       );
-    }
-
-    const prerequisites = new Set<string>();
-
-    for (const conceptId of theme.prerequisiteConceptIds) {
-      if (!conceptIds.has(conceptId)) {
-        throw new Error(
-          `Conceito pré-requisito inexistente no tema "${theme.id}": "${conceptId}".`
-        );
-      }
-
-      if (prerequisites.has(conceptId)) {
-        throw new Error(
-          `Conceito pré-requisito duplicado no tema "${theme.id}": "${conceptId}".`
-        );
-      }
-
-      prerequisites.add(conceptId);
     }
   }
 
@@ -186,10 +172,7 @@ export function validateLearningContent(
   // ORDENAÇÃO
   // ==========================================================
 
-  validateUniqueOrders(
-    modules,
-    () => "modules"
-  );
+  validateUniqueOrders(modules, () => "modules");
 
   validateUniqueOrders(
     themes,

@@ -1,8 +1,6 @@
-import type { ThematicUnitTopic } from "../../schemas/index.js";
-import {
-} from "../../ids/lc/modules-ids.js";
-import { tipologiaTextualThematicUnitTopicIds } from "../../ids/lc/thematic-unit-topics-ids/lingua-portuguesa/usos-da-lingua/tipologia-textual-thematic-unit-topics-ids.js";
-import { usosDaLinguaThematicUnitIds } from "../../ids/lc/thematic-unit-ids/lingua-portuguesa/usos-da-lingua-thematic-unit-ids.js";
+import { usosDaLinguaThematicUnitIds } from "../../../../../ids/lc/thematic-unit-ids/lingua-portuguesa-theme-ids/usos-da-lingua-ids.js";
+import { tipologiaTextualThematicUnitTopicIds } from "../../../../../ids/lc/thematic-unit-topics-ids/lingua-portuguesa-theme-ids/usos-da-lingua-thematic-units-ids/tipologia-textual-ids.js";
+import type { ThematicUnitTopic } from "../../../../../schemas/index.js";
 
 export const linguaPortuguesaThematicUnitTopics: ThematicUnitTopic[] = [
   {

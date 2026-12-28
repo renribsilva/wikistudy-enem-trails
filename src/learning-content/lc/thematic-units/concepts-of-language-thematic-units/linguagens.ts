@@ -1,5 +1,5 @@
-import { linguagensThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-ids/linguagens-ids.js";
-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-themes-ids.js";
+import { linguagensThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/linguagens-ids.js";
+import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
 import type { ThematicUnit } from "../../../../schemas/index.js";
 
 export const linguagensThematicUnits: ThematicUnit[] = [

@@ -1,1 +1,1 @@
-export { linguaPortuguesaThematicUnitTopics } from "./lingua-portuguesa-thematic-unit-topics.js"
+export * from "./lingua-portuguesa-theme/index.js"

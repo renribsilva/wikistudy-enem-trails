@@ -1,1 +1,1 @@
-export { usosDaLinguaThematicUnits } from "./usos-da-lingua-thematic-units.js"
+export { usosDaLinguaThematicUnits } from "./usos-da-lingua.js"

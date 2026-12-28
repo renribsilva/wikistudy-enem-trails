@@ -1,5 +1,5 @@
-import { usosDaLinguaThematicUnitIds } from "../../../../ids/lc/thematic-unit-ids/lingua-portuguesa/usos-da-lingua-thematic-unit-ids.js";
-import { linguaPortuguesaThemeIds } from "../../../../ids/lc/themes-ids/lingua-portuguesa-themes-ids.js";
+import { usosDaLinguaThematicUnitIds } from "../../../../ids/lc/thematic-unit-ids/lingua-portuguesa-theme-ids/usos-da-lingua-ids.js";
+import { linguaPortuguesaThemeIds } from "../../../../ids/lc/themes-ids/lingua-portuguesa-ids.js";
 import type { ThematicUnit } from "../../../../schemas/index.js";
 
 export const usosDaLinguaThematicUnits: ThematicUnit[] = [

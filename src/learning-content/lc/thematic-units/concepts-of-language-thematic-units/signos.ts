@@ -1,5 +1,5 @@
-import { signosThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-ids/signos-ids.js";
-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-themes-ids.js";
+import { signosThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/signos-ids.js";
+import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
 import type { ThematicUnit } from "../../../../schemas/index.js";
 
 export const signosThematicUnits: ThematicUnit[] = [

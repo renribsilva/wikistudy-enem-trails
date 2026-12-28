@@ -1,5 +1,5 @@
 import { lcModuleIds } from "../../../ids/lc/modules-ids.js";
-import { conceptOfLanguagesThemesIds } from "../../../ids/lc/themes-ids/concepts-of-languages-themes-ids.js";
+import { conceptOfLanguagesThemesIds } from "../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
 import type { Theme } from "../../../schemas/index.js";
 import { deepFreeze } from "../../../utils/immutable.js";
 

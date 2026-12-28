@@ -1,5 +1,5 @@
 import { lcModuleIds } from "../../../ids/lc/modules-ids.js";
-import { linguaPortuguesaThemeIds } from "../../../ids/lc/themes-ids/lingua-portuguesa-themes-ids.js";
+import { linguaPortuguesaThemeIds } from "../../../ids/lc/themes-ids/lingua-portuguesa-ids.js";
 import type { Theme } from "../../../schemas/index.js";
 
 export const linguaPortuguesaThemes: Theme[] = [
