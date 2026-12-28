@@ -1,6 +1,6 @@
 import { usosDaLinguaThematicUnitIds } from "../../../../../ids/lc/thematic-unit-ids/lingua-portuguesa-theme-ids/usos-da-lingua-ids.js";
 import { tipologiaTextualThematicUnitTopicIds } from "../../../../../ids/lc/thematic-unit-topics-ids/lingua-portuguesa-theme-ids/usos-da-lingua-thematic-units-ids/tipologia-textual-ids.js";
-export const linguaPortuguesaThematicUnitTopics = [
+export const tipologiaTextualThematicUnitTopics = [
     {
         id: tipologiaTextualThematicUnitTopicIds.textoNarrativo,
         thematicUnitId: usosDaLinguaThematicUnitIds.linguagemTipologiaTextual,
@@ -74,4 +74,4 @@ export const linguaPortuguesaThematicUnitTopics = [
         order: 5,
     },
 ];
-//# sourceMappingURL=usos-da-lingua.js.map
+//# sourceMappingURL=tipologia-textual.js.map

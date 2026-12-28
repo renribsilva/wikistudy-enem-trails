@@ -2,7 +2,7 @@ import { usosDaLinguaThematicUnitIds } from "../../../../../ids/lc/thematic-unit
 import { tipologiaTextualThematicUnitTopicIds } from "../../../../../ids/lc/thematic-unit-topics-ids/lingua-portuguesa-theme-ids/usos-da-lingua-thematic-units-ids/tipologia-textual-ids.js";
 import type { ThematicUnitTopic } from "../../../../../schemas/index.js";
 
-export const linguaPortuguesaThematicUnitTopics: ThematicUnitTopic[] = [
+export const tipologiaTextualThematicUnitTopics: ThematicUnitTopic[] = [
   {
     id: tipologiaTextualThematicUnitTopicIds.textoNarrativo,
     thematicUnitId: usosDaLinguaThematicUnitIds.linguagemTipologiaTextual,

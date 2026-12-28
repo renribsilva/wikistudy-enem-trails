@@ -1,3 +1,3 @@
 export { linguaFaladaEscritaThematicUnitTopics } from "./lingua-falada-escrita.js";
-export { linguaPortuguesaThematicUnitTopics } from "./usos-da-lingua.js";
+export { tipologiaTextualThematicUnitTopics } from "./tipologia-textual.js";
 //# sourceMappingURL=index.js.map
