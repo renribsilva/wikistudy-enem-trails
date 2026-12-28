@@ -1,5 +1,8 @@
-import { getConceptById, getTopicsByConcept } from "../queries/index.js";
-import { lcTopics } from "../topics/index.js";
+import {
+  getConceptById,
+  getTopics,
+  getTopicsByConcept,
+} from "../queries/index.js";
 import type { EnemAreaCode } from "../types/index.js";
 import {
   computeCompetencyCoverage,
@@ -10,13 +13,11 @@ import { mappedSkills } from "./mappedSkills.js";
 
 export type { SkillCoverage, CompetencyCoverage } from "./coverage.js";
 
-const allTopics = () => Object.values(lcTopics).flat();
-
 /** Retorna `undefined` quando a habilidade não existe. */
 export function getSkillCoverage(skill: string, doneIds: readonly string[]) {
   if (!isSkill(skill)) return undefined;
 
-  return computeSkillCoverage(allTopics(), mappedSkills, skill, doneIds);
+  return computeSkillCoverage(getTopics(), mappedSkills, skill, doneIds);
 }
 
 /** Retorna `undefined` quando a competência não existe. */
@@ -26,7 +27,7 @@ export function getCompetencyCoverage(
   doneIds: readonly string[]
 ) {
   return computeCompetencyCoverage(
-    allTopics(),
+    getTopics(),
     mappedSkills,
     area,
     competence,

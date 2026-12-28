@@ -6,8 +6,10 @@ export type ConceptWithTopics = {
     /** Apenas os tópicos do conceito que atendem à consulta. */
     topics: Topic[];
 };
-/** Conceitos de uma área. Por enquanto, só LC tem conteúdo. */
-export declare function getConcepts(area: EnemAreaCode): readonly Concept[];
+/** Sem `area`, retorna os conceitos de todas as áreas. */
+export declare function getConcepts(area?: EnemAreaCode): readonly Concept[];
+/** Sem `area`, retorna os tópicos de todas as áreas. */
+export declare function getTopics(area?: EnemAreaCode): readonly Topic[];
 export declare function getConceptById(id: string): Concept | undefined;
 export declare function getTopicsByConcept(conceptId: string): readonly Topic[];
 export declare function getTopicById(id: string): Topic | undefined;

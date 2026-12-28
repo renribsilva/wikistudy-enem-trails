@@ -20,5 +20,5 @@ export { getConceptCoverage, getSkillCoverage, getCompetencyCoverage, } from "./
 // ============================================================
 // CONSULTAS
 // ============================================================
-export { getConcepts, getConceptById, getTopicsByConcept, getTopicById, getConceptByTopic, getConceptsBySkill, getConceptsByCompetency, getSkillsByConcept, } from "./queries/index.js";
+export { getConcepts, getTopics, getConceptById, getTopicsByConcept, getTopicById, getConceptByTopic, getConceptsBySkill, getConceptsByCompetency, getSkillsByConcept, } from "./queries/index.js";
 //# sourceMappingURL=index.js.map

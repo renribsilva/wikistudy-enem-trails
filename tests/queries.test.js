@@ -66,3 +66,13 @@ test("o README documenta todas as funções exportadas", () => {
     if (typeof value === "function") assert.ok(readme.includes(`${name}(`), name);
   }
 });
+
+test("sem área, traz tudo", () => {
+  const all = pkg.getTopics();
+
+  assert.equal(pkg.getConcepts().length, 2);
+  assert.equal(all.length, 14);
+  assert.deepEqual(all, pkg.getTopics("LC"));
+  assert.deepEqual(pkg.getTopics("MT"), []);
+  assert.deepEqual(pkg.getConcepts("toString"), []);
+});

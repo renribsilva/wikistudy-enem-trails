@@ -48,6 +48,7 @@ export type { ConceptCoverage, SkillCoverage, CompetencyCoverage } from "./progr
 
 export {
   getConcepts,
+  getTopics,
   getConceptById,
   getTopicsByConcept,
   getTopicById,

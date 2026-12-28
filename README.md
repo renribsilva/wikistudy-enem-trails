@@ -67,7 +67,10 @@ A matriz completa também está em `enemMatrix`.
 
 | Função | Retorna |
 |---|---|
+| `getConcepts()` | conceitos de todas as áreas |
 | `getConcepts(area)` | conceitos da área |
+| `getTopics()` | tópicos de todas as áreas |
+| `getTopics(area)` | tópicos da área |
 | `getConceptById(id)` | um conceito |
 | `getTopicsByConcept(conceptId)` | tópicos do conceito |
 | `getTopicById(id)` | um tópico |
@@ -77,8 +80,6 @@ A matriz completa também está em `enemMatrix`.
 | `getSkillsByConcept(conceptId)` | habilidades que o conceito desenvolve |
 
 Em `[{ concept, topics }]`, `topics` traz apenas os tópicos que desenvolvem a habilidade ou competência pedida.
-
-Os dados brutos também estão em `linguagensConcepts` e `lcTopics`.
 
 ### Cobertura
 

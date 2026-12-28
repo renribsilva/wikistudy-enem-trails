@@ -1,27 +1,35 @@
 import { linguagensConcepts } from "../concepts/lc.js";
-import { getSkills, getSkillsByCompetence } from "../matrix/index.js";
+import { getAreas, getSkills, getSkillsByCompetence } from "../matrix/index.js";
 import { lcTopics } from "../topics/index.js";
-/** Conceitos de uma área. Por enquanto, só LC tem conteúdo. */
+// Ao criar uma área, registre aqui os conceitos dela.
+const conceptsByArea = {
+    LC: linguagensConcepts,
+};
+/** Sem `area`, retorna os conceitos de todas as áreas. */
 export function getConcepts(area) {
-    return area === "LC" ? linguagensConcepts : [];
+    if (area === undefined)
+        return Object.values(conceptsByArea).flat();
+    return Object.hasOwn(conceptsByArea, area) ? conceptsByArea[area] : [];
+}
+/** Sem `area`, retorna os tópicos de todas as áreas. */
+export function getTopics(area) {
+    return getConcepts(area).flatMap((concept) => lcTopics[concept.id] ?? []);
 }
 export function getConceptById(id) {
-    return linguagensConcepts.find((concept) => concept.id === id);
+    return getConcepts().find((concept) => concept.id === id);
 }
 export function getTopicsByConcept(conceptId) {
     return getConceptById(conceptId) ? (lcTopics[conceptId] ?? []) : [];
 }
 export function getTopicById(id) {
-    return Object.values(lcTopics)
-        .flat()
-        .find((topic) => topic.id === id);
+    return getTopics().find((topic) => topic.id === id);
 }
 /** Conceito ao qual o tópico pertence. */
 export function getConceptByTopic(topicId) {
-    return linguagensConcepts.find((concept) => lcTopics[concept.id]?.some((topic) => topic.id === topicId));
+    return getConcepts().find((concept) => lcTopics[concept.id]?.some((topic) => topic.id === topicId));
 }
 function filterConcepts(skills) {
-    return linguagensConcepts.flatMap((concept) => {
+    return getConcepts().flatMap((concept) => {
         const topics = (lcTopics[concept.id] ?? []).filter((topic) => topic.skills.some((skill) => skills.has(skill)));
         return topics.length > 0 ? [{ concept, topics }] : [];
     });
@@ -37,6 +45,8 @@ export function getConceptsByCompetency(area, competence) {
 /** Habilidades desenvolvidas pelo conceito, na ordem da matriz. */
 export function getSkillsByConcept(conceptId) {
     const codes = new Set(getTopicsByConcept(conceptId).flatMap((topic) => topic.skills));
-    return getSkills("LC").filter((skill) => codes.has(skill.code));
+    return getAreas()
+        .flatMap((area) => getSkills(area.code))
+        .filter((skill) => codes.has(skill.code));
 }
 //# sourceMappingURL=index.js.map

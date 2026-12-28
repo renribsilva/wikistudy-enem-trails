@@ -9,6 +9,6 @@ export { TopicSchema } from "./schemas/topics/index.js";
 export type { Topic } from "./schemas/topics/index.js";
 export { getConceptCoverage, getSkillCoverage, getCompetencyCoverage, } from "./progress/index.js";
 export type { ConceptCoverage, SkillCoverage, CompetencyCoverage } from "./progress/index.js";
-export { getConcepts, getConceptById, getTopicsByConcept, getTopicById, getConceptByTopic, getConceptsBySkill, getConceptsByCompetency, getSkillsByConcept, } from "./queries/index.js";
+export { getConcepts, getTopics, getConceptById, getTopicsByConcept, getTopicById, getConceptByTopic, getConceptsBySkill, getConceptsByCompetency, getSkillsByConcept, } from "./queries/index.js";
 export type { ConceptWithTopics } from "./queries/index.js";
 //# sourceMappingURL=index.d.ts.map
