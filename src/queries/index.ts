@@ -6,7 +6,6 @@ import {
   linguagensThematicUnits,
   signosThematicUnits,
   usosDaLinguaThematicUnits,
-  sistemaDeSignosThematicUnitTopics,
   linguaPortuguesaThematicUnitTopics,
 } from "../learning-content/lc/index.js";
 
@@ -38,7 +37,6 @@ const thematicUnits: readonly ThematicUnit[] = [
 ];
 
 const thematicUnitTopics: readonly ThematicUnitTopic[] = [
-  ...sistemaDeSignosThematicUnitTopics,
   ...linguaPortuguesaThematicUnitTopics,
 ];
 

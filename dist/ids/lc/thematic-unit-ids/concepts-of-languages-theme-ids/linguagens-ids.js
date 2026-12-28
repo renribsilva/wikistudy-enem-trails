@@ -1,11 +1,10 @@
 export const linguagensThematicUnitsIds = {
-    sistemaDeSignos: "a9f2c700",
-    verbal: "1c2a77ab",
-    naoVerbal: "be62a4f9",
-    corporal: "6fa8ca99",
-    cruzamentos: "a29fb676",
-    digital: "29ebd23b",
-    mesmoTema: "bab9714e",
-    libras: "3f156824",
+    conceitoDeLinguagem: "a9f2c700",
+    significacaoColetiva: "1c2a77ab",
+    arbitrariedadeConvencao: "be62a4f9",
+    linguagemCorporal: "6fa8ca99",
+    signosIconicos: "a29fb676",
+    cruzamentoDeLinguagens: "29ebd23b",
+    linguagemDigital: "bab9714e",
 };
 //# sourceMappingURL=linguagens-ids.js.map

@@ -1,4 +1,4 @@
-import { conceptOfLanguagesModule, linguaPortuguesaModule, conceptsOfLanguages, linguaPortuguesaThemes, linguagensThematicUnits, signosThematicUnits, usosDaLinguaThematicUnits, sistemaDeSignosThematicUnitTopics, linguaPortuguesaThematicUnitTopics, } from "../learning-content/lc/index.js";
+import { conceptOfLanguagesModule, linguaPortuguesaModule, conceptsOfLanguages, linguaPortuguesaThemes, linguagensThematicUnits, signosThematicUnits, usosDaLinguaThematicUnits, linguaPortuguesaThematicUnitTopics, } from "../learning-content/lc/index.js";
 // ============================================================
 // DADOS CONSOLIDADOS
 // ============================================================
@@ -16,7 +16,6 @@ const thematicUnits = [
     ...usosDaLinguaThematicUnits,
 ];
 const thematicUnitTopics = [
-    ...sistemaDeSignosThematicUnitTopics,
     ...linguaPortuguesaThematicUnitTopics,
 ];
 // ============================================================
