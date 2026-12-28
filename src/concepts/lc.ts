@@ -1,4 +1,5 @@
 import { lcConceptIds } from "../ids/lc.js";
+import { deepFreeze } from "../utils/immutable.js";
 import type { Concept } from "../schemas/concepts/index.js";
 
 export const linguagensConcepts: Concept[] = [
@@ -15,3 +16,5 @@ export const linguagensConcepts: Concept[] = [
     pcnCompetency: "Representação e Comunicação",
   },
 ];
+
+deepFreeze(linguagensConcepts);

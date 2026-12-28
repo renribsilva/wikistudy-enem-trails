@@ -18,37 +18,84 @@ A ligação entre tópicos e habilidades é uma proposta deste projeto; não est
 
 Apenas Linguagens (LC): 2 conceitos e 14 tópicos.
 
-## Uso
+## Instalação
 
-```ts
-import { linguagensConcepts, lcTopics } from "wikistudy-enem-trails";
-
-const concept = linguagensConcepts[0];
-const topics = lcTopics[concept.id];
+```bash
+npm install github:renribsilva/wikistudy-enem-trails
 ```
 
-## Conceitos por competência do ENEM
+## Exemplo
 
 ```ts
-import { getConceptsByCompetency } from "wikistudy-enem-trails";
+import {
+  getConcepts,
+  getTopicsByConcept,
+  getConceptCoverage,
+} from "wikistudy-enem-trails";
 
-getConceptsByCompetency("LC", 5); // [{ concept, topics }]
+const [concept] = getConcepts("LC");
+const topics = getTopicsByConcept(concept.id);
+
+// A plataforma guarda os ids dos tópicos concluídos.
+const done = [topics[0].id];
+
+getConceptCoverage(concept.id, done);
+// { conceptId: "471316cd", done: 1, total: 8, ratio: 0.125 }
 ```
 
-`topics` traz apenas os tópicos do conceito que desenvolvem a competência.
+## API
 
-## Cobertura
+`area` é `"LC"`, `"CH"`, `"CN"` ou `"MT"`. A matriz cobre as quatro; conceitos e tópicos, por enquanto, só `"LC"`.
 
-```ts
-import { getSkillCoverage, getCompetencyCoverage } from "wikistudy-enem-trails";
+Quando não há resultado, funções de lista retornam `[]` e as de item único retornam `undefined`. Os dados são somente leitura.
 
-getSkillCoverage("LC_H1", idsConcluidos);    // { skill, done, total, ratio }
-getCompetencyCoverage("LC", 1, idsConcluidos); // { ratio, skills }
-```
+### Matriz do ENEM
 
-A cobertura indica quantos tópicos foram concluídos, não o domínio da habilidade. O pacote não guarda dados do estudante.
+| Função | Retorna |
+|---|---|
+| `getAreas()` | áreas, com `code` e `name` |
+| `getArea(area)` | uma área, com competências e habilidades |
+| `getCompetencies(area)` | competências da área |
+| `getCompetency(area, "LC_C1")` | uma competência |
+| `getSkills(area)` | habilidades da área |
+| `getSkillsByCompetence(area, 1)` | habilidades da competência de número 1 |
+| `getSkillByCode("LC_H1")` | uma habilidade |
 
-`ratio` é `null` até a habilidade ser marcada como completa em `src/progress/mappedSkills.ts`.
+A matriz completa também está em `enemMatrix`.
+
+### Conceitos e tópicos
+
+| Função | Retorna |
+|---|---|
+| `getConcepts(area)` | conceitos da área |
+| `getConceptById(id)` | um conceito |
+| `getTopicsByConcept(conceptId)` | tópicos do conceito |
+| `getTopicById(id)` | um tópico |
+| `getConceptByTopic(topicId)` | o conceito do tópico |
+| `getConceptsBySkill("LC_H1")` | `[{ concept, topics }]` |
+| `getConceptsByCompetency(area, 1)` | `[{ concept, topics }]` |
+| `getSkillsByConcept(conceptId)` | habilidades que o conceito desenvolve |
+
+Em `[{ concept, topics }]`, `topics` traz apenas os tópicos que desenvolvem a habilidade ou competência pedida.
+
+Os dados brutos também estão em `linguagensConcepts` e `lcTopics`.
+
+### Cobertura
+
+| Função | Retorna |
+|---|---|
+| `getConceptCoverage(conceptId, idsConcluidos)` | `{ conceptId, done, total, ratio }` |
+| `getSkillCoverage("LC_H1", idsConcluidos)` | `{ skill, done, total, ratio }` |
+| `getCompetencyCoverage(area, 1, idsConcluidos)` | `{ ratio, skills }` |
+
+- `ratio` vai de 0 a 1.
+- A cobertura indica quantos tópicos foram concluídos, não o domínio do assunto. O pacote não guarda dados do estudante.
+- Na habilidade, `ratio` é `null` até ela ser marcada como completa em `src/progress/mappedSkills.ts`.
+- Na competência, `ratio` é a média das habilidades, e é `null` se alguma delas não tiver porcentagem.
+
+### Validação e schemas
+
+`validateAllData()` e `validateEnemMatrix(matrix)` lançam erro em caso de inconsistência. `ConceptSchema`, `TopicSchema` e `PcnCompetencySchema` são schemas Zod.
 
 ## Desenvolvimento
 

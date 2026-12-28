@@ -1,4 +1,5 @@
 import { lcConceptIds } from "../ids/lc.js";
+import { deepFreeze } from "../utils/immutable.js";
 export const linguagensConcepts = [
     // Fonte: PCN+ Ensino Médio, Linguagens (2002), p. 39
     {
@@ -13,4 +14,5 @@ export const linguagensConcepts = [
         pcnCompetency: "Representação e Comunicação",
     },
 ];
+deepFreeze(linguagensConcepts);
 //# sourceMappingURL=lc.js.map

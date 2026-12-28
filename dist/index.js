@@ -16,9 +16,9 @@ export { TopicSchema } from "./schemas/topics/index.js";
 // ============================================================
 // COBERTURA
 // ============================================================
-export { getSkillCoverage, getCompetencyCoverage } from "./progress/index.js";
+export { getConceptCoverage, getSkillCoverage, getCompetencyCoverage, } from "./progress/index.js";
 // ============================================================
 // CONSULTAS
 // ============================================================
-export { getConceptsByCompetency } from "./queries/index.js";
+export { getConcepts, getConceptById, getTopicsByConcept, getTopicById, getConceptByTopic, getConceptsBySkill, getConceptsByCompetency, getSkillsByConcept, } from "./queries/index.js";
 //# sourceMappingURL=index.js.map
