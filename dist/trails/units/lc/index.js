@@ -5,33 +5,38 @@ import { linguagensTopics } from "../../topics/lc/index.js";
 export const linguagensH1Units = [
     {
         id: "lc-h1-t1",
-        title: "Linguagens verbais, visuais, sonoras e corporais",
+        title: "Linguagens: verbal, não verbal e digital",
         topics: linguagensTopics["lc-h1-t1"],
     },
     {
         id: "lc-h1-t2",
-        title: "Sistemas simbólicos e processos de significação",
+        title: "Signo e símbolo",
         topics: linguagensTopics["lc-h1-t2"],
     },
     {
         id: "lc-h1-t3",
-        title: "Elementos constitutivos das linguagens artísticas",
+        title: "Denotação e conotação",
         topics: linguagensTopics["lc-h1-t3"],
     },
     {
         id: "lc-h1-t4",
-        title: "Recursos expressivos e efeitos de sentido",
+        title: "Gramática das linguagens",
         topics: linguagensTopics["lc-h1-t4"],
     },
     {
         id: "lc-h1-t5",
-        title: "Gêneros e suportes dos sistemas de comunicação",
+        title: "Texto",
         topics: linguagensTopics["lc-h1-t5"],
     },
     {
         id: "lc-h1-t6",
-        title: "Linguagens e tecnologias da comunicação e informação",
+        title: "Interlocução, significação e dialogismo",
         topics: linguagensTopics["lc-h1-t6"],
+    },
+    {
+        id: "lc-h1-t7",
+        title: "Recursos expressivos das linguagens",
+        topics: linguagensTopics["lc-h1-t7"],
     },
 ];
 // ============================================================
