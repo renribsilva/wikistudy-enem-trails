@@ -1,87 +1,78 @@
-import { linguagensConcepts } from "../concepts/lc.js";
-import { lcConceptTopics } from "../concept-topics/index.js";
-import { linguagensModule, linguagensThemes, linguagensThematicUnits, linguagensThematicUnitTopics, } from "../learning-content/index.js";
+import { conceptOfLanguagesModule, linguaPortuguesaModule, conceptsOfLanguages, linguaPortuguesaThemes, linguagensThematicUnits, signosThematicUnits, usosDaLinguaThematicUnits, linguaPortuguesaThematicUnitTopics, } from "../learning-content/lc/index.js";
 // ============================================================
-// CONCEITOS
+// DADOS CONSOLIDADOS
 // ============================================================
-/** Conceitos cadastrados. */
-export function getConcepts() {
-    return linguagensConcepts;
-}
-export function getConceptById(id) {
-    return getConcepts().find((concept) => concept.id === id);
-}
-/** Tópicos de conceitos. */
-export function getConceptTopics() {
-    return Object.values(lcConceptTopics).flat();
-}
-export function getConceptTopicsByConcept(conceptId) {
-    return getConceptById(conceptId)
-        ? lcConceptTopics[conceptId] ?? []
-        : [];
-}
-export function getConceptTopicById(id) {
-    return getConceptTopics().find((topic) => topic.id === id);
-}
-export function getConceptByTopic(topicId) {
-    const topic = getConceptTopicById(topicId);
-    return topic ? getConceptById(topic.conceptId) : undefined;
-}
+const modules = [
+    conceptOfLanguagesModule,
+    linguaPortuguesaModule,
+];
+const themes = [
+    ...conceptsOfLanguages,
+    ...linguaPortuguesaThemes,
+];
+const thematicUnits = [
+    ...linguagensThematicUnits,
+    ...signosThematicUnits,
+    ...usosDaLinguaThematicUnits,
+];
+const thematicUnitTopics = [
+    ...linguaPortuguesaThematicUnitTopics,
+];
 // ============================================================
 // MÓDULOS
 // ============================================================
 export function getModules() {
-    return [linguagensModule];
+    return modules;
 }
 export function getModuleById(id) {
-    return getModules().find((module) => module.id === id);
+    return modules.find((module) => module.id === id);
 }
 // ============================================================
 // TEMAS
 // ============================================================
 export function getThemes() {
-    return linguagensThemes;
+    return themes;
 }
 export function getThemeById(id) {
-    return getThemes().find((theme) => theme.id === id);
+    return themes.find((theme) => theme.id === id);
 }
 export function getThemesByModule(moduleId) {
     return getModuleById(moduleId)
-        ? getThemes().filter((theme) => theme.moduleId === moduleId)
+        ? themes.filter((theme) => theme.moduleId === moduleId)
         : [];
 }
 // ============================================================
 // UNIDADES TEMÁTICAS
 // ============================================================
 export function getThematicUnits() {
-    return linguagensThematicUnits;
+    return thematicUnits;
 }
 export function getThematicUnitById(id) {
-    return getThematicUnits().find((unit) => unit.id === id);
+    return thematicUnits.find((unit) => unit.id === id);
 }
 export function getThematicUnitsByTheme(themeId) {
     return getThemeById(themeId)
-        ? getThematicUnits().filter((unit) => unit.themeId === themeId)
+        ? thematicUnits.filter((unit) => unit.themeId === themeId)
         : [];
 }
 // ============================================================
 // TÓPICOS DAS UNIDADES TEMÁTICAS
 // ============================================================
 export function getThematicUnitTopics() {
-    return linguagensThematicUnitTopics;
+    return thematicUnitTopics;
 }
 export function getThematicUnitTopicById(id) {
-    return getThematicUnitTopics().find((topic) => topic.id === id);
+    return thematicUnitTopics.find((topic) => topic.id === id);
 }
 export function getThematicUnitTopicsByUnit(thematicUnitId) {
     return getThematicUnitById(thematicUnitId)
-        ? getThematicUnitTopics().filter((topic) => topic.thematicUnitId === thematicUnitId)
+        ? thematicUnitTopics.filter((topic) => topic.thematicUnitId === thematicUnitId)
         : [];
 }
 /** Todos os tópicos das unidades temáticas de um tema. */
 export function getThematicUnitTopicsByTheme(themeId) {
     const unitIds = new Set(getThematicUnitsByTheme(themeId).map((unit) => unit.id));
-    return getThematicUnitTopics().filter((topic) => unitIds.has(topic.thematicUnitId));
+    return thematicUnitTopics.filter((topic) => unitIds.has(topic.thematicUnitId));
 }
 /** Tema ao qual pertence um tópico de unidade temática. */
 export function getThemeByThematicUnitTopic(topicId) {

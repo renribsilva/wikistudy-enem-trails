@@ -1,12 +1,4 @@
-import type { Concept, ConceptTopic, Module, Theme, ThematicUnit, ThematicUnitTopic } from "../schemas/index.js";
-/** Conceitos cadastrados. */
-export declare function getConcepts(): readonly Concept[];
-export declare function getConceptById(id: string): Concept | undefined;
-/** Tópicos de conceitos. */
-export declare function getConceptTopics(): readonly ConceptTopic[];
-export declare function getConceptTopicsByConcept(conceptId: string): readonly ConceptTopic[];
-export declare function getConceptTopicById(id: string): ConceptTopic | undefined;
-export declare function getConceptByTopic(topicId: string): Concept | undefined;
+import type { Module, Theme, ThematicUnit, ThematicUnitTopic } from "../schemas/index.js";
 export declare function getModules(): readonly Module[];
 export declare function getModuleById(id: string): Module | undefined;
 export declare function getThemes(): readonly Theme[];

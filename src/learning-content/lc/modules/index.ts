@@ -1,5 +1,5 @@
-import { lcModuleIds } from "../../ids/lc/modules-ids.js";
-import type { Module } from "../../schemas/index.js";
+import { lcModuleIds } from "../../../ids/lc/modules-ids.js";
+import type { Module } from "../../../schemas/index.js";
 
 export const conceptOfLanguagesModule: Module = {
   id: lcModuleIds.conceptsOfLanguages,

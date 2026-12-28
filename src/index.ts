@@ -15,9 +15,7 @@ export type * from "./types/index.js";
 // ============================================================
 
 export {
-  ConceptSchema,
   PcnCompetencySchema,
-  ConceptTopicSchema,
   ModuleSchema,
   ThemeSchema,
   ThematicUnitSchema,
@@ -25,9 +23,7 @@ export {
 } from "./schemas/index.js";
 
 export type {
-  Concept,
   PcnCompetency,
-  ConceptTopic,
   Module,
   Theme,
   ThematicUnit,
@@ -44,25 +40,10 @@ export {
 } from "./validation/index.js";
 
 // ============================================================
-// CONCEITOS (PCN+)
-// ============================================================
-
-export { linguagensConcepts } from "./concepts/lc.js";
-
-export {
-  lcConceptTopics,
-} from "./concept-topics/index.js";
-
-// ============================================================
 // LEARNING CONTENT
 // ============================================================
 
-export {
-  linguagensModule,
-  linguagensThemes,
-  linguagensThematicUnits,
-  linguagensThematicUnitTopics,
-} from "./learning-content/index.js";
+export * from "./learning-content/lc/index.js";
 
 // ============================================================
 // COBERTURA E PROGRESSO
@@ -79,19 +60,6 @@ export type {
   CompetencyCoverage,
   ThemeCoverage,
 } from "./progress/index.js";
-
-// ============================================================
-// CONSULTAS — CONCEITOS
-// ============================================================
-
-export {
-  getConcepts,
-  getConceptById,
-  getConceptTopics,
-  getConceptTopicsByConcept,
-  getConceptTopicById,
-  getConceptByTopic,
-} from "./queries/index.js";
 
 // ============================================================
 // CONSULTAS — LEARNING CONTENT

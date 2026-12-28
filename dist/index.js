@@ -5,28 +5,19 @@ export * from "./matrix/index.js";
 // ============================================================
 // SCHEMAS
 // ============================================================
-export { ConceptSchema, PcnCompetencySchema, ConceptTopicSchema, ModuleSchema, ThemeSchema, ThematicUnitSchema, ThematicUnitTopicSchema, } from "./schemas/index.js";
+export { PcnCompetencySchema, ModuleSchema, ThemeSchema, ThematicUnitSchema, ThematicUnitTopicSchema, } from "./schemas/index.js";
 // ============================================================
 // VALIDAÇÃO
 // ============================================================
 export { validateAllData, validateEnemMatrix, } from "./validation/index.js";
 // ============================================================
-// CONCEITOS (PCN+)
-// ============================================================
-export { linguagensConcepts } from "./concepts/lc.js";
-export { lcConceptTopics, } from "./concept-topics/index.js";
-// ============================================================
 // LEARNING CONTENT
 // ============================================================
-export { linguagensModule, linguagensThemes, linguagensThematicUnits, linguagensThematicUnitTopics, } from "./learning-content/index.js";
+export * from "./learning-content/lc/index.js";
 // ============================================================
 // COBERTURA E PROGRESSO
 // ============================================================
 export { getSkillCoverage, getCompetencyCoverage, getThemeCoverage, } from "./progress/index.js";
-// ============================================================
-// CONSULTAS — CONCEITOS
-// ============================================================
-export { getConcepts, getConceptById, getConceptTopics, getConceptTopicsByConcept, getConceptTopicById, getConceptByTopic, } from "./queries/index.js";
 // ============================================================
 // CONSULTAS — LEARNING CONTENT
 // ============================================================

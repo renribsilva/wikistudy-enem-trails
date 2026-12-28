@@ -8,7 +8,6 @@ try {
             console.log(`\n${label} (${items.length}): ${items.join(", ")}`);
         }
     };
-    show("Conceitos sem tópicos", gaps.conceptsWithoutTopics);
     show("Habilidades sem tópicos", gaps.skillsWithoutTopics);
     show("Habilidades com mapeamento incompleto", gaps.incompleteSkills);
 }

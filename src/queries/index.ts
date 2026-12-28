@@ -1,16 +1,16 @@
-import { linguagensConcepts } from "../concepts/lc.js";
-import { lcConceptTopics } from "../concept-topics/index.js";
-
 import {
-  linguagensModule,
-  linguagensThemes,
+  conceptOfLanguagesModule,
+  linguaPortuguesaModule,
+  conceptsOfLanguages,
+  linguaPortuguesaThemes,
   linguagensThematicUnits,
-  linguagensThematicUnitTopics,
-} from "../learning-content/index.js";
+  signosThematicUnits,
+  usosDaLinguaThematicUnits,
+  sistemaDeSignosThematicUnitTopics,
+  linguaPortuguesaThematicUnitTopics,
+} from "../learning-content/lc/index.js";
 
 import type {
-  Concept,
-  ConceptTopic,
   Module,
   Theme,
   ThematicUnit,
@@ -18,55 +18,40 @@ import type {
 } from "../schemas/index.js";
 
 // ============================================================
-// CONCEITOS
+// DADOS CONSOLIDADOS
 // ============================================================
 
-/** Conceitos cadastrados. */
-export function getConcepts(): readonly Concept[] {
-  return linguagensConcepts;
-}
+const modules: readonly Module[] = [
+  conceptOfLanguagesModule,
+  linguaPortuguesaModule,
+];
 
-export function getConceptById(id: string): Concept | undefined {
-  return getConcepts().find((concept) => concept.id === id);
-}
+const themes: readonly Theme[] = [
+  ...conceptsOfLanguages,
+  ...linguaPortuguesaThemes,
+];
 
-/** Tópicos de conceitos. */
-export function getConceptTopics(): readonly ConceptTopic[] {
-  return Object.values(lcConceptTopics).flat();
-}
+const thematicUnits: readonly ThematicUnit[] = [
+  ...linguagensThematicUnits,
+  ...signosThematicUnits,
+  ...usosDaLinguaThematicUnits,
+];
 
-export function getConceptTopicsByConcept(
-  conceptId: string
-): readonly ConceptTopic[] {
-  return getConceptById(conceptId)
-    ? lcConceptTopics[conceptId] ?? []
-    : [];
-}
-
-export function getConceptTopicById(
-  id: string
-): ConceptTopic | undefined {
-  return getConceptTopics().find((topic) => topic.id === id);
-}
-
-export function getConceptByTopic(
-  topicId: string
-): Concept | undefined {
-  const topic = getConceptTopicById(topicId);
-
-  return topic ? getConceptById(topic.conceptId) : undefined;
-}
+const thematicUnitTopics: readonly ThematicUnitTopic[] = [
+  ...sistemaDeSignosThematicUnitTopics,
+  ...linguaPortuguesaThematicUnitTopics,
+];
 
 // ============================================================
 // MÓDULOS
 // ============================================================
 
 export function getModules(): readonly Module[] {
-  return [linguagensModule];
+  return modules;
 }
 
 export function getModuleById(id: string): Module | undefined {
-  return getModules().find((module) => module.id === id);
+  return modules.find((module) => module.id === id);
 }
 
 // ============================================================
@@ -74,18 +59,18 @@ export function getModuleById(id: string): Module | undefined {
 // ============================================================
 
 export function getThemes(): readonly Theme[] {
-  return linguagensThemes;
+  return themes;
 }
 
 export function getThemeById(id: string): Theme | undefined {
-  return getThemes().find((theme) => theme.id === id);
+  return themes.find((theme) => theme.id === id);
 }
 
 export function getThemesByModule(
   moduleId: string
 ): readonly Theme[] {
   return getModuleById(moduleId)
-    ? getThemes().filter((theme) => theme.moduleId === moduleId)
+    ? themes.filter((theme) => theme.moduleId === moduleId)
     : [];
 }
 
@@ -94,20 +79,20 @@ export function getThemesByModule(
 // ============================================================
 
 export function getThematicUnits(): readonly ThematicUnit[] {
-  return linguagensThematicUnits;
+  return thematicUnits;
 }
 
 export function getThematicUnitById(
   id: string
 ): ThematicUnit | undefined {
-  return getThematicUnits().find((unit) => unit.id === id);
+  return thematicUnits.find((unit) => unit.id === id);
 }
 
 export function getThematicUnitsByTheme(
   themeId: string
 ): readonly ThematicUnit[] {
   return getThemeById(themeId)
-    ? getThematicUnits().filter((unit) => unit.themeId === themeId)
+    ? thematicUnits.filter((unit) => unit.themeId === themeId)
     : [];
 }
 
@@ -116,20 +101,20 @@ export function getThematicUnitsByTheme(
 // ============================================================
 
 export function getThematicUnitTopics(): readonly ThematicUnitTopic[] {
-  return linguagensThematicUnitTopics;
+  return thematicUnitTopics;
 }
 
 export function getThematicUnitTopicById(
   id: string
 ): ThematicUnitTopic | undefined {
-  return getThematicUnitTopics().find((topic) => topic.id === id);
+  return thematicUnitTopics.find((topic) => topic.id === id);
 }
 
 export function getThematicUnitTopicsByUnit(
   thematicUnitId: string
 ): readonly ThematicUnitTopic[] {
   return getThematicUnitById(thematicUnitId)
-    ? getThematicUnitTopics().filter(
+    ? thematicUnitTopics.filter(
       (topic) => topic.thematicUnitId === thematicUnitId
     )
     : [];
@@ -143,7 +128,7 @@ export function getThematicUnitTopicsByTheme(
     getThematicUnitsByTheme(themeId).map((unit) => unit.id)
   );
 
-  return getThematicUnitTopics().filter((topic) =>
+  return thematicUnitTopics.filter((topic) =>
     unitIds.has(topic.thematicUnitId)
   );
 }
