@@ -1,0 +1,14 @@
+import { lcModuleIds } from "../../ids/lc/modules-ids.js";
+import type { Module } from "../../schemas/index.js";
+
+export const conceptOfLanguagesModule: Module = {
+  id: lcModuleIds.conceptsOfLanguages,
+  title: "Conceitos estruturantes de Linguagens",
+  order: 1,
+};
+
+export const linguaPortuguesaModule: Module = {
+  id: lcModuleIds.linguaPortuguesa,
+  title: "Língua Portuguesa",
+  order: 2,
+};

@@ -10,7 +10,7 @@ test("cada área tem 30 habilidades", () => {
 });
 
 test("código inválido não quebra", () => {
-  for (const code of ["XX", "", "toString", undefined]) {
+  for (const code of ["XX", "", "toString"]) {
     assert.deepEqual(pkg.getSkills(code), []);
     assert.deepEqual(pkg.getSkillsByCompetence(code, 1), []);
     assert.deepEqual(pkg.getCompetencies(code), []);
@@ -23,4 +23,10 @@ test("a matriz não pode ser alterada", () => {
   assert.throws(() => { pkg.enemMatrix.id = "x"; }, TypeError);
   assert.throws(() => { pkg.getSkills("LC")[0].description = "x"; }, TypeError);
   assert.throws(() => { pkg.getCompetencies("LC").push({}); }, TypeError);
+});
+
+test("sem área, traz competências e habilidades de todas", () => {
+  assert.equal(pkg.getSkills().length, 120);
+  const total = pkg.getAreas().reduce((n, a) => n + pkg.getCompetencies(a.code).length, 0);
+  assert.equal(pkg.getCompetencies().length, total);
 });

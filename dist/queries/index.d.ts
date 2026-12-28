@@ -1,28 +1,25 @@
-import type { Concept } from "../schemas/concepts/index.js";
-import type { Topic } from "../schemas/topics/index.js";
-import type { EnemAreaCode } from "../types/index.js";
-export type ConceptWithTopics = {
-    concept: Concept;
-    /** Apenas os tópicos do conceito que atendem à consulta. */
-    topics: Topic[];
-};
-/** Sem `area`, retorna os conceitos de todas as áreas. */
-export declare function getConcepts(area?: EnemAreaCode): readonly Concept[];
-/** Sem `area`, retorna os tópicos de todas as áreas. */
-export declare function getTopics(area?: EnemAreaCode): readonly Topic[];
+import type { Concept, ConceptTopic, Module, Theme, ThematicUnit, ThematicUnitTopic } from "../schemas/index.js";
+/** Conceitos cadastrados. */
+export declare function getConcepts(): readonly Concept[];
 export declare function getConceptById(id: string): Concept | undefined;
-export declare function getTopicsByConcept(conceptId: string): readonly Topic[];
-export declare function getTopicById(id: string): Topic | undefined;
-/** Conceito ao qual o tópico pertence. */
+/** Tópicos de conceitos. */
+export declare function getConceptTopics(): readonly ConceptTopic[];
+export declare function getConceptTopicsByConcept(conceptId: string): readonly ConceptTopic[];
+export declare function getConceptTopicById(id: string): ConceptTopic | undefined;
 export declare function getConceptByTopic(topicId: string): Concept | undefined;
-/** Conceitos com pelo menos um tópico ligado à habilidade. */
-export declare function getConceptsBySkill(skillCode: string): ConceptWithTopics[];
-/** Conceitos com pelo menos um tópico ligado à competência do ENEM. */
-export declare function getConceptsByCompetency(area: EnemAreaCode, competence: number): ConceptWithTopics[];
-/** Habilidades desenvolvidas pelo conceito, na ordem da matriz. */
-export declare function getSkillsByConcept(conceptId: string): {
-    readonly code: string;
-    readonly competence: number;
-    readonly description: string;
-}[];
+export declare function getModules(): readonly Module[];
+export declare function getModuleById(id: string): Module | undefined;
+export declare function getThemes(): readonly Theme[];
+export declare function getThemeById(id: string): Theme | undefined;
+export declare function getThemesByModule(moduleId: string): readonly Theme[];
+export declare function getThematicUnits(): readonly ThematicUnit[];
+export declare function getThematicUnitById(id: string): ThematicUnit | undefined;
+export declare function getThematicUnitsByTheme(themeId: string): readonly ThematicUnit[];
+export declare function getThematicUnitTopics(): readonly ThematicUnitTopic[];
+export declare function getThematicUnitTopicById(id: string): ThematicUnitTopic | undefined;
+export declare function getThematicUnitTopicsByUnit(thematicUnitId: string): readonly ThematicUnitTopic[];
+/** Todos os tópicos das unidades temáticas de um tema. */
+export declare function getThematicUnitTopicsByTheme(themeId: string): readonly ThematicUnitTopic[];
+/** Tema ao qual pertence um tópico de unidade temática. */
+export declare function getThemeByThematicUnitTopic(topicId: string): Theme | undefined;
 //# sourceMappingURL=index.d.ts.map

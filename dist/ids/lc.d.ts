@@ -1,7 +1,7 @@
 export declare const lcModuleIds: {
     readonly linguaPortuguesa: "c84e2a91";
 };
-export declare const lcThemeIds: {
+export declare const lcLinguaPortuguesaThemeIds: {
     readonly usosDaLingua: "a73c91e2";
     readonly dialogoEntreTextos: "b82d47f1";
     readonly ensinoDeGramatica: "c51e83a6";

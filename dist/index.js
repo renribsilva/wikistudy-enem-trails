@@ -3,22 +3,32 @@
 // ============================================================
 export * from "./matrix/index.js";
 // ============================================================
-// VALIDAÇÃO — API PÚBLICA
+// SCHEMAS
+// ============================================================
+export { ConceptSchema, PcnCompetencySchema, ConceptTopicSchema, ModuleSchema, ThemeSchema, ThematicUnitSchema, ThematicUnitTopicSchema, } from "./schemas/index.js";
+// ============================================================
+// VALIDAÇÃO
 // ============================================================
 export { validateAllData, validateEnemMatrix, } from "./validation/index.js";
 // ============================================================
 // CONCEITOS (PCN+)
 // ============================================================
 export { linguagensConcepts } from "./concepts/lc.js";
-export { ConceptSchema, PcnCompetencySchema } from "./schemas/concepts/index.js";
-export { lcTopics } from "./concept-topics/index.js";
-export { TopicSchema } from "./schemas/topics/index.js";
+export { lcConceptTopics, } from "./concept-topics/index.js";
 // ============================================================
-// COBERTURA
+// LEARNING CONTENT
 // ============================================================
-export { getConceptCoverage, getSkillCoverage, getCompetencyCoverage, } from "./progress/index.js";
+export { linguagensModule, linguagensThemes, linguagensThematicUnits, linguagensThematicUnitTopics, } from "./learning-content/index.js";
 // ============================================================
-// CONSULTAS
+// COBERTURA E PROGRESSO
 // ============================================================
-export { getConcepts, getTopics, getConceptById, getTopicsByConcept, getTopicById, getConceptByTopic, getConceptsBySkill, getConceptsByCompetency, getSkillsByConcept, } from "./queries/index.js";
+export { getSkillCoverage, getCompetencyCoverage, getThemeCoverage, } from "./progress/index.js";
+// ============================================================
+// CONSULTAS — CONCEITOS
+// ============================================================
+export { getConcepts, getConceptById, getConceptTopics, getConceptTopicsByConcept, getConceptTopicById, getConceptByTopic, } from "./queries/index.js";
+// ============================================================
+// CONSULTAS — LEARNING CONTENT
+// ============================================================
+export { getModules, getModuleById, getThemes, getThemeById, getThemesByModule, getThematicUnits, getThematicUnitById, getThematicUnitsByTheme, getThematicUnitTopics, getThematicUnitTopicById, getThematicUnitTopicsByUnit, getThematicUnitTopicsByTheme, getThemeByThematicUnitTopic, } from "./queries/index.js";
 //# sourceMappingURL=index.js.map

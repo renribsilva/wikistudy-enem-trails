@@ -55,8 +55,10 @@ Quando não há resultado, funções de lista retornam `[]` e as de item único 
 |---|---|
 | `getAreas()` | áreas, com `code` e `name` |
 | `getArea(area)` | uma área, com competências e habilidades |
+| `getCompetencies()` | competências de todas as áreas |
 | `getCompetencies(area)` | competências da área |
 | `getCompetency(area, "LC_C1")` | uma competência |
+| `getSkills()` | habilidades de todas as áreas |
 | `getSkills(area)` | habilidades da área |
 | `getSkillsByCompetence(area, 1)` | habilidades da competência de número 1 |
 | `getSkillByCode("LC_H1")` | uma habilidade |

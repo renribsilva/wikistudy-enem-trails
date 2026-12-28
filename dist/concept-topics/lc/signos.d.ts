@@ -1,3 +1,3 @@
-import type { Topic } from "../../schemas/topics/index.js";
-export declare const signosTopicList: Topic[];
+import type { ConceptTopic } from "../../schemas/index.js";
+export declare const signosTopicList: ConceptTopic[];
 //# sourceMappingURL=signos.d.ts.map

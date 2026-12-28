@@ -4,7 +4,7 @@ import {
   linguagensThematicUnitTopics,
 } from "../learning-content/index.js";
 
-import { getSkills } from "../matrix/index.js";
+import { enemMatrix, getSkills } from "../matrix/index.js";
 import { mappedSkills } from "../progress/mappedSkills.js";
 
 import {
@@ -27,7 +27,7 @@ import { validateLearningContent } from "./learning-content.js";
  * Conteúdo ainda não escrito não é erro.
  */
 export function validateAllData(): void {
-  validateEnemMatrix();
+  validateEnemMatrix(enemMatrix);
 
   const ids = new Set<string>();
 
@@ -115,8 +115,6 @@ export function validateAllData(): void {
 
 /** Lista o que ainda falta escrever. Não são erros. */
 export function getGaps() {
-  const conceptTopics = Object.values(lcConceptTopics).flat();
-
   const developed = new Set(
     linguagensThematicUnitTopics.flatMap((topic) => topic.skills)
   );

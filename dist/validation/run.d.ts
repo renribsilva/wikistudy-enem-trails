@@ -1,7 +1,8 @@
 /**
- * Valida a matriz do ENEM, os conceitos e os tópicos.
+ * Valida a matriz do ENEM, os conceitos, os tópicos de conceitos
+ * e toda a estrutura de learning content.
  *
- * Reprova erros (ids repetidos, conceito ou habilidade inexistente).
+ * Reprova erros estruturais e referências inexistentes.
  * Conteúdo ainda não escrito não é erro.
  */
 export declare function validateAllData(): void;

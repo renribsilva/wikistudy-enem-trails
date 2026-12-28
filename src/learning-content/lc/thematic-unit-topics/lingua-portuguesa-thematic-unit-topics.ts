@@ -1,13 +1,13 @@
 import type { ThematicUnitTopic } from "../../schemas/index.js";
 import {
-  lcThematicUnitIds,
-  lcThematicUnitTopicIds,
-} from "../../ids/lc.js";
+} from "../../ids/lc/modules-ids.js";
+import { tipologiaTextualThematicUnitTopicIds } from "../../ids/lc/thematic-unit-topics-ids/lingua-portuguesa/usos-da-lingua/tipologia-textual-thematic-unit-topics-ids.js";
+import { usosDaLinguaThematicUnitIds } from "../../ids/lc/thematic-unit-ids/lingua-portuguesa/usos-da-lingua-thematic-unit-ids.js";
 
-export const linguagensThematicUnitTopics: ThematicUnitTopic[] = [
+export const linguaPortuguesaThematicUnitTopics: ThematicUnitTopic[] = [
   {
-    id: lcThematicUnitTopicIds.textoNarrativo,
-    thematicUnitId: lcThematicUnitIds.linguagemTipologiaTextual,
+    id: tipologiaTextualThematicUnitTopicIds.textoNarrativo,
+    thematicUnitId: usosDaLinguaThematicUnitIds.linguagemTipologiaTextual,
     title: "Texto narrativo",
     keywords: [
       "narração",
@@ -21,8 +21,8 @@ export const linguagensThematicUnitTopics: ThematicUnitTopic[] = [
     order: 1,
   },
   {
-    id: lcThematicUnitTopicIds.textoDescritivo,
-    thematicUnitId: lcThematicUnitIds.linguagemTipologiaTextual,
+    id: tipologiaTextualThematicUnitTopicIds.textoDescritivo,
+    thematicUnitId: usosDaLinguaThematicUnitIds.linguagemTipologiaTextual,
     title: "Texto descritivo",
     keywords: [
       "descrição",
@@ -35,8 +35,8 @@ export const linguagensThematicUnitTopics: ThematicUnitTopic[] = [
     order: 2,
   },
   {
-    id: lcThematicUnitTopicIds.textoExpositivo,
-    thematicUnitId: lcThematicUnitIds.linguagemTipologiaTextual,
+    id: tipologiaTextualThematicUnitTopicIds.textoExpositivo,
+    thematicUnitId: usosDaLinguaThematicUnitIds.linguagemTipologiaTextual,
     title: "Texto expositivo",
     keywords: [
       "exposição",
@@ -49,8 +49,8 @@ export const linguagensThematicUnitTopics: ThematicUnitTopic[] = [
     order: 3,
   },
   {
-    id: lcThematicUnitTopicIds.textoArgumentativo,
-    thematicUnitId: lcThematicUnitIds.linguagemTipologiaTextual,
+    id: tipologiaTextualThematicUnitTopicIds.textoArgumentativo,
+    thematicUnitId: usosDaLinguaThematicUnitIds.linguagemTipologiaTextual,
     title: "Texto argumentativo",
     keywords: [
       "argumentação",
@@ -64,8 +64,8 @@ export const linguagensThematicUnitTopics: ThematicUnitTopic[] = [
     order: 4,
   },
   {
-    id: lcThematicUnitTopicIds.textoInjuntivo,
-    thematicUnitId: lcThematicUnitIds.linguagemTipologiaTextual,
+    id: tipologiaTextualThematicUnitTopicIds.textoInjuntivo,
+    thematicUnitId: usosDaLinguaThematicUnitIds.linguagemTipologiaTextual,
     title: "Texto injuntivo",
     keywords: [
       "injunção",

@@ -1,6 +1,9 @@
 import type { EnemAreaCode } from "../../types/index.js";
-/** Retorna uma lista vazia quando o código não é de uma área. */
-export declare function getSkills(areaCode: EnemAreaCode): readonly {
+/**
+ * Sem `areaCode`, retorna as habilidades de todas as áreas.
+ * Retorna uma lista vazia quando o código não é de uma área.
+ */
+export declare function getSkills(areaCode?: EnemAreaCode): readonly {
     readonly code: string;
     readonly competence: number;
     readonly description: string;

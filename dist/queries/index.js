@@ -1,52 +1,94 @@
 import { linguagensConcepts } from "../concepts/lc.js";
-import { getAreas, getSkills, getSkillsByCompetence } from "../matrix/index.js";
-import { lcTopics } from "../concept-topics/index.js";
-// Ao criar uma área, registre aqui os conceitos dela.
-const conceptsByArea = {
-    LC: linguagensConcepts,
-};
-/** Sem `area`, retorna os conceitos de todas as áreas. */
-export function getConcepts(area) {
-    if (area === undefined)
-        return Object.values(conceptsByArea).flat();
-    return Object.hasOwn(conceptsByArea, area) ? conceptsByArea[area] : [];
-}
-/** Sem `area`, retorna os tópicos de todas as áreas. */
-export function getTopics(area) {
-    return getConcepts(area).flatMap((concept) => lcTopics[concept.id] ?? []);
+import { lcConceptTopics } from "../concept-topics/index.js";
+import { linguagensModule, linguagensThemes, linguagensThematicUnits, linguagensThematicUnitTopics, } from "../learning-content/index.js";
+// ============================================================
+// CONCEITOS
+// ============================================================
+/** Conceitos cadastrados. */
+export function getConcepts() {
+    return linguagensConcepts;
 }
 export function getConceptById(id) {
     return getConcepts().find((concept) => concept.id === id);
 }
-export function getTopicsByConcept(conceptId) {
-    return getConceptById(conceptId) ? (lcTopics[conceptId] ?? []) : [];
+/** Tópicos de conceitos. */
+export function getConceptTopics() {
+    return Object.values(lcConceptTopics).flat();
 }
-export function getTopicById(id) {
-    return getTopics().find((topic) => topic.id === id);
+export function getConceptTopicsByConcept(conceptId) {
+    return getConceptById(conceptId)
+        ? lcConceptTopics[conceptId] ?? []
+        : [];
 }
-/** Conceito ao qual o tópico pertence. */
+export function getConceptTopicById(id) {
+    return getConceptTopics().find((topic) => topic.id === id);
+}
 export function getConceptByTopic(topicId) {
-    return getConcepts().find((concept) => lcTopics[concept.id]?.some((topic) => topic.id === topicId));
+    const topic = getConceptTopicById(topicId);
+    return topic ? getConceptById(topic.conceptId) : undefined;
 }
-function filterConcepts(skills) {
-    return getConcepts().flatMap((concept) => {
-        const topics = (lcTopics[concept.id] ?? []).filter((topic) => topic.skills.some((skill) => skills.has(skill)));
-        return topics.length > 0 ? [{ concept, topics }] : [];
-    });
+// ============================================================
+// MÓDULOS
+// ============================================================
+export function getModules() {
+    return [linguagensModule];
 }
-/** Conceitos com pelo menos um tópico ligado à habilidade. */
-export function getConceptsBySkill(skillCode) {
-    return filterConcepts(new Set([skillCode]));
+export function getModuleById(id) {
+    return getModules().find((module) => module.id === id);
 }
-/** Conceitos com pelo menos um tópico ligado à competência do ENEM. */
-export function getConceptsByCompetency(area, competence) {
-    return filterConcepts(new Set(getSkillsByCompetence(area, competence).map((skill) => skill.code)));
+// ============================================================
+// TEMAS
+// ============================================================
+export function getThemes() {
+    return linguagensThemes;
 }
-/** Habilidades desenvolvidas pelo conceito, na ordem da matriz. */
-export function getSkillsByConcept(conceptId) {
-    const codes = new Set(getTopicsByConcept(conceptId).flatMap((topic) => topic.skills));
-    return getAreas()
-        .flatMap((area) => getSkills(area.code))
-        .filter((skill) => codes.has(skill.code));
+export function getThemeById(id) {
+    return getThemes().find((theme) => theme.id === id);
+}
+export function getThemesByModule(moduleId) {
+    return getModuleById(moduleId)
+        ? getThemes().filter((theme) => theme.moduleId === moduleId)
+        : [];
+}
+// ============================================================
+// UNIDADES TEMÁTICAS
+// ============================================================
+export function getThematicUnits() {
+    return linguagensThematicUnits;
+}
+export function getThematicUnitById(id) {
+    return getThematicUnits().find((unit) => unit.id === id);
+}
+export function getThematicUnitsByTheme(themeId) {
+    return getThemeById(themeId)
+        ? getThematicUnits().filter((unit) => unit.themeId === themeId)
+        : [];
+}
+// ============================================================
+// TÓPICOS DAS UNIDADES TEMÁTICAS
+// ============================================================
+export function getThematicUnitTopics() {
+    return linguagensThematicUnitTopics;
+}
+export function getThematicUnitTopicById(id) {
+    return getThematicUnitTopics().find((topic) => topic.id === id);
+}
+export function getThematicUnitTopicsByUnit(thematicUnitId) {
+    return getThematicUnitById(thematicUnitId)
+        ? getThematicUnitTopics().filter((topic) => topic.thematicUnitId === thematicUnitId)
+        : [];
+}
+/** Todos os tópicos das unidades temáticas de um tema. */
+export function getThematicUnitTopicsByTheme(themeId) {
+    const unitIds = new Set(getThematicUnitsByTheme(themeId).map((unit) => unit.id));
+    return getThematicUnitTopics().filter((topic) => unitIds.has(topic.thematicUnitId));
+}
+/** Tema ao qual pertence um tópico de unidade temática. */
+export function getThemeByThematicUnitTopic(topicId) {
+    const topic = getThematicUnitTopicById(topicId);
+    if (!topic)
+        return undefined;
+    const unit = getThematicUnitById(topic.thematicUnitId);
+    return unit ? getThemeById(unit.themeId) : undefined;
 }
 //# sourceMappingURL=index.js.map

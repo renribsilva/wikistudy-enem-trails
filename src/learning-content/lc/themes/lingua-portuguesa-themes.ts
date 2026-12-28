@@ -1,33 +1,30 @@
-import { lcModuleIds, lcThemeIds } from "../../ids/lc.js";
-import type { Theme } from "../../schemas/index.js";
+import { lcModuleIds } from "../../../ids/lc/modules-ids.js";
+import { linguaPortuguesaThemeIds } from "../../../ids/lc/themes-ids/lingua-portuguesa-themes-ids.js";
+import type { Theme } from "../../../schemas/index.js";
 
-export const linguagensThemes: Theme[] = [
+export const linguaPortuguesaThemes: Theme[] = [
   {
-    id: lcThemeIds.usosDaLingua,
+    id: linguaPortuguesaThemeIds.usosDaLingua,
     moduleId: lcModuleIds.linguaPortuguesa,
     title: "Usos da língua",
     order: 1,
-    prerequisiteConceptIds: [],
   },
   {
-    id: lcThemeIds.dialogoEntreTextos,
+    id: linguaPortuguesaThemeIds.dialogoEntreTextos,
     moduleId: lcModuleIds.linguaPortuguesa,
     title: "Diálogo entre textos: um exercício de leitura",
     order: 2,
-    prerequisiteConceptIds: [],
   },
   {
-    id: lcThemeIds.ensinoDeGramatica,
+    id: linguaPortuguesaThemeIds.ensinoDeGramatica,
     moduleId: lcModuleIds.linguaPortuguesa,
     title: "Ensino de gramática: algumas reflexões",
     order: 3,
-    prerequisiteConceptIds: [],
   },
   {
-    id: lcThemeIds.textoImaginarioPatrimonioCultural,
+    id: linguaPortuguesaThemeIds.textoImaginarioPatrimonioCultural,
     moduleId: lcModuleIds.linguaPortuguesa,
     title: "O texto como representação do imaginário e a construção do patrimônio cultural",
     order: 4,
-    prerequisiteConceptIds: [],
   },
 ];
