@@ -1,0 +1,146 @@
+diff --git a/src/trails/keywords/lc/index.ts b/src/trails/keywords/lc/index.ts
+index 052128b..7dbc552 100644
+--- a/src/trails/keywords/lc/index.ts
++++ b/src/trails/keywords/lc/index.ts
+@@ -141,6 +141,13 @@ export const linguagensKeywords: Record<string, string[]> = {
+     "norma",
+   ],
+ 
++  "lc-h1-t4-p5": [
++    "oralidade",
++    "escrita",
++    "modalidade",
++    "letramento",
++  ],
++
+   // ============================================================
+   // H1 — UNIDADE 5
+   // ============================================================
+@@ -172,6 +179,13 @@ export const linguagensKeywords: Record<string, string[]> = {
+     "estilo",
+   ],
+ 
++  "lc-h1-t5-p5": [
++    "gênero textual",
++    "tema",
++    "estrutura composicional",
++    "estilo",
++  ],
++
+   // ============================================================
+   // H1 — UNIDADE 6
+   // ============================================================
+@@ -201,4 +215,36 @@ export const linguagensKeywords: Record<string, string[]> = {
+     "tradição",
+     "ruptura",
+   ],
++
++  // ============================================================
++  // H1 — UNIDADE 7
++  // ============================================================
++
++  "lc-h1-t7-p1": [
++    "recursos expressivos",
++    "efeito de sentido",
++    "sonoridade",
++    "entrelinhas",
++  ],
++
++  "lc-h1-t7-p2": [
++    "contexto",
++    "intenção",
++    "metáfora",
++    "eficácia",
++  ],
++
++  "lc-h1-t7-p3": [
++    "comparação",
++    "texto literário",
++    "imagem",
++    "semelhanças e diferenças",
++  ],
++
++  "lc-h1-t7-p4": [
++    "suporte",
++    "mídia",
++    "adaptação",
++    "elementos expressivos",
++  ],
+ };
+diff --git a/src/trails/topics/lc/h1.ts b/src/trails/topics/lc/h1.ts
+index 618d940..5c1a72e 100644
+--- a/src/trails/topics/lc/h1.ts
++++ b/src/trails/topics/lc/h1.ts
+@@ -129,6 +129,11 @@ export const linguagensH1Topics: Record<string, LearningTopic[]> = {
+       title: "Erro, inadequação e estilo",
+       keywords: linguagensKeywords["lc-h1-t4-p4"],
+     },
++    {
++      id: "lc-h1-t4-p5",
++      title: "Modalidades oral e escrita da língua",
++      keywords: linguagensKeywords["lc-h1-t4-p5"],
++    },
+   ],
+ 
+   // ============================================================
+@@ -157,6 +162,11 @@ export const linguagensH1Topics: Record<string, LearningTopic[]> = {
+       title: "Padrões formais, desvios e marcas de estilo",
+       keywords: linguagensKeywords["lc-h1-t5-p4"],
+     },
++    {
++      id: "lc-h1-t5-p5",
++      title: "Gênero textual: tema, composição e estilo",
++      keywords: linguagensKeywords["lc-h1-t5-p5"],
++    },
+   ],
+ 
+   // ============================================================
+@@ -186,4 +196,32 @@ export const linguagensH1Topics: Record<string, LearningTopic[]> = {
+       keywords: linguagensKeywords["lc-h1-t6-p4"],
+     },
+   ],
++
++  // ============================================================
++  // H1 — UNIDADE 7
++  // Recursos expressivos das linguagens (PCN+, p. 33, 59, 63 e 65)
++  // ============================================================
++
++  "lc-h1-t7": [
++    {
++      id: "lc-h1-t7-p1",
++      title: "Recursos expressivos e efeitos de sentido",
++      keywords: linguagensKeywords["lc-h1-t7-p1"],
++    },
++    {
++      id: "lc-h1-t7-p2",
++      title: "Eficácia dos recursos conforme o contexto e a intenção",
++      keywords: linguagensKeywords["lc-h1-t7-p2"],
++    },
++    {
++      id: "lc-h1-t7-p3",
++      title: "Comparação de recursos entre linguagens verbais e não verbais",
++      keywords: linguagensKeywords["lc-h1-t7-p3"],
++    },
++    {
++      id: "lc-h1-t7-p4",
++      title: "Elementos expressivos próprios de cada suporte",
++      keywords: linguagensKeywords["lc-h1-t7-p4"],
++    },
++  ],
+ };
+diff --git a/src/trails/units/lc/index.ts b/src/trails/units/lc/index.ts
+index 507b897..772613d 100644
+--- a/src/trails/units/lc/index.ts
++++ b/src/trails/units/lc/index.ts
+@@ -36,6 +36,11 @@ export const linguagensH1Units: LearningUnit[] = [
+     title: "Interlocução, significação e dialogismo",
+     topics: linguagensTopics["lc-h1-t6"],
+   },
++  {
++    id: "lc-h1-t7",
++    title: "Recursos expressivos das linguagens",
++    topics: linguagensTopics["lc-h1-t7"],
++  },
+ ];
+ 
+ // ============================================================

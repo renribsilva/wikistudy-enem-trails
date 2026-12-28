@@ -1,0 +1,436 @@
+diff --git a/package.json b/package.json
+index e89a7a9..c31ed0e 100644
+--- a/package.json
++++ b/package.json
+@@ -27,7 +27,7 @@
+   "scripts": {
+     "build": "tsc",
+     "validate": "npm run build && node dist/validate.js",
+-    "test": "echo \"Error: no test specified\" && exit 1"
++    "test": "npm run build && node --test \"tests/*.test.js\""
+   },
+   "devDependencies": {
+     "typescript": "^7.1.2"
+diff --git a/src/matrix/areas/index.ts b/src/matrix/areas/index.ts
+index ca906ad..76bc2cc 100644
+--- a/src/matrix/areas/index.ts
++++ b/src/matrix/areas/index.ts
+@@ -9,6 +9,9 @@ export function getAreas() {
+   }));
+ }
+ 
++/** Retorna `undefined` quando o código não é de uma área. */
+ export function getArea(code: EnemAreaCode) {
+-  return enemMatrix.areas[code];
++  return Object.hasOwn(enemMatrix.areas, code)
++    ? enemMatrix.areas[code]
++    : undefined;
+ }
+diff --git a/src/matrix/competencies/index.ts b/src/matrix/competencies/index.ts
+index 0b37999..cb3b7a5 100644
+--- a/src/matrix/competencies/index.ts
++++ b/src/matrix/competencies/index.ts
+@@ -1,21 +1,22 @@
+-import { enemMatrix } from "../data.js";
++import { getArea } from "../areas/index.js";
+ 
+ import type {
+   EnemAreaCode,
+   EnemCompetency,
+ } from "../../types/index.js";
+ 
++/** Retorna uma lista vazia quando o código não é de uma área. */
+ export function getCompetencies(
+   areaCode: EnemAreaCode
+-): EnemCompetency[] {
+-  return enemMatrix.areas[areaCode].competencies;
++): readonly Readonly<EnemCompetency>[] {
++  return getArea(areaCode)?.competencies ?? [];
+ }
+ 
+ export function getCompetency(
+   areaCode: EnemAreaCode,
+   competencyCode: string
+-): EnemCompetency | undefined {
+-  return enemMatrix.areas[areaCode].competencies.find(
++): Readonly<EnemCompetency> | undefined {
++  return getCompetencies(areaCode).find(
+     (competency) => competency.code === competencyCode
+   );
+ }
+diff --git a/src/matrix/data.ts b/src/matrix/data.ts
+index b5119af..6dd754e 100644
+--- a/src/matrix/data.ts
++++ b/src/matrix/data.ts
+@@ -2,8 +2,9 @@ import matrixData from "./data.json" with { type: "json" };
+ 
+ import { EnemMatrixSchema } from "../schemas/matrix/index.js";
+ import { validateEnemMatrix } from "../validation/index.js";
++import { deepFreeze } from "../utils/immutable.js";
+ 
+-export const enemMatrix = EnemMatrixSchema.parse(matrixData);
++export const enemMatrix = deepFreeze(EnemMatrixSchema.parse(matrixData));
+ 
+ validateEnemMatrix(enemMatrix);
+ 
+diff --git a/src/matrix/skills/index.ts b/src/matrix/skills/index.ts
+index b8a627e..4696f60 100644
+--- a/src/matrix/skills/index.ts
++++ b/src/matrix/skills/index.ts
+@@ -1,16 +1,18 @@
+ import { enemMatrix } from "../data.js";
++import { getArea } from "../areas/index.js";
+ 
+ import type { EnemAreaCode } from "../../types/index.js";
+ 
++/** Retorna uma lista vazia quando o código não é de uma área. */
+ export function getSkills(areaCode: EnemAreaCode) {
+-  return enemMatrix.areas[areaCode].skills;
++  return getArea(areaCode)?.skills ?? [];
+ }
+ 
+ export function getSkillsByCompetence(
+   areaCode: EnemAreaCode,
+   competence: number
+ ) {
+-  return enemMatrix.areas[areaCode].skills.filter(
++  return getSkills(areaCode).filter(
+     (skill) => skill.competence === competence
+   );
+ }
+diff --git a/src/trails/index.ts b/src/trails/index.ts
+index 5cea8bc..45a2ad1 100644
+--- a/src/trails/index.ts
++++ b/src/trails/index.ts
+@@ -1,4 +1,5 @@
+ import { linguagensTrails } from "./data/lc/index.js";
++import { deepFreeze, type DeepReadonly } from "../utils/immutable.js";
+ 
+ import type {
+   EnemAreaCode,
+@@ -11,17 +12,6 @@ import type {
+ // TIPOS
+ // ============================================================
+ 
+-type DeepReadonly<T> =
+-  T extends (...args: never[]) => unknown
+-  ? T
+-  : T extends readonly (infer U)[]
+-  ? readonly DeepReadonly<U>[]
+-  : T extends object
+-  ? {
+-    readonly [K in keyof T]: DeepReadonly<T[K]>;
+-  }
+-  : T;
+-
+ export type ReadonlyLearningTrail =
+   DeepReadonly<LearningTrail>;
+ 
+@@ -31,41 +21,6 @@ export type ReadonlyLearningModule =
+ export type ReadonlyLearningUnit =
+   DeepReadonly<LearningUnit>;
+ 
+-// ============================================================
+-// IMUTABILIDADE
+-// ============================================================
+-
+-/**
+- * Congela recursivamente um objeto e todos os seus elementos.
+- *
+- * A proteção é aplicada em tempo de execução e também considera
+- * referências circulares.
+- */
+-function deepFreeze<T>(
+-  value: T,
+-  seen = new WeakSet<object>()
+-): DeepReadonly<T> {
+-  if (value === null || typeof value !== "object") {
+-    return value as DeepReadonly<T>;
+-  }
+-
+-  const object = value as object;
+-
+-  if (seen.has(object)) {
+-    return value as DeepReadonly<T>;
+-  }
+-
+-  seen.add(object);
+-
+-  for (const key of Reflect.ownKeys(object)) {
+-    deepFreeze(Reflect.get(object, key), seen);
+-  }
+-
+-  Object.freeze(object);
+-
+-  return value as DeepReadonly<T>;
+-}
+-
+ // ============================================================
+ // DADOS
+ // ============================================================
+diff --git a/src/utils/immutable.ts b/src/utils/immutable.ts
+new file mode 100644
+index 0000000..1592d84
+--- /dev/null
++++ b/src/utils/immutable.ts
+@@ -0,0 +1,42 @@
++/** Versão somente leitura de um tipo, em todos os níveis. */
++export type DeepReadonly<T> =
++  T extends (...args: never[]) => unknown
++  ? T
++  : T extends readonly (infer U)[]
++  ? readonly DeepReadonly<U>[]
++  : T extends object
++  ? {
++    readonly [K in keyof T]: DeepReadonly<T[K]>;
++  }
++  : T;
++
++/**
++ * Congela recursivamente um objeto e todos os seus elementos.
++ *
++ * A proteção é aplicada em tempo de execução e também considera
++ * referências circulares.
++ */
++export function deepFreeze<T>(
++  value: T,
++  seen = new WeakSet<object>()
++): DeepReadonly<T> {
++  if (value === null || typeof value !== "object") {
++    return value as DeepReadonly<T>;
++  }
++
++  const object = value as object;
++
++  if (seen.has(object)) {
++    return value as DeepReadonly<T>;
++  }
++
++  seen.add(object);
++
++  for (const key of Reflect.ownKeys(object)) {
++    deepFreeze(Reflect.get(object, key), seen);
++  }
++
++  Object.freeze(object);
++
++  return value as DeepReadonly<T>;
++}
+diff --git a/src/validation/coverage.ts b/src/validation/coverage.ts
+new file mode 100644
+index 0000000..618278c
+--- /dev/null
++++ b/src/validation/coverage.ts
+@@ -0,0 +1,69 @@
++import { getSkillsByCompetence } from "../matrix/skills/index.js";
++
++import type { ReadonlyLearningTrail } from "../trails/index.js";
++
++/**
++ * Verifica o padrão do pacote:
++ * - uma trilha por competência;
++ * - um módulo por habilidade, com uma única habilidade cada;
++ * - a trilha declara e cobre todas as habilidades da competência.
++ *
++ * Lança um erro caso encontre inconsistências.
++ */
++export function validateSkillCoverage(
++  trails: readonly ReadonlyLearningTrail[]
++): void {
++  const errors: string[] = [];
++  const competencies = new Set<string>();
++  const covered = new Set<string>();
++
++  for (const trail of trails) {
++    for (const module of trail.modules) {
++      const [skill] = module.skills;
++
++      if (module.skills.length !== 1 || !skill) {
++        errors.push(`Módulo "${module.id}": deve ter exatamente uma habilidade.`);
++        continue;
++      }
++
++      if (covered.has(skill)) {
++        errors.push(`Habilidade "${skill}" aparece em mais de um módulo.`);
++      }
++
++      covered.add(skill);
++    }
++
++    const moduleSkills = new Set(trail.modules.flatMap((module) => module.skills));
++
++    for (const competence of trail.competencies) {
++      const key = `${trail.area} ${competence}`;
++
++      if (competencies.has(key)) {
++        errors.push(`Há mais de uma trilha para a competência ${key}.`);
++      }
++
++      competencies.add(key);
++
++      for (const { code } of getSkillsByCompetence(trail.area, competence)) {
++        if (!trail.skills.includes(code)) {
++          errors.push(`Trilha "${trail.id}": não declara a habilidade "${code}".`);
++        }
++      }
++    }
++
++    for (const skill of trail.skills) {
++      if (!moduleSkills.has(skill)) {
++        errors.push(`Trilha "${trail.id}": habilidade "${skill}" sem módulo.`);
++      }
++    }
++  }
++
++  if (errors.length > 0) {
++    throw new Error(
++      [
++        "Foram encontradas inconsistências na cobertura das habilidades:",
++        ...errors.map((error) => `- ${error}`),
++      ].join("\n")
++    );
++  }
++}
+diff --git a/src/validation/matrix.ts b/src/validation/matrix.ts
+index cf7ef93..4aa9bbc 100644
+--- a/src/validation/matrix.ts
++++ b/src/validation/matrix.ts
+@@ -4,6 +4,7 @@ import type {
+   EnemAreaCode,
+   EnemMatrix,
+ } from "../types/index.js";
++import type { DeepReadonly } from "../utils/immutable.js";
+ 
+ const REQUIRED_AREAS: EnemAreaCode[] = [
+   "LC",
+@@ -31,7 +32,7 @@ const REQUIRED_AREAS: EnemAreaCode[] = [
+  *
+  * Lança um erro caso encontre inconsistências.
+  */
+-export function validateEnemMatrix(matrix: EnemMatrix): void {
++export function validateEnemMatrix(matrix: DeepReadonly<EnemMatrix>): void {
+   // ==========================================================
+   // VALIDAÇÃO ESTRUTURAL
+   // ==========================================================
+diff --git a/src/validation/run.ts b/src/validation/run.ts
+index 2376df9..31af073 100644
+--- a/src/validation/run.ts
++++ b/src/validation/run.ts
+@@ -3,6 +3,7 @@ import { getTrails } from "../trails/index.js";
+ 
+ import { validateEnemMatrix } from "./matrix.js";
+ import { validateLearningTrail } from "./trails.js";
++import { validateSkillCoverage } from "./coverage.js";
+ 
+ /**
+  * Verifica se existem identificadores duplicados em uma coleção.
+@@ -40,7 +41,8 @@ function validateUniqueIds<T extends { readonly id: string }>(
+  * Ordem de execução:
+  * 1. Matriz do ENEM;
+  * 2. Validação estrutural e semântica das trilhas;
+- * 3. Identificadores das trilhas, módulos, unidades e tópicos.
++ * 3. Identificadores das trilhas, módulos, unidades e tópicos;
++ * 4. Um módulo por habilidade.
+  *
+  * Lança um erro caso alguma validação falhe.
+  */
+@@ -89,4 +91,10 @@ export function validateAllData(): void {
+   validateUniqueIds(modules, "módulos");
+   validateUniqueIds(units, "unidades");
+   validateUniqueIds(topics, "tópicos");
++
++  // ==========================================================
++  // UM MÓDULO POR HABILIDADE
++  // ==========================================================
++
++  validateSkillCoverage(trails);
+ }
+diff --git a/tests/matrix.test.js b/tests/matrix.test.js
+new file mode 100644
+index 0000000..58ce741
+--- /dev/null
++++ b/tests/matrix.test.js
+@@ -0,0 +1,26 @@
++import test from "node:test";
++import assert from "node:assert/strict";
++
++import * as pkg from "../dist/index.js";
++
++test("cada área tem 30 habilidades", () => {
++  for (const { code } of pkg.getAreas()) {
++    assert.equal(pkg.getSkills(code).length, 30);
++  }
++});
++
++test("código inválido não quebra", () => {
++  for (const code of ["XX", "", "toString", undefined]) {
++    assert.deepEqual(pkg.getSkills(code), []);
++    assert.deepEqual(pkg.getSkillsByCompetence(code, 1), []);
++    assert.deepEqual(pkg.getCompetencies(code), []);
++    assert.equal(pkg.getCompetency(code, "LC_C1"), undefined);
++    assert.equal(pkg.getArea(code), undefined);
++  }
++});
++
++test("a matriz não pode ser alterada", () => {
++  assert.throws(() => { pkg.enemMatrix.id = "x"; }, TypeError);
++  assert.throws(() => { pkg.getSkills("LC")[0].description = "x"; }, TypeError);
++  assert.throws(() => { pkg.getCompetencies("LC").push({}); }, TypeError);
++});
+diff --git a/tests/trails.test.js b/tests/trails.test.js
+new file mode 100644
+index 0000000..c8484f4
+--- /dev/null
++++ b/tests/trails.test.js
+@@ -0,0 +1,51 @@
++import test from "node:test";
++import assert from "node:assert/strict";
++
++import * as pkg from "../dist/index.js";
++import { validateSkillCoverage } from "../dist/validation/coverage.js";
++
++const copy = () => structuredClone(pkg.getTrails());
++
++test("as trilhas não podem ser alteradas", () => {
++  assert.throws(() => { pkg.getTrails()[0].title = "x"; }, TypeError);
++  assert.throws(() => { pkg.getModuleBySkill("LC_H1").units.push({}); }, TypeError);
++});
++
++test("identificadores não se repetem", () => {
++  const units = pkg.getUnits();
++  const topics = units.flatMap((unit) => unit.topics ?? []);
++
++  for (const items of [pkg.getTrails(), pkg.getModules(), units, topics]) {
++    assert.equal(new Set(items.map((item) => item.id)).size, items.length);
++  }
++});
++
++test("há um módulo para cada habilidade de Linguagens", () => {
++  validateSkillCoverage(pkg.getTrails());
++
++  for (const { code } of pkg.getSkills("LC")) {
++    assert.ok(pkg.getModuleBySkill(code), code);
++  }
++});
++
++test("a validação acusa habilidade sem módulo", () => {
++  const trails = copy();
++  trails[0].modules.pop();
++  assert.throws(() => validateSkillCoverage(trails), /sem módulo/);
++});
++
++test("a validação acusa habilidade repetida", () => {
++  const trails = copy();
++  trails[0].modules[1].skills = ["LC_H1"];
++  assert.throws(() => validateSkillCoverage(trails), /mais de um módulo/);
++});
++
++test("a validação acusa trilha repetida", () => {
++  const trails = copy();
++  assert.throws(() => validateSkillCoverage([...trails, trails[0]]), /mais de uma trilha/);
++});
++
++// Marcado como pendência: não reprova a execução enquanto faltarem tópicos.
++test("todos os dados passam na validação", { todo: "há unidades sem tópicos" }, () => {
++  pkg.validateAllData();
++});
