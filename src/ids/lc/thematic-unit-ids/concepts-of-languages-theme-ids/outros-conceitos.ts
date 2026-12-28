@@ -5,9 +5,9 @@ export const outrosConceitosThematicUnitsIds = {
   patrimonioCulturalEContextualizacao: "c65e28b3",
   imaginarioColetivoEConstrucaoSocial: "a41f73d8",
   estilosDeEpocaEEstilosIndividuais: "b82d49e6",
-  identidadeCulturalECidadania: "e16a35c9",
-  variacaoLinguisticaEEstilo: "c93f71a2",
-  dadosInformacaoEConhecimento: "d27b84e1",
-  tecnologiaDaInformacaoEConstrucaoSocial: "a58e36f4",
+  identidadeCulturalECidadania: "b1c4044b",
+  variacaoLinguisticaEEstilo: "8f36f80d",
+  dadosInformacaoEConhecimento: "ecd4b2e3",
+  tecnologiaDaInformacaoEConstrucaoSocial: "6cc1839f",
   analiseCriticaDaInformacaoEDosSaberes: "b64c92d7",
 } as const;

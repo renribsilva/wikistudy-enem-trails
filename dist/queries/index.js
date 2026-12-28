@@ -1,23 +1,4 @@
-import { conceptOfLanguagesModule, linguaPortuguesaModule, conceptsOfLanguages, linguaPortuguesaThemes, linguagensThematicUnits, signosThematicUnits, usosDaLinguaThematicUnits, linguaPortuguesaThematicUnitTopics, } from "../learning-content/lc/index.js";
-// ============================================================
-// DADOS CONSOLIDADOS
-// ============================================================
-const modules = [
-    conceptOfLanguagesModule,
-    linguaPortuguesaModule,
-];
-const themes = [
-    ...conceptsOfLanguages,
-    ...linguaPortuguesaThemes,
-];
-const thematicUnits = [
-    ...linguagensThematicUnits,
-    ...signosThematicUnits,
-    ...usosDaLinguaThematicUnits,
-];
-const thematicUnitTopics = [
-    ...linguaPortuguesaThematicUnitTopics,
-];
+import { lcModules as modules, lcThemes as themes, lcThematicUnits as thematicUnits, lcThematicUnitTopics as thematicUnitTopics, } from "../learning-content/lc/all.js";
 // ============================================================
 // MÓDULOS
 // ============================================================

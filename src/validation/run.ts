@@ -1,6 +1,4 @@
-import {
-  linguaPortuguesaThematicUnitTopics,
-} from "../learning-content/lc/index.js";
+import { lcThematicUnitTopics } from "../learning-content/lc/all.js";
 
 import { enemMatrix, getSkills } from "../matrix/index.js";
 import { mappedSkills } from "../progress/mappedSkills.js";
@@ -32,7 +30,7 @@ export function validateAllData(): void {
   // ==========================================================
 
   const developed = new Set(
-    linguaPortuguesaThematicUnitTopics.flatMap(
+    lcThematicUnitTopics.flatMap(
       (topic) => topic.skills
     )
   );
@@ -53,7 +51,7 @@ export function validateAllData(): void {
 /** Lista o que ainda falta escrever. Não são erros. */
 export function getGaps() {
   const developed = new Set(
-    linguaPortuguesaThematicUnitTopics.flatMap(
+    lcThematicUnitTopics.flatMap(
       (topic) => topic.skills
     )
   );

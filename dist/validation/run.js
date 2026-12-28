@@ -1,4 +1,4 @@
-import { linguaPortuguesaThematicUnitTopics, } from "../learning-content/lc/index.js";
+import { lcThematicUnitTopics } from "../learning-content/lc/all.js";
 import { enemMatrix, getSkills } from "../matrix/index.js";
 import { mappedSkills } from "../progress/mappedSkills.js";
 import { validateEnemMatrix } from "./matrix.js";
@@ -21,7 +21,7 @@ export function validateAllData() {
     // ==========================================================
     // HABILIDADES MAPEADAS
     // ==========================================================
-    const developed = new Set(linguaPortuguesaThematicUnitTopics.flatMap((topic) => topic.skills));
+    const developed = new Set(lcThematicUnitTopics.flatMap((topic) => topic.skills));
     for (const skill of mappedSkills) {
         if (!developed.has(skill)) {
             throw new Error(`Habilidade marcada como completa, mas sem tópicos: "${skill}".`);
@@ -33,7 +33,7 @@ export function validateAllData() {
 // ============================================================
 /** Lista o que ainda falta escrever. Não são erros. */
 export function getGaps() {
-    const developed = new Set(linguaPortuguesaThematicUnitTopics.flatMap((topic) => topic.skills));
+    const developed = new Set(lcThematicUnitTopics.flatMap((topic) => topic.skills));
     const skills = getSkills("LC").map((skill) => skill.code);
     return {
         skillsWithoutTopics: skills.filter((code) => !developed.has(code)),

@@ -1,13 +1,9 @@
 import {
-  conceptOfLanguagesModule,
-  linguaPortuguesaModule,
-  conceptsOfLanguages,
-  linguaPortuguesaThemes,
-  linguagensThematicUnits,
-  signosThematicUnits,
-  usosDaLinguaThematicUnits,
-  linguaPortuguesaThematicUnitTopics,
-} from "../learning-content/lc/index.js";
+  lcModules as modules,
+  lcThemes as themes,
+  lcThematicUnits as thematicUnits,
+  lcThematicUnitTopics as thematicUnitTopics,
+} from "../learning-content/lc/all.js";
 
 import type {
   Module,
@@ -15,30 +11,6 @@ import type {
   ThematicUnit,
   ThematicUnitTopic,
 } from "../schemas/index.js";
-
-// ============================================================
-// DADOS CONSOLIDADOS
-// ============================================================
-
-const modules: readonly Module[] = [
-  conceptOfLanguagesModule,
-  linguaPortuguesaModule,
-];
-
-const themes: readonly Theme[] = [
-  ...conceptsOfLanguages,
-  ...linguaPortuguesaThemes,
-];
-
-const thematicUnits: readonly ThematicUnit[] = [
-  ...linguagensThematicUnits,
-  ...signosThematicUnits,
-  ...usosDaLinguaThematicUnits,
-];
-
-const thematicUnitTopics: readonly ThematicUnitTopic[] = [
-  ...linguaPortuguesaThematicUnitTopics,
-];
 
 // ============================================================
 // MÓDULOS

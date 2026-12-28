@@ -42,6 +42,66 @@ export const conceptsOfLanguages: Theme[] = [
     title: "Interlocução, significação e dialogismo",
     order: 6,
   },
+  {
+    id: conceptOfLanguagesThemesIds.analiseESintese,
+    moduleId: lcModuleIds.conceptsOfLanguages,
+    title: "Análise e síntese",
+    order: 7,
+  },
+  {
+    id: conceptOfLanguagesThemesIds.correlacaoIdentidadeIntegracao,
+    moduleId: lcModuleIds.conceptsOfLanguages,
+    title: "Correlação, identidade e integração",
+    order: 8,
+  },
+  {
+    id: conceptOfLanguagesThemesIds.classificacao,
+    moduleId: lcModuleIds.conceptsOfLanguages,
+    title: "Classificação",
+    order: 9,
+  },
+  {
+    id: conceptOfLanguagesThemesIds.informacaoERedundancia,
+    moduleId: lcModuleIds.conceptsOfLanguages,
+    title: "Informação versus redundância",
+    order: 10,
+  },
+  {
+    id: conceptOfLanguagesThemesIds.hipertexto,
+    moduleId: lcModuleIds.conceptsOfLanguages,
+    title: "Hipertexto",
+    order: 11,
+  },
+  {
+    id: conceptOfLanguagesThemesIds.metalinguagem,
+    moduleId: lcModuleIds.conceptsOfLanguages,
+    title: "Metalinguagem",
+    order: 12,
+  },
+  {
+    id: conceptOfLanguagesThemesIds.cultura,
+    moduleId: lcModuleIds.conceptsOfLanguages,
+    title: "Cultura",
+    order: 13,
+  },
+  {
+    id: conceptOfLanguagesThemesIds.globalizacaoLocalizacao,
+    moduleId: lcModuleIds.conceptsOfLanguages,
+    title: "Globalização versus localização",
+    order: 14,
+  },
+  {
+    id: conceptOfLanguagesThemesIds.arbitrariedadeMotivacaoSigno,
+    moduleId: lcModuleIds.conceptsOfLanguages,
+    title: "Arbitrariedade versus motivação dos signos e símbolos",
+    order: 15,
+  },
+  {
+    id: conceptOfLanguagesThemesIds.outrosConceitos,
+    moduleId: lcModuleIds.conceptsOfLanguages,
+    title: "Outros conceitos",
+    order: 16,
+  },
 ];
 
 deepFreeze(conceptsOfLanguages);

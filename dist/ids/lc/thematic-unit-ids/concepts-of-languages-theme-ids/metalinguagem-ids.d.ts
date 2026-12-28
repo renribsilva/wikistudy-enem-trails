@@ -1,6 +1,6 @@
 export declare const metalinguagemThematicUnitsIds: {
-    readonly conceitoDeMetalinguagem: "a81c3e72";
-    readonly metalinguagemNasLinguagens: "b42d9f15";
-    readonly metalinguagemEReflexaoCritica: "c63e1a84";
+    readonly conceitoDeMetalinguagem: "e59f7a3b";
+    readonly metalinguagemNasLinguagens: "164ffdcb";
+    readonly metalinguagemEReflexaoCritica: "7bc03f72";
 };
 //# sourceMappingURL=metalinguagem-ids.d.ts.map

@@ -87,6 +87,20 @@ Essa associação representa o mapeamento pedagógico proposto pelo projeto, nã
 
 ## Consultas
 
+### Matriz do ENEM
+
+Sem `area`, `getCompetencies` e `getSkills` retornam os itens de todas as áreas.
+
+| Função | Descrição |
+|---|---|
+| `getAreas()` | Áreas, com `code` e `name`. |
+| `getArea(area)` | Uma área, com competências e habilidades. |
+| `getCompetencies(area?)` | Competências. |
+| `getCompetency(area, "LC_C1")` | Uma competência. |
+| `getSkills(area?)` | Habilidades. |
+| `getSkillsByCompetence(area, 1)` | Habilidades da competência de número 1. |
+| `getSkillByCode("LC_H1")` | Uma habilidade. |
+
 O pacote disponibiliza funções para navegar pelos dados sem exigir que a aplicação consumidora implemente novamente os relacionamentos entre os elementos.
 
 ### Módulos
@@ -255,6 +269,8 @@ A cobertura indica a conclusão dos tópicos cadastrados, não o domínio efetiv
 ## Validação dos dados
 
 O pacote possui mecanismos de validação para verificar a consistência da Matriz do ENEM e da estrutura pedagógica.
+
+`validateAllData()` valida tudo, e `validateEnemMatrix(matrix)` apenas a matriz.
 
 A validação verifica:
 

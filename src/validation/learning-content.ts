@@ -1,10 +1,3 @@
-import type {
-  Module,
-  Theme,
-  ThematicUnit,
-  ThematicUnitTopic,
-} from "../schemas/index.js";
-
 import {
   ModuleSchema,
   ThemeSchema,
@@ -15,15 +8,11 @@ import {
 import { getSkillByCode } from "../matrix/index.js";
 
 import {
-  conceptOfLanguagesModule,
-  linguaPortuguesaModule,
-  conceptsOfLanguages,
-  linguaPortuguesaThemes,
-  linguagensThematicUnits,
-  signosThematicUnits,
-  usosDaLinguaThematicUnits,
-  linguaPortuguesaThematicUnitTopics,
-} from "../learning-content/lc/index.js";
+  lcModules,
+  lcThemes,
+  lcThematicUnits,
+  lcThematicUnitTopics,
+} from "../learning-content/lc/all.js";
 
 function validateUniqueIds(
   records: readonly { id: string }[],
@@ -64,25 +53,10 @@ function validateUniqueOrders<T extends { order: number }>(
 }
 
 export function validateLearningContent(): void {
-  const modules: Module[] = [
-    conceptOfLanguagesModule,
-    linguaPortuguesaModule,
-  ];
-
-  const themes: Theme[] = [
-    ...conceptsOfLanguages,
-    ...linguaPortuguesaThemes,
-  ];
-
-  const thematicUnits: ThematicUnit[] = [
-    ...linguagensThematicUnits,
-    ...signosThematicUnits,
-    ...usosDaLinguaThematicUnits,
-  ];
-
-  const thematicUnitTopics: ThematicUnitTopic[] = [
-    ...linguaPortuguesaThematicUnitTopics,
-  ];
+  const modules = lcModules;
+  const themes = lcThemes;
+  const thematicUnits = lcThematicUnits;
+  const thematicUnitTopics = lcThematicUnitTopics;
 
   const ids = new Set<string>();
 

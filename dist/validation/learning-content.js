@@ -1,6 +1,6 @@
 import { ModuleSchema, ThemeSchema, ThematicUnitSchema, ThematicUnitTopicSchema, } from "../schemas/index.js";
 import { getSkillByCode } from "../matrix/index.js";
-import { conceptOfLanguagesModule, linguaPortuguesaModule, conceptsOfLanguages, linguaPortuguesaThemes, linguagensThematicUnits, signosThematicUnits, usosDaLinguaThematicUnits, linguaPortuguesaThematicUnitTopics, } from "../learning-content/lc/index.js";
+import { lcModules, lcThemes, lcThematicUnits, lcThematicUnitTopics, } from "../learning-content/lc/all.js";
 function validateUniqueIds(records, ids) {
     for (const record of records) {
         if (ids.has(record.id)) {
@@ -24,22 +24,10 @@ function validateUniqueOrders(records, parentId) {
     }
 }
 export function validateLearningContent() {
-    const modules = [
-        conceptOfLanguagesModule,
-        linguaPortuguesaModule,
-    ];
-    const themes = [
-        ...conceptsOfLanguages,
-        ...linguaPortuguesaThemes,
-    ];
-    const thematicUnits = [
-        ...linguagensThematicUnits,
-        ...signosThematicUnits,
-        ...usosDaLinguaThematicUnits,
-    ];
-    const thematicUnitTopics = [
-        ...linguaPortuguesaThematicUnitTopics,
-    ];
+    const modules = lcModules;
+    const themes = lcThemes;
+    const thematicUnits = lcThematicUnits;
+    const thematicUnitTopics = lcThematicUnitTopics;
     const ids = new Set();
     // ==========================================================
     // SCHEMAS E IDENTIFICADORES

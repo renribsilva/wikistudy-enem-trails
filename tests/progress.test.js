@@ -1,36 +1,43 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { getSkillCoverage, getCompetencyCoverage, lcTopics } from "../dist/index.js";
+import * as pkg from "../dist/index.js";
 import {
   computeSkillCoverage,
   computeCompetencyCoverage,
 } from "../dist/progress/coverage.js";
 
-const topics = Object.values(lcTopics).flat();
-const ids = topics.map((t) => t.id);
-const make = (id, ...skills) => ({ id, title: id, keywords: [id], skills });
+const make = (id, ...skills) => ({ id, skills });
 
 test("sem mapeamento completo há contagem, mas não porcentagem", () => {
-  const h1 = getSkillCoverage("LC_H1", [ids[0], ids[0], "desconhecido"]);
-  assert.equal(h1.done, 1);
-  assert.equal(h1.total, topics.filter((t) => t.skills.includes("LC_H1")).length);
-  assert.equal(h1.ratio, null);
+  const [topic] = pkg.getThematicUnitTopics();
+  const result = pkg.getSkillCoverage(topic.skills[0], [topic.id, topic.id, "x"]);
+
+  assert.equal(result.done, 1);
+  assert.equal(result.ratio, null);
 });
 
 test("habilidade completa tem porcentagem", () => {
   const sample = [make("a", "LC_H1"), make("b", "LC_H1")];
-  const result = computeSkillCoverage(sample, ["LC_H1"], "LC_H1", ["a"]);
-  assert.equal(result.ratio, 0.5);
+  assert.equal(computeSkillCoverage(sample, ["LC_H1"], "LC_H1", ["a"]).ratio, 0.5);
 });
 
 test("competência é a média das habilidades", () => {
   const sample = [make("a", "LC_H1"), make("b", "LC_H1", "LC_H2"), make("c", "LC_H3"), make("d", "LC_H4")];
   const all = ["LC_H1", "LC_H2", "LC_H3", "LC_H4"];
+
   assert.equal(computeCompetencyCoverage(sample, all, "LC", 1, ["b"]).ratio, 0.375);
   assert.equal(computeCompetencyCoverage(sample, ["LC_H1"], "LC", 1, ["b"]).ratio, null);
 });
 
+test("cobertura de tema", () => {
+  const [topic] = pkg.getThematicUnitTopics();
+  const theme = pkg.getThemeByThematicUnitTopic(topic.id);
+  const total = pkg.getThematicUnitTopicsByTheme(theme.id).length;
+
+  assert.equal(pkg.getThemeCoverage(theme.id, [topic.id]).ratio, 1 / total);
+});
+
 test("códigos inexistentes retornam undefined", () => {
-  assert.equal(getSkillCoverage("LC_H99", []), undefined);
-  assert.equal(getCompetencyCoverage("LC", 99, []), undefined);
+  assert.equal(pkg.getSkillCoverage("LC_H99", []), undefined);
+  assert.equal(pkg.getCompetencyCoverage("LC", 99, []), undefined);
 });

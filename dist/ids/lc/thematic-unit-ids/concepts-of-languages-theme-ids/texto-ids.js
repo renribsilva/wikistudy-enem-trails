@@ -1,7 +1,7 @@
 export const textoThematicUnitsIds = {
-    conceitoDeTexto: "a72c9e41",
-    textoEComunicacao: "b35d1f82",
-    textoESociedade: "c84e2a63",
+    conceitoDeTexto: "34f4cc19",
+    textoEComunicacao: "9a766382",
+    textoESociedade: "9f02dcdc",
     organizacaoEEstilo: "d16f5b94",
 };
 //# sourceMappingURL=texto-ids.js.map

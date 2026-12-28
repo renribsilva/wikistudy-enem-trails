@@ -1,6 +1,6 @@
 export const culturaThematicUnitsIds = {
-    conceitoDeCultura: "a91c3e72",
+    conceitoDeCultura: "12a4d747",
     producaoEDiversidadeCultural: "b42d9f15",
-    patrimonioEAnaliseCritica: "c63e1a84",
+    patrimonioEAnaliseCritica: "98e49a80",
 };
 //# sourceMappingURL=cultura-ids.js.map
