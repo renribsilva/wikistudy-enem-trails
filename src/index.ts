@@ -51,8 +51,6 @@ export { linguagensConcepts } from "./concepts/lc.js";
 
 export {
   lcConceptTopics,
-  linguagensTopicList,
-  signosTopicList,
 } from "./concept-topics/index.js";
 
 // ============================================================
