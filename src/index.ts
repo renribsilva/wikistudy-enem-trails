@@ -11,7 +11,31 @@ export * from "./matrix/index.js";
 export type * from "./types/index.js";
 
 // ============================================================
-// VALIDAÇÃO — API PÚBLICA
+// SCHEMAS
+// ============================================================
+
+export {
+  ConceptSchema,
+  PcnCompetencySchema,
+  ConceptTopicSchema,
+  ModuleSchema,
+  ThemeSchema,
+  ThematicUnitSchema,
+  ThematicUnitTopicSchema,
+} from "./schemas/index.js";
+
+export type {
+  Concept,
+  PcnCompetency,
+  ConceptTopic,
+  Module,
+  Theme,
+  ThematicUnit,
+  ThematicUnitTopic,
+} from "./schemas/index.js";
+
+// ============================================================
+// VALIDAÇÃO
 // ============================================================
 
 export {
@@ -24,37 +48,69 @@ export {
 // ============================================================
 
 export { linguagensConcepts } from "./concepts/lc.js";
-export { ConceptSchema, PcnCompetencySchema } from "./schemas/concepts/index.js";
-export type { Concept, PcnCompetency } from "./schemas/concepts/index.js";
 
-export { lcTopics } from "./topics/index.js";
-export { TopicSchema } from "./schemas/topics/index.js";
-export type { Topic } from "./schemas/topics/index.js";
+export {
+  lcConceptTopics,
+  linguagensTopicList,
+  signosTopicList,
+} from "./concept-topics/index.js";
 
 // ============================================================
-// COBERTURA
+// LEARNING CONTENT
 // ============================================================
 
 export {
-  getConceptCoverage,
-  getSkillCoverage,
-  getCompetencyCoverage,
-} from "./progress/index.js";
-export type { ConceptCoverage, SkillCoverage, CompetencyCoverage } from "./progress/index.js";
+  linguagensModule,
+  linguagensThemes,
+  linguagensThematicUnits,
+  linguagensThematicUnitTopics,
+} from "./learning-content/index.js";
 
 // ============================================================
-// CONSULTAS
+// COBERTURA E PROGRESSO
+// ============================================================
+
+export {
+  getSkillCoverage,
+  getCompetencyCoverage,
+  getThemeCoverage,
+} from "./progress/index.js";
+
+export type {
+  SkillCoverage,
+  CompetencyCoverage,
+  ThemeCoverage,
+} from "./progress/index.js";
+
+// ============================================================
+// CONSULTAS — CONCEITOS
 // ============================================================
 
 export {
   getConcepts,
-  getTopics,
   getConceptById,
-  getTopicsByConcept,
-  getTopicById,
+  getConceptTopics,
+  getConceptTopicsByConcept,
+  getConceptTopicById,
   getConceptByTopic,
-  getConceptsBySkill,
-  getConceptsByCompetency,
-  getSkillsByConcept,
 } from "./queries/index.js";
-export type { ConceptWithTopics } from "./queries/index.js";
+
+// ============================================================
+// CONSULTAS — LEARNING CONTENT
+// ============================================================
+
+export {
+  getModules,
+  getModuleById,
+  getThemes,
+  getThemeById,
+  getThemesByModule,
+  getThematicUnits,
+  getThematicUnitById,
+  getThematicUnitsByTheme,
+  getThematicUnitTopics,
+  getThematicUnitTopicById,
+  getThematicUnitTopicsByUnit,
+  getThematicUnitTopicsByTheme,
+  getThemeByThematicUnitTopic,
+} from "./queries/index.js";

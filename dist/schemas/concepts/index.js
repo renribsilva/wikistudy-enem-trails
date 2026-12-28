@@ -1,5 +1,4 @@
 import { z } from "zod";
-// Competências do PCN+ (não confundir com as competências da matriz do ENEM).
 export const PcnCompetencySchema = z.enum([
     "Representação e Comunicação",
     "Investigação e Compreensão",

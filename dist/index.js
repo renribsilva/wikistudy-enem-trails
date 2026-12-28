@@ -11,7 +11,7 @@ export { validateAllData, validateEnemMatrix, } from "./validation/index.js";
 // ============================================================
 export { linguagensConcepts } from "./concepts/lc.js";
 export { ConceptSchema, PcnCompetencySchema } from "./schemas/concepts/index.js";
-export { lcTopics } from "./topics/index.js";
+export { lcTopics } from "./concept-topics/index.js";
 export { TopicSchema } from "./schemas/topics/index.js";
 // ============================================================
 // COBERTURA

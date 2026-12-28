@@ -1,23 +1,40 @@
 import {
-  getConceptById,
-  getTopics,
-  getTopicsByConcept,
+  getThemeById,
+  getThemes,
+  getThematicUnitTopicsByTheme,
 } from "../queries/index.js";
+
 import type { EnemAreaCode } from "../types/index.js";
+
 import {
   computeCompetencyCoverage,
   computeSkillCoverage,
   isSkill,
 } from "./coverage.js";
+
 import { mappedSkills } from "./mappedSkills.js";
 
-export type { SkillCoverage, CompetencyCoverage } from "./coverage.js";
+export type {
+  SkillCoverage,
+  CompetencyCoverage,
+} from "./coverage.js";
+
+// ============================================================
+// COBERTURA DE HABILIDADES
+// ============================================================
 
 /** Retorna `undefined` quando a habilidade não existe. */
-export function getSkillCoverage(skill: string, doneIds: readonly string[]) {
+export function getSkillCoverage(
+  skill: string,
+  doneIds: readonly string[]
+) {
   if (!isSkill(skill)) return undefined;
 
-  return computeSkillCoverage(getTopics(), mappedSkills, skill, doneIds);
+  const topics = getThemes().flatMap((theme) =>
+    getThematicUnitTopicsByTheme(theme.id)
+  );
+
+  return computeSkillCoverage(topics, mappedSkills, skill, doneIds);
 }
 
 /** Retorna `undefined` quando a competência não existe. */
@@ -26,8 +43,12 @@ export function getCompetencyCoverage(
   competence: number,
   doneIds: readonly string[]
 ) {
+  const topics = getThemes().flatMap((theme) =>
+    getThematicUnitTopicsByTheme(theme.id)
+  );
+
   return computeCompetencyCoverage(
-    getTopics(),
+    topics,
     mappedSkills,
     area,
     competence,
@@ -35,28 +56,33 @@ export function getCompetencyCoverage(
   );
 }
 
-export type ConceptCoverage = {
-  conceptId: string;
+// ============================================================
+// COBERTURA DE TEMAS
+// ============================================================
+
+export type ThemeCoverage = {
+  themeId: string;
   done: number;
   total: number;
-  /** De 0 a 1. É `null` quando o conceito não tem tópicos. */
+  /** De 0 a 1. É `null` quando o tema não tem tópicos. */
   ratio: number | null;
 };
 
-/** Retorna `undefined` quando o conceito não existe. */
-export function getConceptCoverage(
-  conceptId: string,
+/** Retorna `undefined` quando o tema não existe. */
+export function getThemeCoverage(
+  themeId: string,
   doneIds: readonly string[]
-): ConceptCoverage | undefined {
-  if (!getConceptById(conceptId)) return undefined;
+): ThemeCoverage | undefined {
+  if (!getThemeById(themeId)) return undefined;
 
   const done = new Set(doneIds);
-  const topics = getTopicsByConcept(conceptId);
+  const topics = getThematicUnitTopicsByTheme(themeId);
+
   const count = topics.filter((topic) => done.has(topic.id)).length;
   const total = topics.length;
 
   return {
-    conceptId,
+    themeId,
     done: count,
     total,
     ratio: total > 0 ? count / total : null,

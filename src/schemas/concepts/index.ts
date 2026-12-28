@@ -1,6 +1,5 @@
 import { z } from "zod";
 
-// Competências do PCN+ (não confundir com as competências da matriz do ENEM).
 export const PcnCompetencySchema = z.enum([
   "Representação e Comunicação",
   "Investigação e Compreensão",
@@ -13,5 +12,10 @@ export const ConceptSchema = z.strictObject({
   pcnCompetency: PcnCompetencySchema,
 });
 
-export type PcnCompetency = z.infer<typeof PcnCompetencySchema>;
-export type Concept = z.infer<typeof ConceptSchema>;
+export type PcnCompetency = z.infer<
+  typeof PcnCompetencySchema
+>;
+
+export type Concept = z.infer<
+  typeof ConceptSchema
+>;

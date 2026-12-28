@@ -1,5 +1,5 @@
 import { getSkillByCode, getSkillsByCompetence } from "../matrix/index.js";
-import type { Topic } from "../schemas/topics/index.js";
+import type { ThematicUnitTopic } from "../schemas/index.js";
 import type { EnemAreaCode } from "../types/index.js";
 
 export type SkillCoverage = {
@@ -17,7 +17,7 @@ export type CompetencyCoverage = {
 };
 
 export function computeSkillCoverage(
-  topics: readonly Topic[],
+  topics: readonly ThematicUnitTopic[],
   mapped: readonly string[],
   skill: string,
   doneIds: readonly string[]
@@ -37,7 +37,7 @@ export function computeSkillCoverage(
 
 /** Retorna `undefined` quando a competência não existe. */
 export function computeCompetencyCoverage(
-  topics: readonly Topic[],
+  topics: readonly ThematicUnitTopic[],
   mapped: readonly string[],
   area: EnemAreaCode,
   competence: number,

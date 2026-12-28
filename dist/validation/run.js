@@ -3,8 +3,9 @@ import { enemMatrix, getSkillByCode, getSkills } from "../matrix/index.js";
 import { mappedSkills } from "../progress/mappedSkills.js";
 import { ConceptSchema } from "../schemas/concepts/index.js";
 import { TopicSchema } from "../schemas/topics/index.js";
-import { lcTopics } from "../topics/index.js";
+import { lcTopics } from "../concept-topics/index.js";
 import { validateEnemMatrix } from "./matrix.js";
+import { validateLearningContent } from "./learning-content.js";
 /**
  * Valida a matriz do ENEM, os conceitos e os tópicos.
  *
@@ -60,4 +61,8 @@ export function getGaps() {
         incompleteSkills: skills.filter((code) => developed.has(code) && !mappedSkills.includes(code)),
     };
 }
+// ==========================================================
+// LEARNING CONTENT
+// ==========================================================
+validateLearningContent(linguagensConcepts);
 //# sourceMappingURL=run.js.map

@@ -1,56 +1,103 @@
 import { linguagensConcepts } from "../concepts/lc.js";
-import { enemMatrix, getSkillByCode, getSkills } from "../matrix/index.js";
+import { lcConceptTopics } from "../concept-topics/index.js";
+import {
+  linguagensThematicUnitTopics,
+} from "../learning-content/index.js";
+
+import { getSkills } from "../matrix/index.js";
 import { mappedSkills } from "../progress/mappedSkills.js";
-import { ConceptSchema } from "../schemas/concepts/index.js";
-import { TopicSchema } from "../schemas/topics/index.js";
-import { lcTopics } from "../topics/index.js";
+
+import {
+  ConceptSchema,
+  ConceptTopicSchema,
+} from "../schemas/index.js";
+
 import { validateEnemMatrix } from "./matrix.js";
+import { validateLearningContent } from "./learning-content.js";
+
+// ============================================================
+// VALIDAÇÃO GLOBAL
+// ============================================================
 
 /**
- * Valida a matriz do ENEM, os conceitos e os tópicos.
+ * Valida a matriz do ENEM, os conceitos, os tópicos de conceitos
+ * e toda a estrutura de learning content.
  *
- * Reprova erros (ids repetidos, conceito ou habilidade inexistente).
+ * Reprova erros estruturais e referências inexistentes.
  * Conteúdo ainda não escrito não é erro.
  */
 export function validateAllData(): void {
-  validateEnemMatrix(enemMatrix);
+  validateEnemMatrix();
 
   const ids = new Set<string>();
+
   const addId = (id: string) => {
-    if (ids.has(id)) throw new Error(`Identificador duplicado: "${id}".`);
+    if (ids.has(id)) {
+      throw new Error(`Identificador duplicado: "${id}".`);
+    }
+
     ids.add(id);
   };
+
+  // ==========================================================
+  // CONCEITOS
+  // ==========================================================
 
   for (const concept of linguagensConcepts) {
     ConceptSchema.parse(concept);
     addId(concept.id);
   }
 
-  const conceptIds = new Set(linguagensConcepts.map((concept) => concept.id));
+  const conceptIds = new Set(
+    linguagensConcepts.map((concept) => concept.id)
+  );
 
-  for (const [conceptId, topics] of Object.entries(lcTopics)) {
+  // ==========================================================
+  // TÓPICOS DE CONCEITOS
+  // ==========================================================
+
+  for (const [conceptId, topics] of Object.entries(lcConceptTopics)) {
     if (!conceptIds.has(conceptId)) {
-      throw new Error(`Tópicos de um conceito inexistente: "${conceptId}".`);
+      throw new Error(
+        `Tópicos de um conceito inexistente: "${conceptId}".`
+      );
     }
 
+    const orders = new Set<number>();
+
     for (const topic of topics) {
-      TopicSchema.parse(topic);
+      ConceptTopicSchema.parse(topic);
       addId(topic.id);
 
-      for (const skill of topic.skills) {
-        if (!getSkillByCode(skill)) {
-          throw new Error(
-            `Habilidade inexistente no tópico "${topic.id}": "${skill}".`
-          );
-        }
+      if (topic.conceptId !== conceptId) {
+        throw new Error(
+          `Conceito incorreto no tópico "${topic.id}": ` +
+          `"${topic.conceptId}". Esperado: "${conceptId}".`
+        );
       }
+
+      if (orders.has(topic.order)) {
+        throw new Error(
+          `Ordem duplicada "${topic.order}" no conceito "${conceptId}".`
+        );
+      }
+
+      orders.add(topic.order);
     }
   }
 
+  // ==========================================================
+  // LEARNING CONTENT
+  // ==========================================================
+
+  validateLearningContent(linguagensConcepts);
+
+  // ==========================================================
+  // HABILIDADES MAPEADAS
+  // ==========================================================
+
   const developed = new Set(
-    Object.values(lcTopics)
-      .flat()
-      .flatMap((topic) => topic.skills)
+    linguagensThematicUnitTopics.flatMap((topic) => topic.skills)
   );
 
   for (const skill of mappedSkills) {
@@ -62,17 +109,29 @@ export function validateAllData(): void {
   }
 }
 
+// ============================================================
+// LACUNAS DE CONTEÚDO
+// ============================================================
+
 /** Lista o que ainda falta escrever. Não são erros. */
 export function getGaps() {
-  const topics = Object.values(lcTopics).flat();
-  const developed = new Set(topics.flatMap((topic) => topic.skills));
+  const conceptTopics = Object.values(lcConceptTopics).flat();
+
+  const developed = new Set(
+    linguagensThematicUnitTopics.flatMap((topic) => topic.skills)
+  );
+
   const skills = getSkills("LC").map((skill) => skill.code);
 
   return {
     conceptsWithoutTopics: linguagensConcepts
-      .filter((concept) => !lcTopics[concept.id]?.length)
+      .filter((concept) => !lcConceptTopics[concept.id]?.length)
       .map((concept) => concept.title),
-    skillsWithoutTopics: skills.filter((code) => !developed.has(code)),
+
+    skillsWithoutTopics: skills.filter(
+      (code) => !developed.has(code)
+    ),
+
     incompleteSkills: skills.filter(
       (code) => developed.has(code) && !mappedSkills.includes(code)
     ),

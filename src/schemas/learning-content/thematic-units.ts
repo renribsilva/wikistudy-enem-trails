@@ -1,0 +1,12 @@
+import { z } from "zod";
+
+export const ThematicUnitSchema = z.strictObject({
+  id: z.string().regex(/^[0-9a-f]{8}$/),
+  themeId: z.string().regex(/^[0-9a-f]{8}$/),
+  title: z.string().min(1),
+  order: z.number().int().positive(),
+});
+
+export type ThematicUnit = z.infer<
+  typeof ThematicUnitSchema
+>;

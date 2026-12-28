@@ -1,6 +1,6 @@
 import { linguagensConcepts } from "../concepts/lc.js";
 import { getAreas, getSkills, getSkillsByCompetence } from "../matrix/index.js";
-import { lcTopics } from "../topics/index.js";
+import { lcTopics } from "../concept-topics/index.js";
 // Ao criar uma área, registre aqui os conceitos dela.
 const conceptsByArea = {
     LC: linguagensConcepts,

@@ -1,11 +1,39 @@
 // Cada hash é gerado uma única vez e nunca muda.
 // A chave é apenas um apelido usado no código.
+
+export const lcModuleIds = {
+  linguaPortuguesa: "c84e2a91",
+} as const;
+
+export const lcThemeIds = {
+  usosDaLingua: "a73c91e2",
+  dialogoEntreTextos: "b82d47f1",
+  ensinoDeGramatica: "c51e83a6",
+  textoImaginarioPatrimonioCultural: "d94f26b8",
+} as const;
+
+export const lcThematicUnitIds = {
+  linguaFaladaEscritaGramaticaNatural: "e71a93c4",
+  linguagemTipologiaTextual: "f28b64d1",
+  tipologiaTextualInterlocucao: "a63d82e5",
+  giriaEContexto: "b49c17f3",
+  linguaEContexto: "d82e51a6",
+} as const;
+
+export const lcThematicUnitTopicIds = {
+  textoNarrativo: "a19c73e2",
+  textoDescritivo: "b28d64f1",
+  textoExpositivo: "c37e91a5",
+  textoArgumentativo: "d46f82b3",
+  textoInjuntivo: "e51a29c7",
+} as const;
+
 export const lcConceptIds = {
   linguagens: "471316cd",
   signos: "5ade85d4",
 } as const;
 
-export const lcTopicIds = {
+export const lcConceptTopicIds = {
   "linguagens.sistemaDeSignos": "a9f2c700",
   "linguagens.verbal": "1c2a77ab",
   "linguagens.naoVerbal": "be62a4f9",
