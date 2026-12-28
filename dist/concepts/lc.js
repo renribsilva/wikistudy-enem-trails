@@ -1,0 +1,10 @@
+import { lcConceptIds } from "../ids/lc.js";
+export const linguagensConcepts = [
+    // Fonte: PCN+ Ensino Médio, Linguagens (2002), p. 39
+    {
+        id: lcConceptIds.linguagens,
+        title: "Linguagens: verbal, não-verbal, digital",
+        pcnCompetency: "Representação e Comunicação",
+    },
+];
+//# sourceMappingURL=lc.js.map

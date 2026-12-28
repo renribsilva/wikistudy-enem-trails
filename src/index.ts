@@ -25,3 +25,11 @@ export {
   validateEnemMatrix,
   validateLearningTrail,
 } from "./validation/index.js";
+
+// ============================================================
+// CONCEITOS (PCN+)
+// ============================================================
+
+export { linguagensConcepts } from "./concepts/lc.js";
+export { ConceptSchema, PcnCompetencySchema } from "./schemas/concepts/index.js";
+export type { Concept, PcnCompetency } from "./schemas/concepts/index.js";
