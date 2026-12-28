@@ -6,65 +6,77 @@ export const linguagensKeywords = {
         "linguagem",
         "sistema de signos",
         "comunicação",
-        "representação",
     ],
     "lc-h1-t1-p2": [
         "arbitrariedade",
-        "convenção",
         "palavra",
         "significado",
     ],
     "lc-h1-t1-p3": [
-        "gesto",
-        "postura",
-        "expressão facial",
-        "cultura",
+        "convenção",
+        "motivação social",
+        "uso",
     ],
     "lc-h1-t1-p4": [
-        "ícone",
-        "desenho",
-        "fotografia",
-        "semelhança",
+        "gesto",
+        "cultura",
+        "convenção",
+        "linguagem corporal",
     ],
     "lc-h1-t1-p5": [
         "linguagem verbal",
         "linguagem não verbal",
-        "verbo-visual",
-        "audiovisual",
+        "placas",
+        "música",
     ],
     "lc-h1-t1-p6": [
+        "verbo-visual",
+        "audiovisual",
+        "linguagem mista",
+    ],
+    "lc-h1-t1-p7": [
         "linguagem digital",
         "dígitos",
         "meios eletrônicos",
-        "informação",
+    ],
+    "lc-h1-t1-p8": [
+        "Libras",
+        "língua de sinais",
+        "gramática própria",
     ],
     // ============================================================
     // H1 — UNIDADE 2
     // ============================================================
     "lc-h1-t2-p1": [
         "signo",
+        "objeto",
         "representação",
-        "substituição",
     ],
     "lc-h1-t2-p2": [
         "índice",
-        "sinal natural",
         "causa e efeito",
+        "sinal natural",
     ],
     "lc-h1-t2-p3": [
-        "signo linguístico",
-        "convenção",
-        "palavra",
+        "ícone",
+        "semelhança",
+        "fotografia",
+        "desenho",
     ],
     "lc-h1-t2-p4": [
-        "símbolo",
-        "valor representativo",
-        "cultura",
+        "convenção",
+        "semáforo",
+        "signo linguístico",
     ],
     "lc-h1-t2-p5": [
-        "realidade",
-        "ponto de vista",
-        "signos sociais",
+        "símbolo",
+        "realeza",
+        "valor representativo",
+    ],
+    "lc-h1-t2-p6": [
+        "signo linguístico",
+        "sentido simbólico",
+        "Vidas secas",
     ],
     // ============================================================
     // H1 — UNIDADE 3
@@ -72,26 +84,29 @@ export const linguagensKeywords = {
     "lc-h1-t3-p1": [
         "denotação",
         "sentido literal",
-        "comunidade linguística",
+        "informação",
     ],
     "lc-h1-t3-p2": [
         "conotação",
-        "linguagem figurada",
         "sentido figurado",
-        "subjetividade",
+        "contexto",
     ],
     "lc-h1-t3-p3": [
         "gíria",
         "provérbio",
-        "charge",
         "cartum",
-        "dança",
+        "charge",
     ],
     "lc-h1-t3-p4": [
-        "contexto",
-        "discurso",
-        "leitura",
-        "intenção",
+        "piada",
+        "poema",
+        "leitura literal",
+        "efeito",
+    ],
+    "lc-h1-t3-p5": [
+        "texto jornalístico",
+        "texto literário",
+        "polissemia",
     ],
     // ============================================================
     // H1 — UNIDADE 4
@@ -102,33 +117,39 @@ export const linguagensKeywords = {
         "sintaxe",
     ],
     "lc-h1-t4-p2": [
-        "linguagem musical",
-        "linguagem corporal",
         "gramática",
+        "esporte",
+        "finta",
+        "estilo",
     ],
     "lc-h1-t4-p3": [
-        "sintaxe",
-        "arranjo",
-        "combinação",
-        "metalinguagem",
-    ],
-    "lc-h1-t4-p4": [
         "erro",
         "inadequação",
+        "infração",
         "estilo",
-        "norma",
+    ],
+    "lc-h1-t4-p4": [
+        "coloquial",
+        "norma culta",
+        "desvio",
     ],
     "lc-h1-t4-p5": [
+        "formal",
+        "informal",
+        "registro",
+        "situação",
+    ],
+    "lc-h1-t4-p6": [
         "oralidade",
         "escrita",
-        "modalidade",
+        "planejamento",
         "letramento",
     ],
     // ============================================================
     // H1 — UNIDADE 5
     // ============================================================
     "lc-h1-t5-p1": [
-        "texto",
+        "texto não verbal",
         "quadro",
         "balé",
         "ritual",
@@ -139,22 +160,21 @@ export const linguagensKeywords = {
         "função comunicativa",
     ],
     "lc-h1-t5-p3": [
-        "produção de textos",
+        "interlocutores",
         "história",
         "cultura",
-        "interlocutores",
     ],
     "lc-h1-t5-p4": [
-        "organização textual",
-        "padrão formal",
-        "desvio",
+        "gênero textual",
+        "tema",
+        "estrutura",
         "estilo",
     ],
     "lc-h1-t5-p5": [
-        "gênero textual",
-        "tema",
-        "estrutura composicional",
-        "estilo",
+        "gênero primário",
+        "gênero secundário",
+        "conversa",
+        "resenha",
     ],
     // ============================================================
     // H1 — UNIDADE 6
@@ -162,51 +182,93 @@ export const linguagensKeywords = {
     "lc-h1-t6-p1": [
         "interlocução",
         "interação",
-        "interlocutor",
+        "sujeitos",
     ],
     "lc-h1-t6-p2": [
-        "intenção",
-        "contexto",
-        "enunciado",
+        "contexto de enunciação",
+        "dicionário",
         "significação",
     ],
     "lc-h1-t6-p3": [
-        "atividade social",
-        "espaço de interlocução",
-        "produção de sentido",
+        "intenção",
+        "enunciado",
+        "interpretação",
     ],
     "lc-h1-t6-p4": [
         "intertextualidade",
-        "diálogo entre textos",
+        "Manet",
+        "Picasso",
+        "releitura",
+    ],
+    "lc-h1-t6-p5": [
         "tradição",
         "ruptura",
+        "cultura",
+    ],
+    "lc-h1-t6-p6": [
+        "citação",
+        "alusão",
+        "fonte",
+        "intertexto",
+    ],
+    "lc-h1-t6-p7": [
+        "paródia",
+        "paráfrase",
+        "releitura",
     ],
     // ============================================================
     // H1 — UNIDADE 7
     // ============================================================
     "lc-h1-t7-p1": [
-        "recursos expressivos",
-        "efeito de sentido",
-        "sonoridade",
-        "entrelinhas",
-    ],
-    "lc-h1-t7-p2": [
-        "contexto",
-        "intenção",
         "metáfora",
+        "contexto",
         "eficácia",
     ],
+    "lc-h1-t7-p2": [
+        "sonoridade",
+        "canção",
+        "ritmo",
+    ],
     "lc-h1-t7-p3": [
-        "comparação",
-        "texto literário",
-        "imagem",
-        "semelhanças e diferenças",
+        "outdoor",
+        "efeito de sentido",
+        "entrelinhas",
     ],
     "lc-h1-t7-p4": [
+        "comparação",
+        "Graciliano Ramos",
+        "Portinari",
+    ],
+    "lc-h1-t7-p5": [
         "suporte",
-        "mídia",
         "adaptação",
-        "elementos expressivos",
+        "Auto da compadecida",
+    ],
+    "lc-h1-t7-p6": [
+        "ironia",
+        "contraste",
+        "incongruência",
+    ],
+    "lc-h1-t7-p7": [
+        "humor",
+        "quebra de expectativa",
+        "quadrinhos",
+    ],
+    "lc-h1-t7-p8": [
+        "ambiguidade",
+        "duplo sentido",
+        "intenção",
+    ],
+    "lc-h1-t7-p9": [
+        "intensificação",
+        "repetição",
+        "ênfase",
+    ],
+    "lc-h1-t7-p10": [
+        "multimodalidade",
+        "cor",
+        "tipografia",
+        "layout",
     ],
 };
 //# sourceMappingURL=index.js.map
