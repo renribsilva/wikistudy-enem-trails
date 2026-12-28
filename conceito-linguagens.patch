@@ -1,0 +1,272 @@
+diff --git a/dist/concepts/lc.d.ts b/dist/concepts/lc.d.ts
+new file mode 100644
+index 0000000..8def363
+--- /dev/null
++++ b/dist/concepts/lc.d.ts
+@@ -0,0 +1,3 @@
++import type { Concept } from "../schemas/concepts/index.js";
++export declare const linguagensConcepts: Concept[];
++//# sourceMappingURL=lc.d.ts.map
+\ No newline at end of file
+diff --git a/dist/concepts/lc.d.ts.map b/dist/concepts/lc.d.ts.map
+new file mode 100644
+index 0000000..180f9c9
+--- /dev/null
++++ b/dist/concepts/lc.d.ts.map
+@@ -0,0 +1 @@
++{"version":3,"file":"lc.d.ts","sources":["../../src/concepts/lc.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,OAAO,EAAE,MAAM,8BAA8B,CAAC;AAE5D,eAAO,MAAM,kBAAkB,EAAE,OAAO,EAOvC,CAAC"}
+\ No newline at end of file
+diff --git a/dist/concepts/lc.js b/dist/concepts/lc.js
+new file mode 100644
+index 0000000..fd5c7ab
+--- /dev/null
++++ b/dist/concepts/lc.js
+@@ -0,0 +1,10 @@
++import { lcConceptIds } from "../ids/lc.js";
++export const linguagensConcepts = [
++    // Fonte: PCN+ Ensino Médio, Linguagens (2002), p. 39
++    {
++        id: lcConceptIds.linguagens,
++        title: "Linguagens: verbal, não-verbal, digital",
++        pcnCompetency: "Representação e Comunicação",
++    },
++];
++//# sourceMappingURL=lc.js.map
+\ No newline at end of file
+diff --git a/dist/concepts/lc.js.map b/dist/concepts/lc.js.map
+new file mode 100644
+index 0000000..17ba73e
+--- /dev/null
++++ b/dist/concepts/lc.js.map
+@@ -0,0 +1 @@
++{"version":3,"file":"lc.js","sources":["../../src/concepts/lc.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,YAAY,EAAE,MAAM,cAAc,CAAC;AAG5C,MAAM,CAAC,MAAM,kBAAkB,GAAc;IAC3C,qDAAqD;IACrD;QACE,EAAE,EAAE,YAAY,CAAC,UAAU;QAC3B,KAAK,EAAE,yCAAyC;QAChD,aAAa,EAAE,6BAA6B;KAC7C;CACF,CAAC"}
+\ No newline at end of file
+diff --git a/dist/ids/lc.d.ts b/dist/ids/lc.d.ts
+new file mode 100644
+index 0000000..17df194
+--- /dev/null
++++ b/dist/ids/lc.d.ts
+@@ -0,0 +1,4 @@
++export declare const lcConceptIds: {
++    readonly linguagens: "471316cd";
++};
++//# sourceMappingURL=lc.d.ts.map
+\ No newline at end of file
+diff --git a/dist/ids/lc.d.ts.map b/dist/ids/lc.d.ts.map
+new file mode 100644
+index 0000000..7d135b8
+--- /dev/null
++++ b/dist/ids/lc.d.ts.map
+@@ -0,0 +1 @@
++{"version":3,"file":"lc.d.ts","sources":["../../src/ids/lc.ts"],"names":[],"mappings":"AAEA,eAAO,MAAM,YAAY;aACvB,UAAU,EAAE,UAAU;CACd,CAAC"}
+\ No newline at end of file
+diff --git a/dist/ids/lc.js b/dist/ids/lc.js
+new file mode 100644
+index 0000000..92e41b5
+--- /dev/null
++++ b/dist/ids/lc.js
+@@ -0,0 +1,6 @@
++// Cada hash é gerado uma única vez e nunca muda.
++// A chave é apenas um apelido usado no código.
++export const lcConceptIds = {
++    linguagens: "471316cd",
++};
++//# sourceMappingURL=lc.js.map
+\ No newline at end of file
+diff --git a/dist/ids/lc.js.map b/dist/ids/lc.js.map
+new file mode 100644
+index 0000000..18bee79
+--- /dev/null
++++ b/dist/ids/lc.js.map
+@@ -0,0 +1 @@
++{"version":3,"file":"lc.js","sources":["../../src/ids/lc.ts"],"names":[],"mappings":"AAAA,iDAAiD;AACjD,+CAA+C;AAC/C,MAAM,CAAC,MAAM,YAAY,GAAG;IAC1B,UAAU,EAAE,UAAU;CACd,CAAC"}
+\ No newline at end of file
+diff --git a/dist/index.d.ts b/dist/index.d.ts
+index fa8f92c..759b313 100644
+--- a/dist/index.d.ts
++++ b/dist/index.d.ts
+@@ -2,4 +2,7 @@ export * from "./matrix/index.js";
+ export * from "./trails/index.js";
+ export type * from "./types/index.js";
+ export { validateAllData, validateEnemMatrix, validateLearningTrail, } from "./validation/index.js";
++export { linguagensConcepts } from "./concepts/lc.js";
++export { ConceptSchema, PcnCompetencySchema } from "./schemas/concepts/index.js";
++export type { Concept, PcnCompetency } from "./schemas/concepts/index.js";
+ //# sourceMappingURL=index.d.ts.map
+\ No newline at end of file
+diff --git a/dist/index.d.ts.map b/dist/index.d.ts.map
+index 9eab244..397f56f 100644
+--- a/dist/index.d.ts.map
++++ b/dist/index.d.ts.map
+@@ -1 +1 @@
+-{"version":3,"file":"index.d.ts","sources":["../src/index.ts"],"names":[],"mappings":"AAIA,cAAc,mBAAmB,CAAC;AAMlC,cAAc,mBAAmB,CAAC;AAMlC,mBAAmB,kBAAkB,CAAC;AAMtC,OAAO,EACL,eAAe,EACf,kBAAkB,EAClB,qBAAqB,GACtB,MAAM,uBAAuB,CAAC"}
+\ No newline at end of file
++{"version":3,"file":"index.d.ts","sources":["../src/index.ts"],"names":[],"mappings":"AAIA,cAAc,mBAAmB,CAAC;AAMlC,cAAc,mBAAmB,CAAC;AAMlC,mBAAmB,kBAAkB,CAAC;AAMtC,OAAO,EACL,eAAe,EACf,kBAAkB,EAClB,qBAAqB,GACtB,MAAM,uBAAuB,CAAC;AAM/B,OAAO,EAAE,kBAAkB,EAAE,MAAM,kBAAkB,CAAC;AACtD,OAAO,EAAE,aAAa,EAAE,mBAAmB,EAAE,MAAM,6BAA6B,CAAC;AACjF,YAAY,EAAE,OAAO,EAAE,aAAa,EAAE,MAAM,6BAA6B,CAAC"}
+\ No newline at end of file
+diff --git a/dist/index.js b/dist/index.js
+index 03ec609..dd6ac4b 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -10,4 +10,9 @@ export * from "./trails/index.js";
+ // VALIDAÇÃO — API PÚBLICA
+ // ============================================================
+ export { validateAllData, validateEnemMatrix, validateLearningTrail, } from "./validation/index.js";
++// ============================================================
++// CONCEITOS (PCN+)
++// ============================================================
++export { linguagensConcepts } from "./concepts/lc.js";
++export { ConceptSchema, PcnCompetencySchema } from "./schemas/concepts/index.js";
+ //# sourceMappingURL=index.js.map
+\ No newline at end of file
+diff --git a/dist/index.js.map b/dist/index.js.map
+index 275505d..01c123a 100644
+--- a/dist/index.js.map
++++ b/dist/index.js.map
+@@ -1 +1 @@
+-{"version":3,"file":"index.js","sources":["../src/index.ts"],"names":[],"mappings":"AAAA,+DAA+D;AAC/D,iBAAiB;AACjB,+DAA+D;AAE/D,cAAc,mBAAmB,CAAC;AAElC,+DAA+D;AAC/D,0BAA0B;AAC1B,+DAA+D;AAE/D,cAAc,mBAAmB,CAAC;AAQlC,+DAA+D;AAC/D,0BAA0B;AAC1B,+DAA+D;AAE/D,OAAO,EACL,eAAe,EACf,kBAAkB,EAClB,qBAAqB,GACtB,MAAM,uBAAuB,CAAC"}
+\ No newline at end of file
++{"version":3,"file":"index.js","sources":["../src/index.ts"],"names":[],"mappings":"AAAA,+DAA+D;AAC/D,iBAAiB;AACjB,+DAA+D;AAE/D,cAAc,mBAAmB,CAAC;AAElC,+DAA+D;AAC/D,0BAA0B;AAC1B,+DAA+D;AAE/D,cAAc,mBAAmB,CAAC;AAQlC,+DAA+D;AAC/D,0BAA0B;AAC1B,+DAA+D;AAE/D,OAAO,EACL,eAAe,EACf,kBAAkB,EAClB,qBAAqB,GACtB,MAAM,uBAAuB,CAAC;AAE/B,+DAA+D;AAC/D,mBAAmB;AACnB,+DAA+D;AAE/D,OAAO,EAAE,kBAAkB,EAAE,MAAM,kBAAkB,CAAC;AACtD,OAAO,EAAE,aAAa,EAAE,mBAAmB,EAAE,MAAM,6BAA6B,CAAC"}
+\ No newline at end of file
+diff --git a/dist/schemas/concepts/index.d.ts b/dist/schemas/concepts/index.d.ts
+new file mode 100644
+index 0000000..2f8aea4
+--- /dev/null
++++ b/dist/schemas/concepts/index.d.ts
+@@ -0,0 +1,18 @@
++import { z } from "zod";
++export declare const PcnCompetencySchema: z.ZodEnum<{
++    "Contextualiza\u00E7\u00E3o Sociocultural": "Contextualização Sociocultural";
++    "Investiga\u00E7\u00E3o e Compreens\u00E3o": "Investigação e Compreensão";
++    "Representa\u00E7\u00E3o e Comunica\u00E7\u00E3o": "Representação e Comunicação";
++}>;
++export declare const ConceptSchema: z.ZodObject<{
++    id: z.ZodString;
++    title: z.ZodString;
++    pcnCompetency: z.ZodEnum<{
++        "Contextualiza\u00E7\u00E3o Sociocultural": "Contextualização Sociocultural";
++        "Investiga\u00E7\u00E3o e Compreens\u00E3o": "Investigação e Compreensão";
++        "Representa\u00E7\u00E3o e Comunica\u00E7\u00E3o": "Representação e Comunicação";
++    }>;
++}, z.core.$strict>;
++export type PcnCompetency = z.infer<typeof PcnCompetencySchema>;
++export type Concept = z.infer<typeof ConceptSchema>;
++//# sourceMappingURL=index.d.ts.map
+\ No newline at end of file
+diff --git a/dist/schemas/concepts/index.d.ts.map b/dist/schemas/concepts/index.d.ts.map
+new file mode 100644
+index 0000000..194b109
+--- /dev/null
++++ b/dist/schemas/concepts/index.d.ts.map
+@@ -0,0 +1 @@
++{"version":3,"file":"index.d.ts","sources":["../../../src/schemas/concepts/index.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,CAAC,EAAE,MAAM,KAAK,CAAC;AAGxB,eAAO,MAAM,mBAAmB;;;;EAI9B,CAAC;AAEH,eAAO,MAAM,aAAa;;;;;;;;kBAIxB,CAAC;AAEH,MAAM,MAAM,aAAa,GAAG,CAAC,CAAC,KAAK,CAAC,OAAO,mBAAmB,CAAC,CAAC;AAChE,MAAM,MAAM,OAAO,GAAG,CAAC,CAAC,KAAK,CAAC,OAAO,aAAa,CAAC,CAAC"}
+\ No newline at end of file
+diff --git a/dist/schemas/concepts/index.js b/dist/schemas/concepts/index.js
+new file mode 100644
+index 0000000..2a41e84
+--- /dev/null
++++ b/dist/schemas/concepts/index.js
+@@ -0,0 +1,13 @@
++import { z } from "zod";
++// Competências do PCN+ (não confundir com as competências da matriz do ENEM).
++export const PcnCompetencySchema = z.enum([
++    "Representação e Comunicação",
++    "Investigação e Compreensão",
++    "Contextualização Sociocultural",
++]);
++export const ConceptSchema = z.strictObject({
++    id: z.string().regex(/^[0-9a-f]{8}$/),
++    title: z.string().min(1),
++    pcnCompetency: PcnCompetencySchema,
++});
++//# sourceMappingURL=index.js.map
+\ No newline at end of file
+diff --git a/dist/schemas/concepts/index.js.map b/dist/schemas/concepts/index.js.map
+new file mode 100644
+index 0000000..3f179a3
+--- /dev/null
++++ b/dist/schemas/concepts/index.js.map
+@@ -0,0 +1 @@
++{"version":3,"file":"index.js","sources":["../../../src/schemas/concepts/index.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,CAAC,EAAE,MAAM,KAAK,CAAC;AAExB,8EAA8E;AAC9E,MAAM,CAAC,MAAM,mBAAmB,GAAG,CAAC,CAAC,IAAI,CAAC;IACxC,6BAA6B;IAC7B,4BAA4B;IAC5B,gCAAgC;CACjC,CAAC,CAAC;AAEH,MAAM,CAAC,MAAM,aAAa,GAAG,CAAC,CAAC,YAAY,CAAC;IAC1C,EAAE,EAAE,CAAC,CAAC,MAAM,EAAE,CAAC,KAAK,CAAC,eAAe,CAAC;IACrC,KAAK,EAAE,CAAC,CAAC,MAAM,EAAE,CAAC,GAAG,CAAC,CAAC,CAAC;IACxB,aAAa,EAAE,mBAAmB;CACnC,CAAC,CAAC"}
+\ No newline at end of file
+diff --git a/src/concepts/lc.ts b/src/concepts/lc.ts
+new file mode 100644
+index 0000000..cbd069f
+--- /dev/null
++++ b/src/concepts/lc.ts
+@@ -0,0 +1,11 @@
++import { lcConceptIds } from "../ids/lc.js";
++import type { Concept } from "../schemas/concepts/index.js";
++
++export const linguagensConcepts: Concept[] = [
++  // Fonte: PCN+ Ensino Médio, Linguagens (2002), p. 39
++  {
++    id: lcConceptIds.linguagens,
++    title: "Linguagens: verbal, não-verbal, digital",
++    pcnCompetency: "Representação e Comunicação",
++  },
++];
+diff --git a/src/ids/lc.ts b/src/ids/lc.ts
+new file mode 100644
+index 0000000..0cbdda2
+--- /dev/null
++++ b/src/ids/lc.ts
+@@ -0,0 +1,5 @@
++// Cada hash é gerado uma única vez e nunca muda.
++// A chave é apenas um apelido usado no código.
++export const lcConceptIds = {
++  linguagens: "471316cd",
++} as const;
+diff --git a/src/index.ts b/src/index.ts
+index 845fbcb..8574cea 100644
+--- a/src/index.ts
++++ b/src/index.ts
+@@ -25,3 +25,11 @@ export {
+   validateEnemMatrix,
+   validateLearningTrail,
+ } from "./validation/index.js";
++
++// ============================================================
++// CONCEITOS (PCN+)
++// ============================================================
++
++export { linguagensConcepts } from "./concepts/lc.js";
++export { ConceptSchema, PcnCompetencySchema } from "./schemas/concepts/index.js";
++export type { Concept, PcnCompetency } from "./schemas/concepts/index.js";
+diff --git a/src/schemas/concepts/index.ts b/src/schemas/concepts/index.ts
+new file mode 100644
+index 0000000..8ff840e
+--- /dev/null
++++ b/src/schemas/concepts/index.ts
+@@ -0,0 +1,17 @@
++import { z } from "zod";
++
++// Competências do PCN+ (não confundir com as competências da matriz do ENEM).
++export const PcnCompetencySchema = z.enum([
++  "Representação e Comunicação",
++  "Investigação e Compreensão",
++  "Contextualização Sociocultural",
++]);
++
++export const ConceptSchema = z.strictObject({
++  id: z.string().regex(/^[0-9a-f]{8}$/),
++  title: z.string().min(1),
++  pcnCompetency: PcnCompetencySchema,
++});
++
++export type PcnCompetency = z.infer<typeof PcnCompetencySchema>;
++export type Concept = z.infer<typeof ConceptSchema>;
+diff --git a/tests/concepts.test.js b/tests/concepts.test.js
+new file mode 100644
+index 0000000..10c9c46
+--- /dev/null
++++ b/tests/concepts.test.js
+@@ -0,0 +1,9 @@
++import { test } from "node:test";
++import assert from "node:assert/strict";
++import { ConceptSchema, linguagensConcepts } from "../dist/index.js";
++
++test("conceitos são válidos e têm ids únicos", () => {
++  for (const concept of linguagensConcepts) ConceptSchema.parse(concept);
++  const ids = linguagensConcepts.map((c) => c.id);
++  assert.equal(new Set(ids).size, ids.length);
++});
