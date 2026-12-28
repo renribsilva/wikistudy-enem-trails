@@ -1,22 +1,21 @@
 # WikiStudy ENEM Trails
 
-Biblioteca com a Matriz de Referência do ENEM e um mapa de conceitos e tópicos baseado nos PCN+ Ensino Médio, para montar trilhas de estudo.
+Biblioteca TypeScript de dados educacionais, organização pedagógica e consultas relacionadas à Matriz de Referência do Exame Nacional do Ensino Médio (ENEM).
 
-> Versão 2 em construção. A estrutura anterior (trilhas, módulos e unidades por habilidade) foi removida.
+O pacote disponibiliza uma estrutura que relaciona a Matriz do ENEM a uma organização hierárquica de conteúdos de aprendizagem. Seu objetivo é fornecer uma base estruturada para desenvolver, organizar e acompanhar trilhas de aprendizagem orientadas ao desenvolvimento de competências e habilidades.
 
-## Organização
+## Objetivos
 
-- **Conceito** (PCN+): ponto de entrada do estudante. Cada um pertence a um dos três eixos do PCN+ (`pcnCompetency`).
-- **Tópico**: parte de um conceito, com palavras-chave e as habilidades do ENEM que desenvolve (`skills`).
-- **Matriz do ENEM**: áreas, competências e habilidades.
+O WikiStudy ENEM Trails tem como objetivos:
 
-Os ids de conceitos e tópicos são hashes gerados uma única vez, registrados em `src/ids/`. Nunca mudam.
+- Disponibilizar a Matriz de Referência do ENEM de forma estruturada e consultável.
+- Organizar conteúdos pedagógicos em uma hierarquia de módulos, temas, unidades temáticas e tópicos.
+- Relacionar tópicos de aprendizagem às habilidades da Matriz do ENEM.
+- Permitir consultas e navegação entre os elementos da estrutura pedagógica.
+- Calcular indicadores de cobertura de conteúdos, habilidades e competências.
+- Validar a integridade estrutural e as referências entre os dados.
 
-A ligação entre tópicos e habilidades é uma proposta deste projeto; não está nos PCN+.
-
-## Estado atual
-
-Apenas Linguagens (LC): 2 conceitos e 14 tópicos.
+O pacote funciona como uma biblioteca de dados e lógica de domínio. A implementação de interfaces, atividades, avaliações, usuários e armazenamento do progresso pertence às aplicações que o utilizam.
 
 ## Instalação
 
@@ -24,89 +23,330 @@ Apenas Linguagens (LC): 2 conceitos e 14 tópicos.
 npm install github:renribsilva/wikistudy-enem-trails
 ```
 
-## Exemplo
+## Organização dos dados
+
+A biblioteca possui duas estruturas principais: a Matriz de Referência do ENEM e o conteúdo pedagógico.
+
+### Matriz de Referência do ENEM
+
+A matriz disponibiliza as quatro áreas do conhecimento:
+
+| Código | Área |
+|---|---|
+| `LC` | Linguagens, Códigos e suas Tecnologias |
+| `CH` | Ciências Humanas e suas Tecnologias |
+| `CN` | Ciências da Natureza e suas Tecnologias |
+| `MT` | Matemática e suas Tecnologias |
+
+Cada área contém competências, e cada competência reúne habilidades identificadas por códigos, como `LC_H1`.
+
+A matriz é disponibilizada independentemente do desenvolvimento dos conteúdos pedagógicos. Assim, uma habilidade pode estar cadastrada na matriz mesmo que ainda não possua tópicos de aprendizagem associados.
+
+### Estrutura pedagógica
+
+Os conteúdos são organizados hierarquicamente:
+
+```text
+Module
+└── Theme
+    └── ThematicUnit
+        └── ThematicUnitTopic
+```
+
+Cada elemento possui uma responsabilidade específica.
+
+| Elemento | Descrição |
+|---|---|
+| `Module` | Agrupa grandes conjuntos de aprendizagem. |
+| `Theme` | Organiza os conteúdos de um módulo em temas. |
+| `ThematicUnit` | Divide um tema em unidades temáticas de estudo. |
+| `ThematicUnitTopic` | Representa um tópico específico de aprendizagem dentro de uma unidade temática. |
+
+Os relacionamentos são estabelecidos por identificadores:
+
+- Um tema pertence a um módulo.
+- Uma unidade temática pertence a um tema.
+- Um tópico pertence a uma unidade temática.
+
+Os elementos também possuem propriedades de ordenação (`order`), permitindo preservar a sequência de apresentação dentro de seus respectivos agrupamentos.
+
+### Tópicos e habilidades do ENEM
+
+Cada `ThematicUnitTopic` pode conter:
+
+- `id`: identificador único do tópico.
+- `thematicUnitId`: identificador da unidade temática à qual pertence.
+- `title`: título do tópico.
+- `keywords`: palavras-chave relacionadas ao conteúdo.
+- `skills`: códigos das habilidades do ENEM relacionadas ao tópico.
+- `order`: posição do tópico dentro da unidade temática.
+
+A associação entre tópicos e habilidades permite relacionar a organização pedagógica à Matriz do ENEM.
+
+Essa associação representa o mapeamento pedagógico proposto pelo projeto, não uma classificação oficial publicada pelo INEP.
+
+## Consultas
+
+O pacote disponibiliza funções para navegar pelos dados sem exigir que a aplicação consumidora implemente novamente os relacionamentos entre os elementos.
+
+### Módulos
+
+| Função | Descrição |
+|---|---|
+| `getModules()` | Retorna todos os módulos. |
+| `getModuleById(id)` | Retorna um módulo pelo identificador. |
+
+### Temas
+
+| Função | Descrição |
+|---|---|
+| `getThemes()` | Retorna todos os temas. |
+| `getThemeById(id)` | Retorna um tema pelo identificador. |
+| `getThemesByModule(moduleId)` | Retorna os temas de um módulo. |
+
+### Unidades temáticas
+
+| Função | Descrição |
+|---|---|
+| `getThematicUnits()` | Retorna todas as unidades temáticas. |
+| `getThematicUnitById(id)` | Retorna uma unidade temática pelo identificador. |
+| `getThematicUnitsByTheme(themeId)` | Retorna as unidades temáticas de um tema. |
+
+### Tópicos das unidades temáticas
+
+| Função | Descrição |
+|---|---|
+| `getThematicUnitTopics()` | Retorna todos os tópicos. |
+| `getThematicUnitTopicById(id)` | Retorna um tópico pelo identificador. |
+| `getThematicUnitTopicsByUnit(thematicUnitId)` | Retorna os tópicos de uma unidade temática. |
+| `getThematicUnitTopicsByTheme(themeId)` | Retorna todos os tópicos pertencentes às unidades temáticas de um tema. |
+| `getThemeByThematicUnitTopic(topicId)` | Retorna o tema ao qual pertence determinado tópico. |
+
+### Exemplo de consulta
 
 ```ts
 import {
-  getConcepts,
-  getTopicsByConcept,
-  getConceptCoverage,
+  getModules,
+  getThemesByModule,
+  getThematicUnitsByTheme,
+  getThematicUnitTopicsByUnit,
 } from "wikistudy-enem-trails";
 
-const [concept] = getConcepts("LC");
-const topics = getTopicsByConcept(concept.id);
+// Recupera os módulos disponíveis.
+const modules = getModules();
 
-// A plataforma guarda os ids dos tópicos concluídos.
-const done = [topics[0].id];
+const module = modules[0];
 
-getConceptCoverage(concept.id, done);
-// { conceptId: "471316cd", done: 1, total: 8, ratio: 0.125 }
+if (module) {
+  // Recupera os temas do módulo.
+  const themes = getThemesByModule(module.id);
+
+  const theme = themes[0];
+
+  if (theme) {
+    // Recupera as unidades temáticas do tema.
+    const units = getThematicUnitsByTheme(theme.id);
+
+    const unit = units[0];
+
+    if (unit) {
+      // Recupera os tópicos da unidade temática.
+      const topics = getThematicUnitTopicsByUnit(unit.id);
+
+      console.log(topics);
+    }
+  }
+}
 ```
 
-## API
+## Cobertura e progresso
 
-`area` é `"LC"`, `"CH"`, `"CN"` ou `"MT"`. A matriz cobre as quatro; conceitos e tópicos, por enquanto, só `"LC"`.
+A biblioteca disponibiliza funções para calcular indicadores de cobertura dos conteúdos pedagógicos.
 
-Quando não há resultado, funções de lista retornam `[]` e as de item único retornam `undefined`. Os dados são somente leitura.
+Essas funções recebem os identificadores dos tópicos concluídos e calculam os resultados com base nas associações cadastradas.
 
-### Matriz do ENEM
+O pacote não armazena informações individuais dos estudantes. A persistência dos tópicos concluídos deve ser implementada pela aplicação consumidora.
 
-| Função | Retorna |
-|---|---|
-| `getAreas()` | áreas, com `code` e `name` |
-| `getArea(area)` | uma área, com competências e habilidades |
-| `getCompetencies()` | competências de todas as áreas |
-| `getCompetencies(area)` | competências da área |
-| `getCompetency(area, "LC_C1")` | uma competência |
-| `getSkills()` | habilidades de todas as áreas |
-| `getSkills(area)` | habilidades da área |
-| `getSkillsByCompetence(area, 1)` | habilidades da competência de número 1 |
-| `getSkillByCode("LC_H1")` | uma habilidade |
+### Cobertura de habilidades
 
-A matriz completa também está em `enemMatrix`.
+```ts
+getSkillCoverage(skill, doneIds)
+```
 
-### Conceitos e tópicos
+Calcula a cobertura dos tópicos associados a uma habilidade do ENEM.
 
-| Função | Retorna |
-|---|---|
-| `getConcepts()` | conceitos de todas as áreas |
-| `getConcepts(area)` | conceitos da área |
-| `getTopics()` | tópicos de todas as áreas |
-| `getTopics(area)` | tópicos da área |
-| `getConceptById(id)` | um conceito |
-| `getTopicsByConcept(conceptId)` | tópicos do conceito |
-| `getTopicById(id)` | um tópico |
-| `getConceptByTopic(topicId)` | o conceito do tópico |
-| `getConceptsBySkill("LC_H1")` | `[{ concept, topics }]` |
-| `getConceptsByCompetency(area, 1)` | `[{ concept, topics }]` |
-| `getSkillsByConcept(conceptId)` | habilidades que o conceito desenvolve |
+Parâmetros:
 
-Em `[{ concept, topics }]`, `topics` traz apenas os tópicos que desenvolvem a habilidade ou competência pedida.
+- `skill`: código da habilidade, como `"LC_H1"`.
+- `doneIds`: identificadores dos tópicos concluídos.
 
-### Cobertura
+Retorna:
 
-| Função | Retorna |
-|---|---|
-| `getConceptCoverage(conceptId, idsConcluidos)` | `{ conceptId, done, total, ratio }` |
-| `getSkillCoverage("LC_H1", idsConcluidos)` | `{ skill, done, total, ratio }` |
-| `getCompetencyCoverage(area, 1, idsConcluidos)` | `{ ratio, skills }` |
+```ts
+{
+  skill: string;
+  done: number;
+  total: number;
+  ratio: number | null;
+}
+```
 
-- `ratio` vai de 0 a 1.
-- A cobertura indica quantos tópicos foram concluídos, não o domínio do assunto. O pacote não guarda dados do estudante.
-- Na habilidade, `ratio` é `null` até ela ser marcada como completa em `src/progress/mappedSkills.ts`.
-- Na competência, `ratio` é a média das habilidades, e é `null` se alguma delas não tiver porcentagem.
+### Cobertura de competências
 
-### Validação e schemas
+```ts
+getCompetencyCoverage(area, competence, doneIds)
+```
 
-`validateAllData()` e `validateEnemMatrix(matrix)` lançam erro em caso de inconsistência. `ConceptSchema`, `TopicSchema` e `PcnCompetencySchema` são schemas Zod.
+Calcula a cobertura de uma competência a partir das habilidades que a compõem.
+
+Parâmetros:
+
+- `area`: código da área do conhecimento.
+- `competence`: número da competência.
+- `doneIds`: identificadores dos tópicos concluídos.
+
+Retorna:
+
+```ts
+{
+  ratio: number | null;
+  skills: SkillCoverage[];
+}
+```
+
+O resultado apresenta a cobertura individual das habilidades e a média da competência.
+
+A cobertura da competência será `null` quando alguma de suas habilidades ainda não possuir um mapeamento considerado completo.
+
+### Cobertura de temas
+
+```ts
+getThemeCoverage(themeId, doneIds)
+```
+
+Calcula a proporção de tópicos concluídos dentro de um tema.
+
+Retorna:
+
+```ts
+{
+  themeId: string;
+  done: number;
+  total: number;
+  ratio: number | null;
+}
+```
+
+Quando o tema não possui tópicos, `ratio` será `null`.
+
+### Interpretação dos indicadores
+
+Os valores de `ratio` representam proporções entre `0` e `1`.
+
+Por exemplo:
+
+- `0`: nenhum tópico concluído.
+- `0.5`: metade dos tópicos concluída.
+- `1`: todos os tópicos concluídos.
+- `null`: não há dados suficientes para calcular a cobertura.
+
+A cobertura indica a conclusão dos tópicos cadastrados, não o domínio efetivo do estudante sobre determinado conteúdo.
+
+## Validação dos dados
+
+O pacote possui mecanismos de validação para verificar a consistência da Matriz do ENEM e da estrutura pedagógica.
+
+A validação verifica:
+
+- Conformidade dos registros com seus respectivos schemas.
+- Unicidade dos identificadores.
+- Unicidade das posições dentro de cada agrupamento.
+- Existência dos módulos referenciados pelos temas.
+- Existência dos temas referenciados pelas unidades temáticas.
+- Existência das unidades temáticas referenciadas pelos tópicos.
+- Existência das habilidades do ENEM associadas aos tópicos.
+- Ausência de habilidades duplicadas dentro de um mesmo tópico.
+
+Também é possível identificar habilidades que ainda não possuem tópicos associados ou cujo mapeamento pedagógico ainda não foi marcado como completo.
+
+A ausência de conteúdo para determinada habilidade não é, por si só, considerada um erro estrutural.
+
+### Schemas e tipos
+
+Os schemas são implementados com Zod e disponibilizados para validação dos dados.
+
+Entre os principais estão:
+
+- `ModuleSchema`
+- `ThemeSchema`
+- `ThematicUnitSchema`
+- `ThematicUnitTopicSchema`
+- `EnemMatrixSchema`
+- `EnemAreaSchema`
+- `EnemCompetencySchema`
+- `EnemSkillSchema`
+
+Os respectivos tipos TypeScript também são exportados pelo pacote.
+
+## Utilização da biblioteca
+
+O pacote pode ser utilizado como camada de dados e domínio em aplicações educacionais.
+
+Uma aplicação consumidora pode utilizar a biblioteca para:
+
+1. Consultar as áreas, competências e habilidades do ENEM.
+2. Construir interfaces a partir da hierarquia pedagógica.
+3. Apresentar módulos, temas, unidades temáticas e tópicos.
+4. Relacionar conteúdos às habilidades da matriz.
+5. Registrar externamente os tópicos concluídos pelos estudantes.
+6. Calcular indicadores de cobertura.
+7. Acompanhar o desenvolvimento da estrutura pedagógica.
+
+A biblioteca não impõe uma tecnologia específica para a aplicação consumidora, banco de dados, interface ou mecanismo de autenticação.
+
+## Estado do projeto
+
+O projeto está em desenvolvimento contínuo.
+
+A Matriz de Referência do ENEM contempla as quatro áreas do conhecimento. A estrutura pedagógica está sendo construída progressivamente, com desenvolvimento inicial concentrado em Linguagens, Códigos e suas Tecnologias.
+
+Portanto, nem todas as habilidades da matriz possuem tópicos de aprendizagem associados.
+
+A expansão do conteúdo pedagógico ocorre gradualmente, preservando a estrutura hierárquica e o relacionamento com as habilidades do ENEM.
 
 ## Desenvolvimento
 
+### Requisitos
+
+- Node.js
+- npm
+
+### Instalação das dependências
+
 ```bash
-npm test         # compila e testa
-npm run validate # valida os dados
+npm install
 ```
+
+### Compilação
+
+```bash
+npm run build
+```
+
+### Validação
+
+```bash
+npm run validate
+```
+
+### Testes
+
+```bash
+npm test
+```
+
+A compilação gera os arquivos JavaScript e as declarações de tipos TypeScript no diretório `dist/`.
 
 ## Licença
 
-GPL-2.0
+Este projeto está licenciado sob a GNU General Public License v2.0 (GPL-2.0).
