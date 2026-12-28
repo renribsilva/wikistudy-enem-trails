@@ -15,4 +15,6 @@ export { validateAllData, validateEnemMatrix, validateLearningTrail, } from "./v
 // ============================================================
 export { linguagensConcepts } from "./concepts/lc.js";
 export { ConceptSchema, PcnCompetencySchema } from "./schemas/concepts/index.js";
+export { lcTopics } from "./topics/index.js";
+export { TopicSchema } from "./schemas/topics/index.js";
 //# sourceMappingURL=index.js.map
