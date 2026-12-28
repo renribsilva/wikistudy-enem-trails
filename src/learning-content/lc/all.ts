@@ -12,22 +12,9 @@ import {
   linguaPortuguesaThemes,
   usosDaLinguaThematicUnits,
   linguaPortuguesaThematicUnitTopics,
-  linguagensThematicUnits,
-  signosThematicUnits,
-  analiseESinteseThematicUnits,
-  arbitrariedadeMotivacaoSignoThematicUnits,
-  classificacaoThematicUnits,
-  correlacaoIdentidadeIntegracaoThematicUnits,
-  culturaThematicUnits,
-  denotacaoEConotacaoThematicUnits,
-  globalizacaoLocalizacaoThematicUnits,
-  gramaticaThematicUnits,
-  hipertextoThematicUnits,
-  informacaoERedundanciaThematicUnits,
-  interlocucaoSignificacaoDialogismoThematicUnits,
-  metalinguagemThematicUnits,
-  outrosConceitosThematicUnits,
-  textoThematicUnits,
+  representacaoComunicacaoThematicUnits,
+  investigacaoCompreensaoThematicUnits,
+  contextualizacaoSocioculturalThematicUnits,
 } from "./index.js";
 
 // Ao criar um arquivo de conteúdo, registre-o aqui.
@@ -44,22 +31,9 @@ export const lcThemes: Theme[] = [
 ];
 
 export const lcThematicUnits: ThematicUnit[] = [
-  ...linguagensThematicUnits,
-  ...signosThematicUnits,
-  ...analiseESinteseThematicUnits,
-  ...arbitrariedadeMotivacaoSignoThematicUnits,
-  ...classificacaoThematicUnits,
-  ...correlacaoIdentidadeIntegracaoThematicUnits,
-  ...culturaThematicUnits,
-  ...denotacaoEConotacaoThematicUnits,
-  ...globalizacaoLocalizacaoThematicUnits,
-  ...gramaticaThematicUnits,
-  ...hipertextoThematicUnits,
-  ...informacaoERedundanciaThematicUnits,
-  ...interlocucaoSignificacaoDialogismoThematicUnits,
-  ...metalinguagemThematicUnits,
-  ...outrosConceitosThematicUnits,
-  ...textoThematicUnits,
+  ...representacaoComunicacaoThematicUnits,
+  ...investigacaoCompreensaoThematicUnits,
+  ...contextualizacaoSocioculturalThematicUnits,
   ...usosDaLinguaThematicUnits,
 ];
 
