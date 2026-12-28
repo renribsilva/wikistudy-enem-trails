@@ -31,14 +31,20 @@ export const usosDaLinguaThematicUnits = [
         themeId: linguaPortuguesaThemeIds.usosDaLingua,
         title: "Gíria e contexto",
         order: 4,
-        prerequisiteUnitIds: [],
+        prerequisiteUnitIds: [
+            conceptUnitIds.arbitrariedadeMotivacaoSigno,
+            conceptUnitIds.cultura,
+        ],
     },
     {
         id: usosDaLinguaThematicUnitIds.linguaEContexto,
         themeId: linguaPortuguesaThemeIds.usosDaLingua,
         title: "Língua e contexto",
         order: 5,
-        prerequisiteUnitIds: [],
+        prerequisiteUnitIds: [
+            conceptUnitIds.cultura,
+            conceptUnitIds.gramatica,
+        ],
     },
 ];
 //# sourceMappingURL=usos-da-lingua.js.map

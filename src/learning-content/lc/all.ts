@@ -14,6 +14,8 @@ import {
   linguaFaladaEscritaThematicUnitTopics,
   tipologiaTextualThematicUnitTopics,
   interlocucaoAdequacaoThematicUnitTopics,
+  giriaContextoThematicUnitTopics,
+  linguaContextoThematicUnitTopics,
   representacaoComunicacaoThematicUnits,
   investigacaoCompreensaoThematicUnits,
   contextualizacaoSocioculturalThematicUnits,
@@ -43,6 +45,8 @@ export const lcThematicUnitTopics: ThematicUnitTopic[] = [
   ...linguaFaladaEscritaThematicUnitTopics,
   ...tipologiaTextualThematicUnitTopics,
   ...interlocucaoAdequacaoThematicUnitTopics,
+  ...giriaContextoThematicUnitTopics,
+  ...linguaContextoThematicUnitTopics,
 ];
 
 deepFreeze(lcModules);
