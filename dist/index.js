@@ -17,4 +17,8 @@ export { TopicSchema } from "./schemas/topics/index.js";
 // COBERTURA
 // ============================================================
 export { getSkillCoverage, getCompetencyCoverage } from "./progress/index.js";
+// ============================================================
+// CONSULTAS
+// ============================================================
+export { getConceptsByCompetency } from "./queries/index.js";
 //# sourceMappingURL=index.js.map

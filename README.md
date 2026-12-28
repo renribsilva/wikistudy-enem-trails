@@ -27,6 +27,16 @@ const concept = linguagensConcepts[0];
 const topics = lcTopics[concept.id];
 ```
 
+## Conceitos por competência do ENEM
+
+```ts
+import { getConceptsByCompetency } from "wikistudy-enem-trails";
+
+getConceptsByCompetency("LC", 5); // [{ concept, topics }]
+```
+
+`topics` traz apenas os tópicos do conceito que desenvolvem a competência.
+
 ## Cobertura
 
 ```ts

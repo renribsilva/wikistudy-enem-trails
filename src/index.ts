@@ -37,3 +37,10 @@ export type { Topic } from "./schemas/topics/index.js";
 
 export { getSkillCoverage, getCompetencyCoverage } from "./progress/index.js";
 export type { SkillCoverage, CompetencyCoverage } from "./progress/index.js";
+
+// ============================================================
+// CONSULTAS
+// ============================================================
+
+export { getConceptsByCompetency } from "./queries/index.js";
+export type { ConceptWithTopics } from "./queries/index.js";
