@@ -1,100 +1,48 @@
-import { enemMatrix } from "../matrix/index.js";
-import { getTrails } from "../trails/index.js";
-
+import { linguagensConcepts } from "../concepts/lc.js";
+import { enemMatrix, getSkillByCode } from "../matrix/index.js";
+import { ConceptSchema } from "../schemas/concepts/index.js";
+import { TopicSchema } from "../schemas/topics/index.js";
+import { lcTopics } from "../topics/index.js";
 import { validateEnemMatrix } from "./matrix.js";
-import { validateLearningTrail } from "./trails.js";
-import { validateSkillCoverage } from "./coverage.js";
 
 /**
- * Verifica se existem identificadores duplicados em uma coleção.
+ * Valida a matriz do ENEM, os conceitos e os tópicos.
  *
- * Lança um erro caso encontre duplicidades.
- */
-function validateUniqueIds<T extends { readonly id: string }>(
-  items: readonly T[],
-  entityName: string
-): void {
-  const ids = new Set<string>();
-  const duplicates = new Set<string>();
-
-  for (const item of items) {
-    if (ids.has(item.id)) {
-      duplicates.add(item.id);
-    }
-
-    ids.add(item.id);
-  }
-
-  if (duplicates.size > 0) {
-    throw new Error(
-      [
-        `Foram encontrados identificadores duplicados em ${entityName}:`,
-        ...Array.from(duplicates).map((id) => `- "${id}"`),
-      ].join("\n")
-    );
-  }
-}
-
-/**
- * Executa todas as validações do pacote.
- *
- * Ordem de execução:
- * 1. Matriz do ENEM;
- * 2. Validação estrutural e semântica das trilhas;
- * 3. Identificadores das trilhas, módulos, unidades e tópicos;
- * 4. Um módulo por habilidade.
- *
- * Lança um erro caso alguma validação falhe.
+ * Reprova erros (ids repetidos, conceito ou habilidade inexistente).
+ * Conteúdo ainda não escrito não é erro.
  */
 export function validateAllData(): void {
-  // ==========================================================
-  // MATRIZ DO ENEM
-  // ==========================================================
-
   validateEnemMatrix(enemMatrix);
 
-  // ==========================================================
-  // DADOS DAS TRILHAS
-  // ==========================================================
+  const ids = new Set<string>();
+  const addId = (id: string) => {
+    if (ids.has(id)) throw new Error(`Identificador duplicado: "${id}".`);
+    ids.add(id);
+  };
 
-  const trails = getTrails();
-
-  // ==========================================================
-  // VALIDAÇÃO DAS TRILHAS
-  // ==========================================================
-
-  for (const trail of trails) {
-    validateLearningTrail(trail);
+  for (const concept of linguagensConcepts) {
+    ConceptSchema.parse(concept);
+    addId(concept.id);
   }
 
-  // ==========================================================
-  // COLETA DOS DADOS
-  // ==========================================================
+  const conceptIds = new Set(linguagensConcepts.map((concept) => concept.id));
 
-  const modules = trails.flatMap(
-    (trail) => trail.modules
-  );
+  for (const [conceptId, topics] of Object.entries(lcTopics)) {
+    if (!conceptIds.has(conceptId)) {
+      throw new Error(`Tópicos de um conceito inexistente: "${conceptId}".`);
+    }
 
-  const units = modules.flatMap(
-    (module) => module.units
-  );
+    for (const topic of topics) {
+      TopicSchema.parse(topic);
+      addId(topic.id);
 
-  const topics = units.flatMap(
-    (unit) => unit.topics
-  );
-
-  // ==========================================================
-  // IDENTIFICADORES
-  // ==========================================================
-
-  validateUniqueIds(trails, "trilhas");
-  validateUniqueIds(modules, "módulos");
-  validateUniqueIds(units, "unidades");
-  validateUniqueIds(topics, "tópicos");
-
-  // ==========================================================
-  // UM MÓDULO POR HABILIDADE
-  // ==========================================================
-
-  validateSkillCoverage(trails);
+      for (const skill of topic.skills) {
+        if (!getSkillByCode(skill)) {
+          throw new Error(
+            `Habilidade inexistente no tópico "${topic.id}": "${skill}".`
+          );
+        }
+      }
+    }
+  }
 }

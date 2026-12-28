@@ -1,13 +1,8 @@
 /**
- * Executa todas as validações do pacote.
+ * Valida a matriz do ENEM, os conceitos e os tópicos.
  *
- * Ordem de execução:
- * 1. Matriz do ENEM;
- * 2. Validação estrutural e semântica das trilhas;
- * 3. Identificadores das trilhas, módulos, unidades e tópicos;
- * 4. Um módulo por habilidade.
- *
- * Lança um erro caso alguma validação falhe.
+ * Reprova erros (ids repetidos, conceito ou habilidade inexistente).
+ * Conteúdo ainda não escrito não é erro.
  */
 export declare function validateAllData(): void;
 //# sourceMappingURL=run.d.ts.map

@@ -5,12 +5,6 @@
 export * from "./matrix/index.js";
 
 // ============================================================
-// TRILHAS DE APRENDIZAGEM
-// ============================================================
-
-export * from "./trails/index.js";
-
-// ============================================================
 // TIPOS
 // ============================================================
 
@@ -23,7 +17,6 @@ export type * from "./types/index.js";
 export {
   validateAllData,
   validateEnemMatrix,
-  validateLearningTrail,
 } from "./validation/index.js";
 
 // ============================================================

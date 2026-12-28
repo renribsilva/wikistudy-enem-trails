@@ -1,11 +1,2 @@
-export {
-  validateEnemMatrix,
-} from "./matrix.js";
-
-export {
-  validateLearningTrail,
-} from "./trails.js";
-
-export {
-  validateAllData,
-} from "./run.js";
+export { validateEnemMatrix } from "./matrix.js";
+export { validateAllData } from "./run.js";
