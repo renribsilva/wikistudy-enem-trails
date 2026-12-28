@@ -8,4 +8,10 @@ export const linguagensConcepts: Concept[] = [
     title: "Linguagens: verbal, não-verbal, digital",
     pcnCompetency: "Representação e Comunicação",
   },
+  // Fonte: PCN+ Ensino Médio, Linguagens (2002), p. 40-41
+  {
+    id: lcConceptIds.signos,
+    title: "Signo e símbolo",
+    pcnCompetency: "Representação e Comunicação",
+  },
 ];

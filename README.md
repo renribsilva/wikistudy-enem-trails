@@ -16,7 +16,7 @@ A ligação entre tópicos e habilidades é uma proposta deste projeto; não est
 
 ## Estado atual
 
-Apenas Linguagens (LC): 1 conceito e 8 tópicos.
+Apenas Linguagens (LC): 2 conceitos e 14 tópicos.
 
 ## Uso
 

@@ -13,12 +13,13 @@ const make = (id, ...skills) => ({ id, title: id, keywords: [id], skills });
 test("sem mapeamento completo há contagem, mas não porcentagem", () => {
   const h1 = getSkillCoverage("LC_H1", [ids[0], ids[0], "desconhecido"]);
   assert.equal(h1.done, 1);
-  assert.equal(h1.total, 8);
+  assert.equal(h1.total, topics.filter((t) => t.skills.includes("LC_H1")).length);
   assert.equal(h1.ratio, null);
 });
 
 test("habilidade completa tem porcentagem", () => {
-  const result = computeSkillCoverage(topics, ["LC_H1"], "LC_H1", ids.slice(0, 4));
+  const sample = [make("a", "LC_H1"), make("b", "LC_H1")];
+  const result = computeSkillCoverage(sample, ["LC_H1"], "LC_H1", ["a"]);
   assert.equal(result.ratio, 0.5);
 });
 

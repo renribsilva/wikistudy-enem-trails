@@ -2,6 +2,7 @@
 // A chave é apenas um apelido usado no código.
 export const lcConceptIds = {
   linguagens: "471316cd",
+  signos: "5ade85d4",
 } as const;
 
 export const lcTopicIds = {
@@ -13,4 +14,10 @@ export const lcTopicIds = {
   "linguagens.digital": "29ebd23b",
   "linguagens.mesmoTema": "bab9714e",
   "linguagens.libras": "3f156824",
+  "signos.signo": "f6ca5944",
+  "signos.indice": "da207fe4",
+  "signos.icone": "5a0a1e18",
+  "signos.convencional": "5f48fe3c",
+  "signos.simbolo": "1f65680d",
+  "signos.vidasSecas": "3e5c1f42",
 } as const;
