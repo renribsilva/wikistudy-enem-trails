@@ -14,14 +14,17 @@ export const usosDaLinguaThematicUnits = [
         themeId: linguaPortuguesaThemeIds.usosDaLingua,
         title: "Linguagem; tipologia textual",
         order: 2,
-        prerequisiteUnitIds: [],
+        prerequisiteUnitIds: [conceptUnitIds.linguagens, conceptUnitIds.texto],
     },
     {
         id: usosDaLinguaThematicUnitIds.tipologiaTextualInterlocucao,
         themeId: linguaPortuguesaThemeIds.usosDaLingua,
-        title: "Tipologia textual; interlocução",
+        title: "Interlocução e adequação dos tipos textuais",
         order: 3,
-        prerequisiteUnitIds: [],
+        prerequisiteUnitIds: [
+            conceptUnitIds.texto,
+            conceptUnitIds.interlocucaoSignificacaoDialogismo,
+        ],
     },
     {
         id: usosDaLinguaThematicUnitIds.giriaEContexto,

@@ -1,5 +1,5 @@
 import { deepFreeze } from "../../utils/immutable.js";
-import { conceptOfLanguagesModule, linguaPortuguesaModule, conceptsOfLanguages, linguaPortuguesaThemes, usosDaLinguaThematicUnits, linguaFaladaEscritaThematicUnitTopics, tipologiaTextualThematicUnitTopics, representacaoComunicacaoThematicUnits, investigacaoCompreensaoThematicUnits, contextualizacaoSocioculturalThematicUnits, } from "./index.js";
+import { conceptOfLanguagesModule, linguaPortuguesaModule, conceptsOfLanguages, linguaPortuguesaThemes, usosDaLinguaThematicUnits, linguaFaladaEscritaThematicUnitTopics, tipologiaTextualThematicUnitTopics, interlocucaoAdequacaoThematicUnitTopics, representacaoComunicacaoThematicUnits, investigacaoCompreensaoThematicUnits, contextualizacaoSocioculturalThematicUnits, } from "./index.js";
 // Ao criar um arquivo de conteúdo, registre-o aqui.
 // As consultas, a cobertura e a validação leem estas listas.
 export const lcModules = [
@@ -19,6 +19,7 @@ export const lcThematicUnits = [
 export const lcThematicUnitTopics = [
     ...linguaFaladaEscritaThematicUnitTopics,
     ...tipologiaTextualThematicUnitTopics,
+    ...interlocucaoAdequacaoThematicUnitTopics,
 ];
 deepFreeze(lcModules);
 deepFreeze(lcThemes);
