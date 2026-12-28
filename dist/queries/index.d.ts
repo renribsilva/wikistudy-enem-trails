@@ -14,4 +14,6 @@ export declare function getThematicUnitTopicsByUnit(thematicUnitId: string): rea
 export declare function getThematicUnitTopicsByTheme(themeId: string): readonly ThematicUnitTopic[];
 /** Tema ao qual pertence um tópico de unidade temática. */
 export declare function getThemeByThematicUnitTopic(topicId: string): Theme | undefined;
+/** Unidades de conceitos que devem ser vistas antes da unidade. */
+export declare function getPrerequisiteUnits(thematicUnitId: string): readonly ThematicUnit[];
 //# sourceMappingURL=index.d.ts.map

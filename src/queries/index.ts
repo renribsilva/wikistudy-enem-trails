@@ -115,3 +115,16 @@ export function getThemeByThematicUnitTopic(
 
   return unit ? getThemeById(unit.themeId) : undefined;
 }
+
+// ============================================================
+// PRÉ-REQUISITOS
+// ============================================================
+
+/** Unidades de conceitos que devem ser vistas antes da unidade. */
+export function getPrerequisiteUnits(
+  thematicUnitId: string
+): readonly ThematicUnit[] {
+  const ids = getThematicUnitById(thematicUnitId)?.prerequisiteUnitIds ?? [];
+
+  return ids.flatMap((id) => getThematicUnitById(id) ?? []);
+}

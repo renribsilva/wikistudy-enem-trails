@@ -64,3 +64,13 @@ test("o README documenta todas as funções exportadas", () => {
     if (typeof value === "function") assert.ok(readme.includes(`${name}(`), name);
   }
 });
+
+test("pré-requisitos são unidades de conceitos", () => {
+  const [concepts] = pkg.getModules();
+  for (const unit of pkg.getThematicUnits()) {
+    for (const required of pkg.getPrerequisiteUnits(unit.id)) {
+      assert.equal(pkg.getThemeById(required.themeId).moduleId, concepts.id);
+    }
+  }
+  assert.deepEqual(pkg.getPrerequisiteUnits("x"), []);
+});

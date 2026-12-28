@@ -1,4 +1,5 @@
-import { getThemeById, getThemes, getThematicUnitTopicsByTheme, } from "../queries/index.js";
+import { getThemeById, getThemes, getThematicUnitTopicsByTheme, getThematicUnitsByTheme, } from "../queries/index.js";
+import { conceptOfLanguagesModule } from "../learning-content/lc/index.js";
 import { computeCompetencyCoverage, computeSkillCoverage, isSkill, } from "./coverage.js";
 import { mappedSkills } from "./mappedSkills.js";
 // ============================================================
@@ -16,14 +17,20 @@ export function getCompetencyCoverage(area, competence, doneIds) {
     const topics = getThemes().flatMap((theme) => getThematicUnitTopicsByTheme(theme.id));
     return computeCompetencyCoverage(topics, mappedSkills, area, competence, doneIds);
 }
-/** Retorna `undefined` quando o tema não existe. */
+/**
+ * Nos temas de conceitos conta as unidades concluídas; nos demais, os tópicos.
+ * Retorna `undefined` quando o tema não existe.
+ */
 export function getThemeCoverage(themeId, doneIds) {
-    if (!getThemeById(themeId))
+    const theme = getThemeById(themeId);
+    if (!theme)
         return undefined;
     const done = new Set(doneIds);
-    const topics = getThematicUnitTopicsByTheme(themeId);
-    const count = topics.filter((topic) => done.has(topic.id)).length;
-    const total = topics.length;
+    const items = theme.moduleId === conceptOfLanguagesModule.id
+        ? getThematicUnitsByTheme(themeId)
+        : getThematicUnitTopicsByTheme(themeId);
+    const count = items.filter((item) => done.has(item.id)).length;
+    const total = items.length;
     return {
         themeId,
         done: count,

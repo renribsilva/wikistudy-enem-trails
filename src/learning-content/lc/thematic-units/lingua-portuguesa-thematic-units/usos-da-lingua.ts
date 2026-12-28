@@ -9,29 +9,34 @@ export const usosDaLinguaThematicUnits: ThematicUnit[] = [
     title:
       "Língua falada e língua escrita; gramática natural; automatização e estranhamento",
     order: 1,
+    prerequisiteUnitIds: [],
   },
   {
     id: usosDaLinguaThematicUnitIds.linguagemTipologiaTextual,
     themeId: linguaPortuguesaThemeIds.usosDaLingua,
     title: "Linguagem; tipologia textual",
     order: 2,
+    prerequisiteUnitIds: [],
   },
   {
     id: usosDaLinguaThematicUnitIds.tipologiaTextualInterlocucao,
     themeId: linguaPortuguesaThemeIds.usosDaLingua,
     title: "Tipologia textual; interlocução",
     order: 3,
+    prerequisiteUnitIds: [],
   },
   {
     id: usosDaLinguaThematicUnitIds.giriaEContexto,
     themeId: linguaPortuguesaThemeIds.usosDaLingua,
     title: "Gíria e contexto",
     order: 4,
+    prerequisiteUnitIds: [],
   },
   {
     id: usosDaLinguaThematicUnitIds.linguaEContexto,
     themeId: linguaPortuguesaThemeIds.usosDaLingua,
     title: "Língua e contexto",
     order: 5,
+    prerequisiteUnitIds: [],
   },
 ];

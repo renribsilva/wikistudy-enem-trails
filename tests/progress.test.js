@@ -41,3 +41,16 @@ test("códigos inexistentes retornam undefined", () => {
   assert.equal(pkg.getSkillCoverage("LC_H99", []), undefined);
   assert.equal(pkg.getCompetencyCoverage("LC", 99, []), undefined);
 });
+
+test("tema de conceitos conta unidades concluídas", () => {
+  const [concepts] = pkg.getModules();
+  const [theme] = pkg.getThemesByModule(concepts.id);
+  const units = pkg.getThematicUnitsByTheme(theme.id);
+
+  assert.deepEqual(pkg.getThemeCoverage(theme.id, [units[0].id]), {
+    themeId: theme.id,
+    done: 1,
+    total: units.length,
+    ratio: 1 / units.length,
+  });
+});

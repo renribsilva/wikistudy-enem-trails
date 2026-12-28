@@ -79,4 +79,5 @@ export {
   getThematicUnitTopicsByUnit,
   getThematicUnitTopicsByTheme,
   getThemeByThematicUnitTopic,
+  getPrerequisiteUnits,
 } from "./queries/index.js";

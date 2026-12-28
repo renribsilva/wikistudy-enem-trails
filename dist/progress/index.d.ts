@@ -8,9 +8,12 @@ export type ThemeCoverage = {
     themeId: string;
     done: number;
     total: number;
-    /** De 0 a 1. É `null` quando o tema não tem tópicos. */
+    /** De 0 a 1. É `null` quando o tema não tem itens a concluir. */
     ratio: number | null;
 };
-/** Retorna `undefined` quando o tema não existe. */
+/**
+ * Nos temas de conceitos conta as unidades concluídas; nos demais, os tópicos.
+ * Retorna `undefined` quando o tema não existe.
+ */
 export declare function getThemeCoverage(themeId: string, doneIds: readonly string[]): ThemeCoverage | undefined;
 //# sourceMappingURL=index.d.ts.map

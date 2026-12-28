@@ -21,5 +21,5 @@ export { getSkillCoverage, getCompetencyCoverage, getThemeCoverage, } from "./pr
 // ============================================================
 // CONSULTAS — LEARNING CONTENT
 // ============================================================
-export { getModules, getModuleById, getThemes, getThemeById, getThemesByModule, getThematicUnits, getThematicUnitById, getThematicUnitsByTheme, getThematicUnitTopics, getThematicUnitTopicById, getThematicUnitTopicsByUnit, getThematicUnitTopicsByTheme, getThemeByThematicUnitTopic, } from "./queries/index.js";
+export { getModules, getModuleById, getThemes, getThemeById, getThemesByModule, getThematicUnits, getThematicUnitById, getThematicUnitsByTheme, getThematicUnitTopics, getThematicUnitTopicById, getThematicUnitTopicsByUnit, getThematicUnitTopicsByTheme, getThemeByThematicUnitTopic, getPrerequisiteUnits, } from "./queries/index.js";
 //# sourceMappingURL=index.js.map

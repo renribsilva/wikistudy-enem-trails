@@ -4,5 +4,7 @@ export const ThematicUnitSchema = z.strictObject({
     themeId: z.string().regex(/^[0-9a-f]{8}$/),
     title: z.string().min(1),
     order: z.number().int().positive(),
+    // Unidades de conceitos que o estudante deve ver antes.
+    prerequisiteUnitIds: z.array(z.string().regex(/^[0-9a-f]{8}$/)).optional(),
 });
 //# sourceMappingURL=thematic-units.js.map

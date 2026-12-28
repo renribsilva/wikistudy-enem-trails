@@ -63,4 +63,12 @@ export function getThemeByThematicUnitTopic(topicId) {
     const unit = getThematicUnitById(topic.thematicUnitId);
     return unit ? getThemeById(unit.themeId) : undefined;
 }
+// ============================================================
+// PRÉ-REQUISITOS
+// ============================================================
+/** Unidades de conceitos que devem ser vistas antes da unidade. */
+export function getPrerequisiteUnits(thematicUnitId) {
+    const ids = getThematicUnitById(thematicUnitId)?.prerequisiteUnitIds ?? [];
+    return ids.flatMap((id) => getThematicUnitById(id) ?? []);
+}
 //# sourceMappingURL=index.js.map

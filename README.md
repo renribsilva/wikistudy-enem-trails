@@ -126,6 +126,14 @@ O pacote disponibiliza funções para navegar pelos dados sem exigir que a aplic
 | `getThematicUnitById(id)` | Retorna uma unidade temática pelo identificador. |
 | `getThematicUnitsByTheme(themeId)` | Retorna as unidades temáticas de um tema. |
 
+### Pré-requisitos
+
+| Função | Descrição |
+|---|---|
+| `getPrerequisiteUnits(thematicUnitId)` | Retorna as unidades de conceitos a ver antes da unidade. |
+
+Cada unidade temática pode indicar, em `prerequisiteUnitIds`, os conceitos que introduzem o seu conteúdo. É uma indicação: a aplicação decide se recomenda ou exige.
+
 ### Tópicos das unidades temáticas
 
 | Função | Descrição |
@@ -238,7 +246,7 @@ A cobertura da competência será `null` quando alguma de suas habilidades ainda
 getThemeCoverage(themeId, doneIds)
 ```
 
-Calcula a proporção de tópicos concluídos dentro de um tema.
+Calcula a proporção concluída de um tema. Nos temas de conceitos, que não têm tópicos, conta as unidades temáticas (passe os ids das unidades em `doneIds`). Nos demais, conta os tópicos.
 
 Retorna:
 
@@ -251,7 +259,7 @@ Retorna:
 }
 ```
 
-Quando o tema não possui tópicos, `ratio` será `null`.
+Quando o tema não tem itens a concluir, `ratio` será `null`.
 
 ### Interpretação dos indicadores
 

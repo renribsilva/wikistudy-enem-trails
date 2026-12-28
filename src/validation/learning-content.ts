@@ -13,6 +13,7 @@ import {
   lcThematicUnits,
   lcThematicUnitTopics,
 } from "../learning-content/lc/all.js";
+import { conceptOfLanguagesModule } from "../learning-content/lc/index.js";
 
 function validateUniqueIds(
   records: readonly { id: string }[],
@@ -113,6 +114,38 @@ export function validateLearningContent(): void {
       throw new Error(
         `Tema inexistente na unidade temática "${unit.id}": "${unit.themeId}".`
       );
+    }
+  }
+
+  const conceptThemeIds = new Set(
+    themes
+      .filter((theme) => theme.moduleId === conceptOfLanguagesModule.id)
+      .map((theme) => theme.id)
+  );
+
+  const conceptUnitIds = new Set(
+    thematicUnits
+      .filter((unit) => conceptThemeIds.has(unit.themeId))
+      .map((unit) => unit.id)
+  );
+
+  for (const unit of thematicUnits) {
+    const required = new Set<string>();
+
+    for (const id of unit.prerequisiteUnitIds ?? []) {
+      if (!conceptUnitIds.has(id) || id === unit.id) {
+        throw new Error(
+          `Pré-requisito inválido na unidade temática "${unit.id}": "${id}" não é uma unidade de conceitos.`
+        );
+      }
+
+      if (required.has(id)) {
+        throw new Error(
+          `Pré-requisito duplicado na unidade temática "${unit.id}": "${id}".`
+        );
+      }
+
+      required.add(id);
     }
   }
 

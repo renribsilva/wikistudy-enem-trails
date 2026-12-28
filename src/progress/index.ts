@@ -2,7 +2,9 @@ import {
   getThemeById,
   getThemes,
   getThematicUnitTopicsByTheme,
+  getThematicUnitsByTheme,
 } from "../queries/index.js";
+import { conceptOfLanguagesModule } from "../learning-content/lc/index.js";
 
 import type { EnemAreaCode } from "../types/index.js";
 
@@ -64,22 +66,30 @@ export type ThemeCoverage = {
   themeId: string;
   done: number;
   total: number;
-  /** De 0 a 1. É `null` quando o tema não tem tópicos. */
+  /** De 0 a 1. É `null` quando o tema não tem itens a concluir. */
   ratio: number | null;
 };
 
-/** Retorna `undefined` quando o tema não existe. */
+/**
+ * Nos temas de conceitos conta as unidades concluídas; nos demais, os tópicos.
+ * Retorna `undefined` quando o tema não existe.
+ */
 export function getThemeCoverage(
   themeId: string,
   doneIds: readonly string[]
 ): ThemeCoverage | undefined {
-  if (!getThemeById(themeId)) return undefined;
+  const theme = getThemeById(themeId);
+
+  if (!theme) return undefined;
 
   const done = new Set(doneIds);
-  const topics = getThematicUnitTopicsByTheme(themeId);
+  const items: readonly { id: string }[] =
+    theme.moduleId === conceptOfLanguagesModule.id
+      ? getThematicUnitsByTheme(themeId)
+      : getThematicUnitTopicsByTheme(themeId);
 
-  const count = topics.filter((topic) => done.has(topic.id)).length;
-  const total = topics.length;
+  const count = items.filter((item) => done.has(item.id)).length;
+  const total = items.length;
 
   return {
     themeId,
