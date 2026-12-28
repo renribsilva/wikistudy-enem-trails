@@ -13,4 +13,8 @@ export { linguagensConcepts } from "./concepts/lc.js";
 export { ConceptSchema, PcnCompetencySchema } from "./schemas/concepts/index.js";
 export { lcTopics } from "./topics/index.js";
 export { TopicSchema } from "./schemas/topics/index.js";
+// ============================================================
+// COBERTURA
+// ============================================================
+export { getSkillCoverage, getCompetencyCoverage } from "./progress/index.js";
 //# sourceMappingURL=index.js.map

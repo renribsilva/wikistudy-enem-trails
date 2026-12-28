@@ -1,5 +1,6 @@
 import { linguagensConcepts } from "../concepts/lc.js";
-import { enemMatrix, getSkillByCode } from "../matrix/index.js";
+import { enemMatrix, getSkillByCode, getSkills } from "../matrix/index.js";
+import { mappedSkills } from "../progress/mappedSkills.js";
 import { ConceptSchema } from "../schemas/concepts/index.js";
 import { TopicSchema } from "../schemas/topics/index.js";
 import { lcTopics } from "../topics/index.js";
@@ -37,5 +38,26 @@ export function validateAllData() {
             }
         }
     }
+    const developed = new Set(Object.values(lcTopics)
+        .flat()
+        .flatMap((topic) => topic.skills));
+    for (const skill of mappedSkills) {
+        if (!developed.has(skill)) {
+            throw new Error(`Habilidade marcada como completa, mas sem tópicos: "${skill}".`);
+        }
+    }
+}
+/** Lista o que ainda falta escrever. Não são erros. */
+export function getGaps() {
+    const topics = Object.values(lcTopics).flat();
+    const developed = new Set(topics.flatMap((topic) => topic.skills));
+    const skills = getSkills("LC").map((skill) => skill.code);
+    return {
+        conceptsWithoutTopics: linguagensConcepts
+            .filter((concept) => !lcTopics[concept.id]?.length)
+            .map((concept) => concept.title),
+        skillsWithoutTopics: skills.filter((code) => !developed.has(code)),
+        incompleteSkills: skills.filter((code) => developed.has(code) && !mappedSkills.includes(code)),
+    };
 }
 //# sourceMappingURL=run.js.map

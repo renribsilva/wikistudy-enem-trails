@@ -7,4 +7,6 @@ export type { Concept, PcnCompetency } from "./schemas/concepts/index.js";
 export { lcTopics } from "./topics/index.js";
 export { TopicSchema } from "./schemas/topics/index.js";
 export type { Topic } from "./schemas/topics/index.js";
+export { getSkillCoverage, getCompetencyCoverage } from "./progress/index.js";
+export type { SkillCoverage, CompetencyCoverage } from "./progress/index.js";
 //# sourceMappingURL=index.d.ts.map

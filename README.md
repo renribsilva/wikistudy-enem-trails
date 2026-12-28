@@ -27,6 +27,19 @@ const concept = linguagensConcepts[0];
 const topics = lcTopics[concept.id];
 ```
 
+## Cobertura
+
+```ts
+import { getSkillCoverage, getCompetencyCoverage } from "wikistudy-enem-trails";
+
+getSkillCoverage("LC_H1", idsConcluidos);    // { skill, done, total, ratio }
+getCompetencyCoverage("LC", 1, idsConcluidos); // { ratio, skills }
+```
+
+A cobertura indica quantos tópicos foram concluídos, não o domínio da habilidade. O pacote não guarda dados do estudante.
+
+`ratio` é `null` até a habilidade ser marcada como completa em `src/progress/mappedSkills.ts`.
+
 ## Desenvolvimento
 
 ```bash
