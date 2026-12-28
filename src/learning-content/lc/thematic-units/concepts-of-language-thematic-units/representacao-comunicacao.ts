@@ -13,7 +13,7 @@ export const representacaoComunicacaoThematicUnits: ThematicUnit[] = [
   {
     id: conceptUnitIds.signosESimbolos,
     themeId: conceptOfLanguagesThemesIds.representacaoEComunicacao,
-    title: "Signo e símbolo",
+    title: "Signo, símbolo, índice e ícone",
     order: 2,
   },
   {
