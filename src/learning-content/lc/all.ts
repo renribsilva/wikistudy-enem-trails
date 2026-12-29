@@ -13,6 +13,10 @@ import {
   usosDaLinguaThematicUnits,
   dialogoEntreTextosThematicUnits,
   ensinoDeGramaticaThematicUnits,
+  textoImaginarioThematicUnits,
+  clicheThematicUnitTopics,
+  preconceitoEParodiaThematicUnitTopics,
+  identidadeNacionalThematicUnitTopics,
   gramaticalidadeThematicUnitTopics,
   gramaticaEErroThematicUnitTopics,
   cienciaVersusAchismoThematicUnitTopics,
@@ -48,6 +52,7 @@ export const lcThematicUnits: ThematicUnit[] = [
   ...usosDaLinguaThematicUnits,
   ...dialogoEntreTextosThematicUnits,
   ...ensinoDeGramaticaThematicUnits,
+  ...textoImaginarioThematicUnits,
 ];
 
 export const lcThematicUnitTopics: ThematicUnitTopic[] = [
@@ -61,6 +66,9 @@ export const lcThematicUnitTopics: ThematicUnitTopic[] = [
   ...gramaticalidadeThematicUnitTopics,
   ...gramaticaEErroThematicUnitTopics,
   ...cienciaVersusAchismoThematicUnitTopics,
+  ...clicheThematicUnitTopics,
+  ...preconceitoEParodiaThematicUnitTopics,
+  ...identidadeNacionalThematicUnitTopics,
 ];
 
 deepFreeze(lcModules);
