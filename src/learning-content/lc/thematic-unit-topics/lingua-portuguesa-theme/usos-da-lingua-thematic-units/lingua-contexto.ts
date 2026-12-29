@@ -3,31 +3,28 @@ import { linguaContextoThematicUnitTopicIds } from "../../../../../ids/lc/themat
 import type { ThematicUnitTopic } from "../../../../../schemas/index.js";
 
 export const linguaContextoThematicUnitTopics: ThematicUnitTopic[] = [
-  // Fonte: proposta do projeto para a unidade do PCN+
   {
-    id: linguaContextoThematicUnitTopicIds.variacaoRegionalESocial,
+    id: linguaContextoThematicUnitTopicIds.variacaoEspacoGrupoTempo,
     thematicUnitId: usosDaLinguaThematicUnitIds.linguaEContexto,
-    title: "Variação regional e social da língua",
-    keywords: ["variedade regional", "variedade social", "sotaque"],
+    title: "Variação no espaço, no grupo e no tempo",
+    keywords: ["variação diatópica", "variação diastrática", "variação diacrônica", "dialeto", "socioleto", "sotaque"],
     skills: ["LC_H25"],
     order: 1,
   },
-  // Fonte: proposta do projeto para a unidade do PCN+
   {
-    id: linguaContextoThematicUnitTopicIds.niveisDeLinguagem,
+    id: linguaContextoThematicUnitTopicIds.somPalavraFrase,
     thematicUnitId: usosDaLinguaThematicUnitIds.linguaEContexto,
-    title: "Níveis de linguagem, da norma-padrão ao uso informal",
-    keywords: ["nível de linguagem", "norma-padrão", "informalidade"],
-    skills: ["LC_H26", "LC_H27"],
+    title: "O que varia: som, palavra e frase",
+    keywords: ["variação fonética", "variação lexical", "variação morfológica", "variação sintática"],
+    skills: ["LC_H25"],
     order: 2,
   },
-  // Fonte: proposta do projeto para a unidade do PCN+
   {
-    id: linguaContextoThematicUnitTopicIds.preconceitoLinguistico,
+    id: linguaContextoThematicUnitTopicIds.registroNormaPreconceito,
     thematicUnitId: usosDaLinguaThematicUnitIds.linguaEContexto,
-    title: "Julgamentos sobre o modo de falar e preconceito linguístico",
-    keywords: ["preconceito linguístico", "julgamento", "variação"],
-    skills: ["LC_H26"],
+    title: "Registro, norma-padrão e preconceito linguístico",
+    keywords: ["registro formal", "registro informal", "variação diafásica", "norma-padrão", "preconceito linguístico"],
+    skills: ["LC_H26", "LC_H27"],
     order: 3,
   },
 ];

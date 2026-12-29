@@ -6,6 +6,7 @@ export const ensinoDeGramaticaThematicUnits = [
     {
         id: ensinoDeGramaticaThematicUnitIds.linguisticaEGramaticalidade,
         themeId: linguaPortuguesaThemeIds.ensinoDeGramatica,
+        source: "PCN",
         title: "Gramática; linguística; gramaticalidade",
         order: 1,
         prerequisiteUnitIds: [
@@ -16,6 +17,7 @@ export const ensinoDeGramaticaThematicUnits = [
     {
         id: ensinoDeGramaticaThematicUnitIds.normativaEErro,
         themeId: linguaPortuguesaThemeIds.ensinoDeGramatica,
+        source: "PCN",
         title: "Gramática normativa; erro",
         order: 2,
         prerequisiteUnitIds: [
@@ -26,6 +28,7 @@ export const ensinoDeGramaticaThematicUnits = [
     {
         id: ensinoDeGramaticaThematicUnitIds.cienciaVersusAchismo,
         themeId: linguaPortuguesaThemeIds.ensinoDeGramatica,
+        source: "PCN",
         title: "Gramática normativa; ciência versus achismo",
         order: 3,
         prerequisiteUnitIds: [

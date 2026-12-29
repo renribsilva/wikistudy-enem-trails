@@ -132,6 +132,8 @@ O pacote disponibiliza funções para navegar pelos dados sem exigir que a aplic
 |---|---|
 | `getPrerequisiteUnits(thematicUnitId)` | Retorna as unidades de conceitos a ver antes da unidade. |
 
+Cada unidade temática informa a sua origem em `source`: `"PCN"` é a unidade da tabela do PCN+, e `"autor"` foi acrescentada pelo autor do pacote. A divisão em tópicos, as habilidades e os pré-requisitos são sempre propostas do pacote.
+
 Cada unidade temática pode indicar, em `prerequisiteUnitIds`, os conceitos que introduzem o seu conteúdo. É uma indicação: a aplicação decide se recomenda ou exige.
 
 ### Tópicos das unidades temáticas

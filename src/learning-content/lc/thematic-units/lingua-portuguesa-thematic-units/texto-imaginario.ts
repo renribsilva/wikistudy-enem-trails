@@ -8,6 +8,7 @@ export const textoImaginarioThematicUnits: ThematicUnit[] = [
   {
     id: textoImaginarioThematicUnitIds.cliche,
     themeId: linguaPortuguesaThemeIds.textoImaginarioPatrimonioCultural,
+    source: "PCN",
     title: "O funcionamento discursivo do clichê",
     order: 1,
     prerequisiteUnitIds: [
@@ -18,6 +19,7 @@ export const textoImaginarioThematicUnits: ThematicUnit[] = [
   {
     id: textoImaginarioThematicUnitIds.preconceitoParodia,
     themeId: linguaPortuguesaThemeIds.textoImaginarioPatrimonioCultural,
+    source: "PCN",
     title: "Preconceito; paródia",
     order: 2,
     prerequisiteUnitIds: [
@@ -28,6 +30,7 @@ export const textoImaginarioThematicUnits: ThematicUnit[] = [
   {
     id: textoImaginarioThematicUnitIds.identidadeNacional,
     themeId: linguaPortuguesaThemeIds.textoImaginarioPatrimonioCultural,
+    source: "PCN",
     title: "Identidade nacional",
     order: 3,
     prerequisiteUnitIds: [

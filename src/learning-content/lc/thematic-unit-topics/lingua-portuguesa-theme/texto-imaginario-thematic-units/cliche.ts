@@ -17,7 +17,7 @@ export const clicheThematicUnitTopics: ThematicUnitTopic[] = [
     id: clicheThematicUnitTopicIds.clicheNaLiteratura,
     thematicUnitId: textoImaginarioThematicUnitIds.cliche,
     title: "Clichês e estereótipos na literatura",
-    keywords: ["estilo de época", "personagem-tipo", "idealização"],
+    keywords: ["estilo de época", "personagem-tipo", "idealização", "verossimilhança"],
     skills: ["LC_H15", "LC_H16"],
     order: 2,
   },

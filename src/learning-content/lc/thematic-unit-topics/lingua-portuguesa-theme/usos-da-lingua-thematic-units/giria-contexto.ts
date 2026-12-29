@@ -3,16 +3,14 @@ import { giriaContextoThematicUnitTopicIds } from "../../../../../ids/lc/themati
 import type { ThematicUnitTopic } from "../../../../../schemas/index.js";
 
 export const giriaContextoThematicUnitTopics: ThematicUnitTopic[] = [
-  // Fonte: proposta do projeto para a unidade do PCN+
   {
     id: giriaContextoThematicUnitTopicIds.giriaEGrupo,
     thematicUnitId: usosDaLinguaThematicUnitIds.giriaEContexto,
     title: "Gíria como marca de grupo, idade e época",
-    keywords: ["gíria", "grupo social", "identidade"],
+    keywords: ["gíria", "grupo social", "identidade", "socioleto", "Pajubá"],
     skills: ["LC_H25"],
     order: 1,
   },
-  // Fonte: proposta do projeto para a unidade do PCN+
   {
     id: giriaContextoThematicUnitTopicIds.adequacaoDaGiria,
     thematicUnitId: usosDaLinguaThematicUnitIds.giriaEContexto,
@@ -20,5 +18,13 @@ export const giriaContextoThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["adequação", "situação de uso", "variante"],
     skills: ["LC_H26"],
     order: 2,
+  },
+  {
+    id: giriaContextoThematicUnitTopicIds.estrangeirismosNeologismos,
+    thematicUnitId: usosDaLinguaThematicUnitIds.giriaEContexto,
+    title: "Estrangeirismos, neologismos e abreviações",
+    keywords: ["estrangeirismo", "neologismo", "abreviação"],
+    skills: ["LC_H25", "LC_H26"],
+    order: 3,
   },
 ];

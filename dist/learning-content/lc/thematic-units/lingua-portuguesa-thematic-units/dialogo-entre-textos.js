@@ -6,6 +6,7 @@ export const dialogoEntreTextosThematicUnits = [
     {
         id: dialogoEntreTextosThematicUnitIds.funcaoENatureza,
         themeId: linguaPortuguesaThemeIds.dialogoEntreTextos,
+        source: "PCN",
         title: "Função e natureza da intertextualidade",
         order: 1,
         prerequisiteUnitIds: [
@@ -16,6 +17,7 @@ export const dialogoEntreTextosThematicUnits = [
     {
         id: dialogoEntreTextosThematicUnitIds.protagonistaDoDiscurso,
         themeId: linguaPortuguesaThemeIds.dialogoEntreTextos,
+        source: "PCN",
         title: "Protagonista do discurso; intertextualidade",
         order: 2,
         prerequisiteUnitIds: [

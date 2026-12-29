@@ -6,7 +6,7 @@ export const protagonistaDoDiscursoThematicUnitTopics = [
         id: protagonistaDoDiscursoThematicUnitTopicIds.mesmoTemaOpinioesDiferentes,
         thematicUnitId: dialogoEntreTextosThematicUnitIds.protagonistaDoDiscurso,
         title: "O mesmo tema em textos com opiniões diferentes",
-        keywords: ["ponto de vista", "opinião", "comparação"],
+        keywords: ["ponto de vista", "opinião", "comparação", "texto e discurso"],
         skills: ["LC_H22"],
         order: 1,
     },

@@ -1,5 +1,5 @@
 export const linguaContextoThematicUnitTopicIds = {
-  variacaoRegionalESocial: "253560d3",
-  niveisDeLinguagem: "385f5ed4",
-  preconceitoLinguistico: "c77727d4",
+  variacaoEspacoGrupoTempo: "253560d3",
+  somPalavraFrase: "8cbbc1d7",
+  registroNormaPreconceito: "385f5ed4",
 } as const;
