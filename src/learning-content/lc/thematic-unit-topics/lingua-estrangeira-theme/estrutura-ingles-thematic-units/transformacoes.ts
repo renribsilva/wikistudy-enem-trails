@@ -1,0 +1,38 @@
+import { estruturaInglesThematicUnitIds } from "../../../../../ids/lc/thematic-unit-ids/lingua-estrangeira-theme-ids/estrutura-ingles-ids.js";
+import { transformacoesThematicUnitTopicIds } from "../../../../../ids/lc/thematic-unit-topics-ids/lingua-estrangeira-theme-ids/estrutura-ingles-thematic-units-ids/transformacoes-ids.js";
+import type { ThematicUnitTopic } from "../../../../../schemas/index.js";
+
+export const transformacoesThematicUnitTopics: ThematicUnitTopic[] = [
+  {
+    id: transformacoesThematicUnitTopicIds.discursoDiretoEIndireto,
+    thematicUnitId: estruturaInglesThematicUnitIds.transformacoes,
+    title: "Discurso direto e indireto",
+    keywords: ["direct speech", "reported speech"],
+    skills: ["LC_H7"],
+    order: 1,
+  },
+  {
+    id: transformacoesThematicUnitTopicIds.vozPassiva,
+    thematicUnitId: estruturaInglesThematicUnitIds.transformacoes,
+    title: "Voz passiva simples e dupla",
+    keywords: ["passive voice"],
+    skills: ["LC_H7"],
+    order: 2,
+  },
+  {
+    id: transformacoesThematicUnitTopicIds.causativa,
+    thematicUnitId: estruturaInglesThematicUnitIds.transformacoes,
+    title: "Forma causativa com have e get",
+    keywords: ["causative", "have", "get"],
+    skills: ["LC_H7"],
+    order: 3,
+  },
+  {
+    id: transformacoesThematicUnitTopicIds.temporaisComTake,
+    thematicUnitId: estruturaInglesThematicUnitIds.transformacoes,
+    title: "Orações temporais com o verbo to take",
+    keywords: ["it takes", "tempo necessário"],
+    skills: ["LC_H7"],
+    order: 4,
+  },
+];

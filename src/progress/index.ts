@@ -1,12 +1,14 @@
 import {
   getThemeById,
   getThemes,
+  getThematicUnitById,
   getThematicUnitTopicsByTheme,
   getThematicUnitsByTheme,
 } from "../queries/index.js";
 import { conceptOfLanguagesModule } from "../learning-content/lc/index.js";
 
 import type { EnemAreaCode } from "../types/index.js";
+import type { ThematicUnit, ThematicUnitTopic } from "../schemas/index.js";
 
 import {
   computeCompetencyCoverage,
@@ -21,6 +23,33 @@ export type {
   CompetencyCoverage,
 } from "./coverage.js";
 
+/** Idioma de língua estrangeira escolhido pelo estudante. */
+export type ForeignLanguage = NonNullable<ThematicUnit["language"]>;
+
+// Sem idioma informado, entra tudo. Com idioma, saem as unidades do outro.
+function matchesLanguage(
+  unit: ThematicUnit | undefined,
+  language: ForeignLanguage | undefined
+) {
+  return !language || !unit?.language || unit.language === language;
+}
+
+function topicsFor(
+  topics: readonly ThematicUnitTopic[],
+  language: ForeignLanguage | undefined
+) {
+  return topics.filter((topic) =>
+    matchesLanguage(getThematicUnitById(topic.thematicUnitId), language)
+  );
+}
+
+function allTopics(language: ForeignLanguage | undefined) {
+  return topicsFor(
+    getThemes().flatMap((theme) => getThematicUnitTopicsByTheme(theme.id)),
+    language
+  );
+}
+
 // ============================================================
 // COBERTURA DE HABILIDADES
 // ============================================================
@@ -28,13 +57,12 @@ export type {
 /** Retorna `undefined` quando a habilidade não existe. */
 export function getSkillCoverage(
   skill: string,
-  doneIds: readonly string[]
+  doneIds: readonly string[],
+  language?: ForeignLanguage
 ) {
   if (!isSkill(skill)) return undefined;
 
-  const topics = getThemes().flatMap((theme) =>
-    getThematicUnitTopicsByTheme(theme.id)
-  );
+  const topics = allTopics(language);
 
   return computeSkillCoverage(topics, mappedSkills, skill, doneIds);
 }
@@ -43,11 +71,10 @@ export function getSkillCoverage(
 export function getCompetencyCoverage(
   area: EnemAreaCode,
   competence: number,
-  doneIds: readonly string[]
+  doneIds: readonly string[],
+  language?: ForeignLanguage
 ) {
-  const topics = getThemes().flatMap((theme) =>
-    getThematicUnitTopicsByTheme(theme.id)
-  );
+  const topics = allTopics(language);
 
   return computeCompetencyCoverage(
     topics,
@@ -76,7 +103,8 @@ export type ThemeCoverage = {
  */
 export function getThemeCoverage(
   themeId: string,
-  doneIds: readonly string[]
+  doneIds: readonly string[],
+  language?: ForeignLanguage
 ): ThemeCoverage | undefined {
   const theme = getThemeById(themeId);
 
@@ -86,7 +114,7 @@ export function getThemeCoverage(
   const items: readonly { id: string }[] =
     theme.moduleId === conceptOfLanguagesModule.id
       ? getThematicUnitsByTheme(themeId)
-      : getThematicUnitTopicsByTheme(themeId);
+      : topicsFor(getThematicUnitTopicsByTheme(themeId), language);
 
   const count = items.filter((item) => done.has(item.id)).length;
   const total = items.length;

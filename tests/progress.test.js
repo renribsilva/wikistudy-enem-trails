@@ -54,3 +54,12 @@ test("tema de conceitos conta unidades concluídas", () => {
     ratio: 1 / units.length,
   });
 });
+
+test("cobertura considera o idioma escolhido", () => {
+  const unit = pkg.getThematicUnits().find((u) => u.language === "en");
+  const [topic] = pkg.getThematicUnitTopicsByUnit(unit.id);
+  const { themeId } = unit;
+
+  assert.equal(pkg.getThemeCoverage(themeId, [topic.id], "en").done, 1);
+  assert.equal(pkg.getThemeCoverage(themeId, [topic.id], "es").ratio, null);
+});

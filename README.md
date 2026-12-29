@@ -132,7 +132,7 @@ O pacote disponibiliza funções para navegar pelos dados sem exigir que a aplic
 |---|---|
 | `getPrerequisiteUnits(thematicUnitId)` | Retorna as unidades de conceitos a ver antes da unidade. |
 
-Cada unidade temática informa a sua origem em `source`: `"PCN"` é a unidade da tabela do PCN+, e `"autor"` foi acrescentada pelo autor do pacote. A divisão em tópicos, as habilidades e os pré-requisitos são sempre propostas do pacote.
+Cada unidade temática informa a sua origem em `source`: `"PCN"` é a unidade tirada das tabelas ou listas de conteúdo do PCN+, e `"autor"` foi acrescentada pelo autor do pacote. A divisão em tópicos, as habilidades e os pré-requisitos são sempre propostas do pacote.
 
 Cada unidade temática pode indicar, em `prerequisiteUnitIds`, os conceitos que introduzem o seu conteúdo. É uma indicação: a aplicação decide se recomenda ou exige.
 
@@ -191,10 +191,14 @@ Essas funções recebem os identificadores dos tópicos concluídos e calculam o
 
 O pacote não armazena informações individuais dos estudantes. A persistência dos tópicos concluídos deve ser implementada pela aplicação consumidora.
 
+### Idioma de língua estrangeira
+
+As unidades que valem para um só idioma têm `language` (`"en"` ou `"es"`). Passe o idioma do estudante em `language` para que as unidades do outro idioma fiquem fora da cobertura. Sem ele, todas entram.
+
 ### Cobertura de habilidades
 
 ```ts
-getSkillCoverage(skill, doneIds)
+getSkillCoverage(skill, doneIds, language?)
 ```
 
 Calcula a cobertura dos tópicos associados a uma habilidade do ENEM.
@@ -218,7 +222,7 @@ Retorna:
 ### Cobertura de competências
 
 ```ts
-getCompetencyCoverage(area, competence, doneIds)
+getCompetencyCoverage(area, competence, doneIds, language?)
 ```
 
 Calcula a cobertura de uma competência a partir das habilidades que a compõem.
@@ -245,7 +249,7 @@ A cobertura da competência será `null` quando alguma de suas habilidades ainda
 ### Cobertura de temas
 
 ```ts
-getThemeCoverage(themeId, doneIds)
+getThemeCoverage(themeId, doneIds, language?)
 ```
 
 Calcula a proporção concluída de um tema. Nos temas de conceitos, que não têm tópicos, conta as unidades temáticas (passe os ids das unidades em `doneIds`). Nos demais, conta os tópicos.

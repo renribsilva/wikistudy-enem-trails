@@ -12,3 +12,9 @@ export const linguaPortuguesaModule: Module = {
   title: "Língua Portuguesa",
   order: 2,
 };
+
+export const linguaEstrangeiraModule: Module = {
+  id: lcModuleIds.linguaEstrangeira,
+  title: "Língua Estrangeira Moderna",
+  order: 3,
+};

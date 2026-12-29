@@ -8,6 +8,20 @@ import { deepFreeze } from "../../utils/immutable.js";
 import {
   conceptOfLanguagesModule,
   linguaPortuguesaModule,
+  linguaEstrangeiraModule,
+  linguaEstrangeiraThemes,
+  leituraThematicUnits,
+  repertorioThematicUnits,
+  estruturaInglesThematicUnits,
+  leituraEmLinguaEstrangeiraThematicUnitTopics,
+  vocabularioEmContextoThematicUnitTopics,
+  verbosThematicUnitTopics,
+  substantivosEDeterminantesThematicUnitTopics,
+  pronomesThematicUnitTopics,
+  modificadoresEPreposicoesThematicUnitTopics,
+  oracoesEConexaoThematicUnitTopics,
+  transformacoesThematicUnitTopics,
+  formacaoDePalavrasThematicUnitTopics,
   conceptsOfLanguages,
   linguaPortuguesaThemes,
   usosDaLinguaThematicUnits,
@@ -42,11 +56,13 @@ import {
 export const lcModules: Module[] = [
   conceptOfLanguagesModule,
   linguaPortuguesaModule,
+  linguaEstrangeiraModule,
 ];
 
 export const lcThemes: Theme[] = [
   ...conceptsOfLanguages,
   ...linguaPortuguesaThemes,
+  ...linguaEstrangeiraThemes,
 ];
 
 export const lcThematicUnits: ThematicUnit[] = [
@@ -57,6 +73,9 @@ export const lcThematicUnits: ThematicUnit[] = [
   ...dialogoEntreTextosThematicUnits,
   ...ensinoDeGramaticaThematicUnits,
   ...textoImaginarioThematicUnits,
+  ...leituraThematicUnits,
+  ...repertorioThematicUnits,
+  ...estruturaInglesThematicUnits,
 ];
 
 export const lcThematicUnitTopics: ThematicUnitTopic[] = [
@@ -77,6 +96,15 @@ export const lcThematicUnitTopics: ThematicUnitTopic[] = [
   ...clicheThematicUnitTopics,
   ...preconceitoEParodiaThematicUnitTopics,
   ...identidadeNacionalThematicUnitTopics,
+  ...leituraEmLinguaEstrangeiraThematicUnitTopics,
+  ...vocabularioEmContextoThematicUnitTopics,
+  ...verbosThematicUnitTopics,
+  ...substantivosEDeterminantesThematicUnitTopics,
+  ...pronomesThematicUnitTopics,
+  ...modificadoresEPreposicoesThematicUnitTopics,
+  ...oracoesEConexaoThematicUnitTopics,
+  ...transformacoesThematicUnitTopics,
+  ...formacaoDePalavrasThematicUnitTopics,
 ];
 
 deepFreeze(lcModules);
