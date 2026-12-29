@@ -4,7 +4,6 @@ Língua Portuguesa. Situação atual do pacote, para comparar com o seu material
 
 ## 1. Língua falada e língua escrita; gramática natural; automatização e estranhamento
 
-**Fonte:** PCN  
 **Pré-requisitos:** Linguagens: verbal, não verbal e digital; Gramática
 
 | # | Tópico | Palavras-chave | Habilidades |
@@ -15,7 +14,6 @@ Língua Portuguesa. Situação atual do pacote, para comparar com o seu material
 
 ## 2. Linguagem; tipologia textual
 
-**Fonte:** PCN  
 **Pré-requisitos:** Linguagens: verbal, não verbal e digital; Texto
 
 | # | Tópico | Palavras-chave | Habilidades |
@@ -28,7 +26,6 @@ Língua Portuguesa. Situação atual do pacote, para comparar com o seu material
 
 ## 3. Gêneros textuais
 
-**Fonte:** autor  
 **Pré-requisitos:** Texto; Classificação
 
 | # | Tópico | Palavras-chave | Habilidades |
@@ -37,82 +34,65 @@ Língua Portuguesa. Situação atual do pacote, para comparar com o seu material
 | 3.2 | Gêneros primários e secundários | gêneros primários, gêneros secundários, jornalístico, publicitário, científico | H18 |
 | 3.3 | Gêneros digitais e suportes | gêneros digitais, suporte, revista, lambe-lambe, hipertextualidade | H18 |
 
-## 4. Coesão e coerência
+## 4. Interlocução e adequação dos tipos textuais
 
-**Fonte:** autor  
-**Pré-requisitos:** Texto; Correlação, identidade e integração
-
-| # | Tópico | Palavras-chave | Habilidades |
-|---|---|---|---|
-| 4.1 | Coesão referencial | referenciação, anáfora, catáfora, dêixis, substituição, elipse | H18 |
-| 4.2 | Coesão sequencial e progressão temática | conectores, progressão temática, paráfrase, paralelismo, marcadores textuais | H18 |
-| 4.3 | Coerência | coerência, não contradição, conhecimento de mundo, inferência, situacionalidade | H18, H22 |
-
-## 5. Interlocução e adequação dos tipos textuais
-
-**Fonte:** PCN  
 **Pré-requisitos:** Texto; Interlocução, significação e dialogismo
 
 | # | Tópico | Palavras-chave | Habilidades |
 |---|---|---|---|
-| 5.1 | Quem fala, para quem e com que intenção | interlocutores, intenção, público-alvo | H19, H23 |
-| 5.2 | A escolha do tipo textual conforme a finalidade | finalidade, tipo textual, gênero | H18, H23 |
-| 5.3 | A adequação da linguagem ao interlocutor e ao suporte | formalidade, registro, adequação | H26, H27 |
+| 4.1 | Quem fala, para quem e com que intenção | interlocutores, intenção, público-alvo | H19, H23 |
+| 4.2 | A escolha do tipo textual conforme a finalidade | finalidade, tipo textual, gênero | H18, H23 |
+| 4.3 | A adequação da linguagem ao interlocutor e ao suporte | formalidade, registro, adequação | H26, H27 |
 
-## 6. Funções da linguagem
+## 5. Funções da linguagem
 
-**Fonte:** autor  
 **Pré-requisitos:** Interlocução, significação e dialogismo; Metalinguagem
 
 | # | Tópico | Palavras-chave | Habilidades |
 |---|---|---|---|
-| 6.1 | Funções referencial, emotiva e conativa | referente, emissor, receptor, apelo | H19 |
-| 6.2 | Funções poética, fática e metalinguística | mensagem, canal, código, metalinguagem | H19 |
-| 6.3 | Funções sociais da linguagem | intercompreensão, representação, integração, internacionalização | H19 |
+| 5.1 | Funções referencial, emotiva e conativa | referente, emissor, receptor, apelo | H19 |
+| 5.2 | Funções poética, fática e metalinguística | mensagem, canal, código, metalinguagem | H19 |
+| 5.3 | Funções sociais da linguagem | intercompreensão, representação, integração, internacionalização | H19 |
 
-## 7. Gíria e contexto
+## 6. Gíria e contexto
 
-**Fonte:** PCN  
 **Pré-requisitos:** Arbitrariedade versus motivação dos signos e símbolos; Cultura
 
 | # | Tópico | Palavras-chave | Habilidades |
 |---|---|---|---|
-| 7.1 | Gíria como marca de grupo, idade e época | gíria, grupo social, identidade, socioleto, Pajubá | H25 |
-| 7.2 | Quando a gíria cabe e quando não cabe | adequação, situação de uso, variante | H26 |
-| 7.3 | Estrangeirismos, neologismos e abreviações | estrangeirismo, neologismo, abreviação | H25, H26 |
+| 6.1 | Gíria como marca de grupo, idade e época | gíria, grupo social, identidade, socioleto, Pajubá | H25 |
+| 6.2 | Quando a gíria cabe e quando não cabe | adequação, situação de uso, variante | H26 |
+| 6.3 | Estrangeirismos, neologismos e abreviações | estrangeirismo, neologismo, abreviação | H25, H26 |
 
-## 8. Língua e contexto
+## 7. Língua e contexto
 
-**Fonte:** PCN  
 **Pré-requisitos:** Cultura; Gramática
 
 | # | Tópico | Palavras-chave | Habilidades |
 |---|---|---|---|
-| 8.1 | Variação no espaço, no grupo e no tempo | variação diatópica, variação diastrática, variação diacrônica, dialeto, socioleto, sotaque | H25 |
-| 8.2 | O que varia: som, palavra e frase | variação fonética, variação lexical, variação morfológica, variação sintática | H25 |
-| 8.3 | Registro, norma-padrão e preconceito linguístico | registro formal, registro informal, variação diafásica, norma-padrão, preconceito linguístico | H26, H27 |
+| 7.1 | Variação no espaço, no grupo e no tempo | variação diatópica, variação diastrática, variação diacrônica, dialeto, socioleto, sotaque | H25 |
+| 7.2 | O que varia: som, palavra e frase | variação fonética, variação lexical, variação morfológica, variação sintática | H25 |
+| 7.3 | Registro, norma-padrão e preconceito linguístico | registro formal, registro informal, variação diafásica, norma-padrão, preconceito linguístico | H26, H27 |
 
-## 9. Patrimônio linguístico brasileiro
+## 8. Patrimônio linguístico brasileiro
 
-**Fonte:** autor  
 **Pré-requisitos:** Cultura; Globalização versus localização
 
 | # | Tópico | Palavras-chave | Habilidades |
 |---|---|---|---|
-| 9.1 | Línguas indígenas e nheengatu | línguas indígenas, Tupi, Macro-Jê, nheengatu, Diretório pombalino | H20 |
-| 9.2 | Línguas africanas e de imigração | bantuísmos, línguas africanas, hunsrückisch, pomerano, plurilinguismo | H20 |
-| 9.3 | Português, Libras e línguas oficiais | idioma oficial, Libras, cooficialização, identidade nacional | H20 |
+| 8.1 | Línguas indígenas e nheengatu | línguas indígenas, Tupi, Macro-Jê, nheengatu, Diretório pombalino | H20 |
+| 8.2 | Línguas africanas e de imigração | bantuísmos, línguas africanas, hunsrückisch, pomerano, plurilinguismo | H20 |
+| 8.3 | Português, Libras e línguas oficiais | idioma oficial, Libras, cooficialização, identidade nacional | H20 |
 
-## 10. Efeitos de sentido
+## 9. Efeitos de sentido
 
-**Fonte:** autor  
 **Pré-requisitos:** Denotação e conotação; Interlocução, significação e dialogismo
 
 | # | Tópico | Palavras-chave | Habilidades |
 |---|---|---|---|
-| 10.1 | Ironia e humor | ironia, humor, contraste, quebra de convenções | H19, H22 |
-| 10.2 | Ambiguidade e duplo sentido | ambiguidade, duplo sentido, intenção | H19, H22 |
-| 10.3 | Intensificação e quebra de expectativa | intensificação, repetição, expectativa | H19, H22 |
+| 9.1 | Ironia e humor | ironia, humor, contraste, quebra de convenções | H19, H22 |
+| 9.2 | Ambiguidade e duplo sentido | ambiguidade, duplo sentido, intenção | H19, H22 |
+| 9.3 | Intensificação e quebra de expectativa | intensificação, repetição, expectativa | H19, H22 |
 
 ## Habilidades citadas
 

@@ -19,7 +19,7 @@ export const usosDaLinguaThematicUnits: ThematicUnit[] = [
     id: usosDaLinguaThematicUnitIds.linguagemTipologiaTextual,
     themeId: linguaPortuguesaThemeIds.usosDaLingua,
     source: "PCN",
-    title: "Linguagem; tipologia textual",
+    title: "Tipologia textual",
     order: 2,
     prerequisiteUnitIds: [
       conceptUnitIds.linguagens,

@@ -4,9 +4,9 @@ export const generosTextuaisThematicUnitTopics = [
     {
         id: generosTextuaisThematicUnitTopicIds.temaEstruturaEstilo,
         thematicUnitId: usosDaLinguaThematicUnitIds.generosTextuais,
-        title: "Tema, estrutura composicional e estilo",
-        keywords: ["gênero textual", "gênero discursivo", "tema", "estrutura composicional", "estilo"],
-        skills: ["LC_H18"],
+        title: "Função social, tema, estrutura e estilo",
+        keywords: ["função social", "finalidade comunicativa", "gênero textual", "gênero discursivo", "tema", "estrutura composicional", "estilo"],
+        skills: ["LC_H18", "LC_H23"],
         order: 1,
     },
     {
