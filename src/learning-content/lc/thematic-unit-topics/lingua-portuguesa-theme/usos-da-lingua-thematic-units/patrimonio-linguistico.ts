@@ -27,4 +27,12 @@ export const patrimonioLinguisticoThematicUnitTopics: ThematicUnitTopic[] = [
     skills: ["LC_H20"],
     order: 3,
   },
+  {
+    id: patrimonioLinguisticoThematicUnitTopicIds.sobrevivenciaPreservacaoDesaparecimento,
+    thematicUnitId: usosDaLinguaThematicUnitIds.patrimonioLinguistico,
+    title: "Sobrevivência, preservação e desaparecimento das línguas",
+    keywords: ["sobrevivência linguística", "preservação das línguas", "desaparecimento de línguas", "línguas ameaçadas"],
+    skills: ["LC_H20"],
+    order: 4,
+  },
 ];
