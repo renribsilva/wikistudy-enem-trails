@@ -12,6 +12,10 @@ import {
   linguaPortuguesaThemes,
   usosDaLinguaThematicUnits,
   dialogoEntreTextosThematicUnits,
+  ensinoDeGramaticaThematicUnits,
+  gramaticalidadeThematicUnitTopics,
+  gramaticaEErroThematicUnitTopics,
+  cienciaVersusAchismoThematicUnitTopics,
   funcaoIntertextualidadeThematicUnitTopics,
   protagonistaDoDiscursoThematicUnitTopics,
   linguaFaladaEscritaThematicUnitTopics,
@@ -43,6 +47,7 @@ export const lcThematicUnits: ThematicUnit[] = [
   ...contextualizacaoSocioculturalThematicUnits,
   ...usosDaLinguaThematicUnits,
   ...dialogoEntreTextosThematicUnits,
+  ...ensinoDeGramaticaThematicUnits,
 ];
 
 export const lcThematicUnitTopics: ThematicUnitTopic[] = [
@@ -53,6 +58,9 @@ export const lcThematicUnitTopics: ThematicUnitTopic[] = [
   ...linguaContextoThematicUnitTopics,
   ...funcaoIntertextualidadeThematicUnitTopics,
   ...protagonistaDoDiscursoThematicUnitTopics,
+  ...gramaticalidadeThematicUnitTopics,
+  ...gramaticaEErroThematicUnitTopics,
+  ...cienciaVersusAchismoThematicUnitTopics,
 ];
 
 deepFreeze(lcModules);

@@ -1,5 +1,5 @@
 import { deepFreeze } from "../../utils/immutable.js";
-import { conceptOfLanguagesModule, linguaPortuguesaModule, conceptsOfLanguages, linguaPortuguesaThemes, usosDaLinguaThematicUnits, dialogoEntreTextosThematicUnits, funcaoIntertextualidadeThematicUnitTopics, protagonistaDoDiscursoThematicUnitTopics, linguaFaladaEscritaThematicUnitTopics, tipologiaTextualThematicUnitTopics, interlocucaoAdequacaoThematicUnitTopics, giriaContextoThematicUnitTopics, linguaContextoThematicUnitTopics, representacaoComunicacaoThematicUnits, investigacaoCompreensaoThematicUnits, contextualizacaoSocioculturalThematicUnits, } from "./index.js";
+import { conceptOfLanguagesModule, linguaPortuguesaModule, conceptsOfLanguages, linguaPortuguesaThemes, usosDaLinguaThematicUnits, dialogoEntreTextosThematicUnits, ensinoDeGramaticaThematicUnits, gramaticalidadeThematicUnitTopics, gramaticaEErroThematicUnitTopics, cienciaVersusAchismoThematicUnitTopics, funcaoIntertextualidadeThematicUnitTopics, protagonistaDoDiscursoThematicUnitTopics, linguaFaladaEscritaThematicUnitTopics, tipologiaTextualThematicUnitTopics, interlocucaoAdequacaoThematicUnitTopics, giriaContextoThematicUnitTopics, linguaContextoThematicUnitTopics, representacaoComunicacaoThematicUnits, investigacaoCompreensaoThematicUnits, contextualizacaoSocioculturalThematicUnits, } from "./index.js";
 // Ao criar um arquivo de conteúdo, registre-o aqui.
 // As consultas, a cobertura e a validação leem estas listas.
 export const lcModules = [
@@ -16,6 +16,7 @@ export const lcThematicUnits = [
     ...contextualizacaoSocioculturalThematicUnits,
     ...usosDaLinguaThematicUnits,
     ...dialogoEntreTextosThematicUnits,
+    ...ensinoDeGramaticaThematicUnits,
 ];
 export const lcThematicUnitTopics = [
     ...linguaFaladaEscritaThematicUnitTopics,
@@ -25,6 +26,9 @@ export const lcThematicUnitTopics = [
     ...linguaContextoThematicUnitTopics,
     ...funcaoIntertextualidadeThematicUnitTopics,
     ...protagonistaDoDiscursoThematicUnitTopics,
+    ...gramaticalidadeThematicUnitTopics,
+    ...gramaticaEErroThematicUnitTopics,
+    ...cienciaVersusAchismoThematicUnitTopics,
 ];
 deepFreeze(lcModules);
 deepFreeze(lcThemes);
