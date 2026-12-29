@@ -36,22 +36,11 @@ export const usosDaLinguaThematicUnits = [
         ],
     },
     {
-        id: usosDaLinguaThematicUnitIds.coesaoECoerencia,
-        themeId: linguaPortuguesaThemeIds.usosDaLingua,
-        source: "autor",
-        title: "Coesão e coerência",
-        order: 4,
-        prerequisiteUnitIds: [
-            conceptUnitIds.texto,
-            conceptUnitIds.correlacaoIdentidadeIntegracao,
-        ],
-    },
-    {
         id: usosDaLinguaThematicUnitIds.tipologiaTextualInterlocucao,
         themeId: linguaPortuguesaThemeIds.usosDaLingua,
         source: "PCN",
         title: "Interlocução e adequação dos tipos textuais",
-        order: 5,
+        order: 4,
         prerequisiteUnitIds: [
             conceptUnitIds.texto,
             conceptUnitIds.interlocucaoSignificacaoDialogismo,
@@ -62,7 +51,7 @@ export const usosDaLinguaThematicUnits = [
         themeId: linguaPortuguesaThemeIds.usosDaLingua,
         source: "autor",
         title: "Funções da linguagem",
-        order: 6,
+        order: 5,
         prerequisiteUnitIds: [
             conceptUnitIds.interlocucaoSignificacaoDialogismo,
             conceptUnitIds.metalinguagem,
@@ -73,7 +62,7 @@ export const usosDaLinguaThematicUnits = [
         themeId: linguaPortuguesaThemeIds.usosDaLingua,
         source: "PCN",
         title: "Gíria e contexto",
-        order: 7,
+        order: 6,
         prerequisiteUnitIds: [
             conceptUnitIds.arbitrariedadeMotivacaoSigno,
             conceptUnitIds.cultura,
@@ -84,7 +73,7 @@ export const usosDaLinguaThematicUnits = [
         themeId: linguaPortuguesaThemeIds.usosDaLingua,
         source: "PCN",
         title: "Língua e contexto",
-        order: 8,
+        order: 7,
         prerequisiteUnitIds: [
             conceptUnitIds.cultura,
             conceptUnitIds.gramatica,
@@ -95,7 +84,7 @@ export const usosDaLinguaThematicUnits = [
         themeId: linguaPortuguesaThemeIds.usosDaLingua,
         source: "autor",
         title: "Patrimônio linguístico brasileiro",
-        order: 9,
+        order: 8,
         prerequisiteUnitIds: [
             conceptUnitIds.cultura,
             conceptUnitIds.globalizacaoLocalizacao,
@@ -106,7 +95,7 @@ export const usosDaLinguaThematicUnits = [
         themeId: linguaPortuguesaThemeIds.usosDaLingua,
         source: "autor",
         title: "Efeitos de sentido",
-        order: 10,
+        order: 9,
         prerequisiteUnitIds: [
             conceptUnitIds.denotacaoEConotacao,
             conceptUnitIds.interlocucaoSignificacaoDialogismo,
