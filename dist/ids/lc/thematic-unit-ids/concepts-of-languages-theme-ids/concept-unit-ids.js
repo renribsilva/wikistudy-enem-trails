@@ -1,4 +1,3 @@
-// Um id por conceito. Nunca mudam.
 export const conceptUnitIds = {
     linguagens: "471316cd",
     signosESimbolos: "5ade85d4",

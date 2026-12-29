@@ -1,4 +1,4 @@
-import { lcModuleIds } from "../../../ids/lc/modules-ids.js";
+import { lcModuleIds } from "../../../ids/lc/modules-ids/modules-ids.js";
 import { linguaPortuguesaThemeIds } from "../../../ids/lc/themes-ids/lingua-portuguesa-ids.js";
 export const linguaPortuguesaThemes = [
     {

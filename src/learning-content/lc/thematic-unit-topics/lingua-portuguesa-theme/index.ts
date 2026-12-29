@@ -1,1 +1,2 @@
 export * from "./usos-da-lingua-thematic-units/index.js"
+export * from "./dialogo-entre-textos-thematic-units/index.js";

@@ -11,6 +11,9 @@ import {
   conceptsOfLanguages,
   linguaPortuguesaThemes,
   usosDaLinguaThematicUnits,
+  dialogoEntreTextosThematicUnits,
+  funcaoIntertextualidadeThematicUnitTopics,
+  protagonistaDoDiscursoThematicUnitTopics,
   linguaFaladaEscritaThematicUnitTopics,
   tipologiaTextualThematicUnitTopics,
   interlocucaoAdequacaoThematicUnitTopics,
@@ -39,6 +42,7 @@ export const lcThematicUnits: ThematicUnit[] = [
   ...investigacaoCompreensaoThematicUnits,
   ...contextualizacaoSocioculturalThematicUnits,
   ...usosDaLinguaThematicUnits,
+  ...dialogoEntreTextosThematicUnits,
 ];
 
 export const lcThematicUnitTopics: ThematicUnitTopic[] = [
@@ -47,6 +51,8 @@ export const lcThematicUnitTopics: ThematicUnitTopic[] = [
   ...interlocucaoAdequacaoThematicUnitTopics,
   ...giriaContextoThematicUnitTopics,
   ...linguaContextoThematicUnitTopics,
+  ...funcaoIntertextualidadeThematicUnitTopics,
+  ...protagonistaDoDiscursoThematicUnitTopics,
 ];
 
 deepFreeze(lcModules);
