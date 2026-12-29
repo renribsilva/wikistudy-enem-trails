@@ -12,7 +12,7 @@ Língua Portuguesa. Situação atual do pacote, para comparar com o seu material
 | 1.2 | Gramática natural, automatização e estranhamento | gramática internalizada, automatização, estranhamento, redundância, concordância | H25, H27 |
 | 1.3 | Linguagem, língua, idioma e letramento | linguagem, língua, idioma, código, alfabetização, letramento | H26, H27 |
 
-## 2. Linguagem; tipologia textual
+## 2. Tipologia textual
 
 **Pré-requisitos:** Linguagens: verbal, não verbal e digital; Texto
 
@@ -30,7 +30,7 @@ Língua Portuguesa. Situação atual do pacote, para comparar com o seu material
 
 | # | Tópico | Palavras-chave | Habilidades |
 |---|---|---|---|
-| 3.1 | Tema, estrutura composicional e estilo | gênero textual, gênero discursivo, tema, estrutura composicional, estilo | H18 |
+| 3.1 | Função social, tema, estrutura e estilo | função social, finalidade comunicativa, gênero textual, gênero discursivo, tema, estrutura composicional, estilo | H18, H23 |
 | 3.2 | Gêneros primários e secundários | gêneros primários, gêneros secundários, jornalístico, publicitário, científico | H18 |
 | 3.3 | Gêneros digitais e suportes | gêneros digitais, suporte, revista, lambe-lambe, hipertextualidade | H18 |
 
