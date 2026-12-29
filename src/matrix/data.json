@@ -7,46 +7,55 @@
         {
           "code": "LC_C1",
           "number": 1,
+          "key": "Linguagem verbal",
           "description": "Aplicar as tecnologias da comunicação e da informação na escola, no trabalho e em outros contextos relevantes para sua vida."
         },
         {
           "code": "LC_C2",
           "number": 2,
+          "key": "Idiomas",
           "description": "Conhecer e usar língua(s) estrangeira(s) moderna(s) como instrumento de acesso a informações e a outras culturas e grupos sociais."
         },
         {
           "code": "LC_C3",
           "number": 3,
+          "key": "Corpo",
           "description": "Compreender e usar a linguagem corporal como relevante para a própria vida, integradora social e formadora da identidade."
         },
         {
           "code": "LC_C4",
           "number": 4,
+          "key": "Arte",
           "description": "Compreender a arte como saber cultural e estético gerador de significação e integrador da organização do mundo e da própria identidade."
         },
         {
           "code": "LC_C5",
           "number": 5,
+          "key": "Expressão",
           "description": "Analisar, interpretar e aplicar recursos expressivos das linguagens, relacionando textos com seus contextos, mediante a natureza, função, organização, estrutura das manifestações, de acordo com as condições de produção e recepção."
         },
         {
           "code": "LC_C6",
           "number": 6,
+          "key": "Símbolos",
           "description": "Compreender e usar os sistemas simbólicos das diferentes linguagens como meios de organização cognitiva da realidade pela constituição de significados, expressão, comunicação e informação."
         },
         {
           "code": "LC_C7",
           "number": 7,
+          "key": "Debate",
           "description": "Confrontar opiniões e pontos de vista sobre as diferentes linguagens e suas manifestações específicas."
         },
         {
           "code": "LC_C8",
           "number": 8,
+          "key": "Português",
           "description": "Compreender e usar a língua portuguesa como língua materna, geradora de significação e integradora da organização do mundo e da própria identidade."
         },
         {
           "code": "LC_C9",
           "number": 9,
+          "key": "Tecnologia",
           "description": "Entender os princípios, a natureza, a função e o impacto das tecnologias da comunicação e da informação na sua vida pessoal e social, no desenvolvimento do conhecimento, associando-o aos conhecimentos científicos, às linguagens que lhes dão suporte, às demais tecnologias, aos processos de produção e aos problemas que se propõem solucionar."
         }
       ],

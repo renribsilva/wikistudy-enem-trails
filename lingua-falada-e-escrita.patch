@@ -1,0 +1,112 @@
+diff --git a/src/ids/lc/thematic-unit-topics-ids/lingua-portuguesa-theme-ids/usos-da-lingua-thematic-units-ids/lingua-falada-escrita-ids.ts b/src/ids/lc/thematic-unit-topics-ids/lingua-portuguesa-theme-ids/usos-da-lingua-thematic-units-ids/lingua-falada-escrita-ids.ts
+new file mode 100644
+index 0000000..b3b270a
+--- /dev/null
++++ b/src/ids/lc/thematic-unit-topics-ids/lingua-portuguesa-theme-ids/usos-da-lingua-thematic-units-ids/lingua-falada-escrita-ids.ts
+@@ -0,0 +1,8 @@
++export const linguaFaladaEscritaThematicUnitTopicIds = {
++  falaEEscrita: "e53d8fc9",
++  marcasDaOralidade: "59ac55f5",
++  gramaticaNatural: "3de57f81",
++  redundanciaEConcordancia: "f98fe39a",
++  automatizacao: "046b6350",
++  estranhamento: "9140fbd1",
++} as const;
+diff --git a/src/learning-content/lc/all.ts b/src/learning-content/lc/all.ts
+index 916684c..8be2faf 100644
+--- a/src/learning-content/lc/all.ts
++++ b/src/learning-content/lc/all.ts
+@@ -13,2 +13,3 @@ import {
+   usosDaLinguaThematicUnits,
++  linguaFaladaEscritaThematicUnitTopics,
+   linguaPortuguesaThematicUnitTopics,
+@@ -40,2 +41,3 @@ export const lcThematicUnits: ThematicUnit[] = [
+ export const lcThematicUnitTopics: ThematicUnitTopic[] = [
++  ...linguaFaladaEscritaThematicUnitTopics,
+   ...linguaPortuguesaThematicUnitTopics,
+diff --git a/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/index.ts b/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/index.ts
+index bc96125..53389f3 100644
+--- a/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/index.ts
++++ b/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/index.ts
+@@ -1 +1,2 @@
++export { linguaFaladaEscritaThematicUnitTopics } from "./lingua-falada-escrita.js";
+ export { linguaPortuguesaThematicUnitTopics } from "./usos-da-lingua.js"
+diff --git a/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/lingua-falada-escrita.ts b/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/lingua-falada-escrita.ts
+new file mode 100644
+index 0000000..fda608e
+--- /dev/null
++++ b/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/lingua-falada-escrita.ts
+@@ -0,0 +1,60 @@
++import { usosDaLinguaThematicUnitIds } from "../../../../../ids/lc/thematic-unit-ids/lingua-portuguesa-theme-ids/usos-da-lingua-ids.js";
++import { linguaFaladaEscritaThematicUnitTopicIds } from "../../../../../ids/lc/thematic-unit-topics-ids/lingua-portuguesa-theme-ids/usos-da-lingua-thematic-units-ids/lingua-falada-escrita-ids.js";
++import type { ThematicUnitTopic } from "../../../../../schemas/index.js";
++
++export const linguaFaladaEscritaThematicUnitTopics: ThematicUnitTopic[] = [
++  // Fonte: PCN+, língua falada e língua escrita
++  {
++    id: linguaFaladaEscritaThematicUnitTopicIds.falaEEscrita,
++    thematicUnitId: usosDaLinguaThematicUnitIds.linguaFaladaEscritaGramaticaNatural,
++    title: "Fala e escrita: diferenças de planejamento, contexto e interação",
++    keywords: ["língua falada", "língua escrita", "interação"],
++    skills: ["LC_H26"],
++    order: 1,
++  },
++  // Fonte: PCN+, língua falada e língua escrita
++  {
++    id: linguaFaladaEscritaThematicUnitTopicIds.marcasDaOralidade,
++    thematicUnitId: usosDaLinguaThematicUnitIds.linguaFaladaEscritaGramaticaNatural,
++    title: "Marcas da oralidade em textos escritos",
++    keywords: ["oralidade", "marcadores de conversa", "registro"],
++    skills: ["LC_H25"],
++    order: 2,
++  },
++  // Fonte: PCN+, gramática internalizada
++  {
++    id: linguaFaladaEscritaThematicUnitTopicIds.gramaticaNatural,
++    thematicUnitId: usosDaLinguaThematicUnitIds.linguaFaladaEscritaGramaticaNatural,
++    title: "Gramática natural: o que o falante sabe sem ter estudado",
++    keywords: ["gramática internalizada", "falante", "aquisição"],
++    skills: ["LC_H25"],
++    order: 3,
++  },
++  // Fonte: PCN+, informação versus redundância
++  {
++    id: linguaFaladaEscritaThematicUnitTopicIds.redundanciaEConcordancia,
++    thematicUnitId: usosDaLinguaThematicUnitIds.linguaFaladaEscritaGramaticaNatural,
++    title: "Redundância e economia: “os dois menino” e a concordância na norma-padrão",
++    keywords: ["redundância", "concordância", "norma-padrão"],
++    skills: ["LC_H25", "LC_H27"],
++    order: 4,
++  },
++  // Fonte: interpretação do projeto a partir do título da unidade no PCN+
++  {
++    id: linguaFaladaEscritaThematicUnitTopicIds.automatizacao,
++    thematicUnitId: usosDaLinguaThematicUnitIds.linguaFaladaEscritaGramaticaNatural,
++    title: "Automatização: as escolhas que fazemos sem perceber ao falar",
++    keywords: ["automatização", "uso espontâneo", "fala"],
++    skills: ["LC_H25"],
++    order: 5,
++  },
++  // Fonte: interpretação do projeto a partir do título da unidade no PCN+
++  {
++    id: linguaFaladaEscritaThematicUnitTopicIds.estranhamento,
++    thematicUnitId: usosDaLinguaThematicUnitIds.linguaFaladaEscritaGramaticaNatural,
++    title: "Estranhamento: quando uma construção chama atenção e revela uma regra",
++    keywords: ["estranhamento", "adequação", "regra"],
++    skills: ["LC_H26", "LC_H27"],
++    order: 6,
++  },
++];
+diff --git a/src/learning-content/lc/thematic-units/lingua-portuguesa-thematic-units/usos-da-lingua.ts b/src/learning-content/lc/thematic-units/lingua-portuguesa-thematic-units/usos-da-lingua.ts
+index 7e22e7c..80faf0a 100644
+--- a/src/learning-content/lc/thematic-units/lingua-portuguesa-thematic-units/usos-da-lingua.ts
++++ b/src/learning-content/lc/thematic-units/lingua-portuguesa-thematic-units/usos-da-lingua.ts
+@@ -2,2 +2,3 @@ import { usosDaLinguaThematicUnitIds } from "../../../../ids/lc/thematic-unit-id
+ import { linguaPortuguesaThemeIds } from "../../../../ids/lc/themes-ids/lingua-portuguesa-ids.js";
++import { conceptUnitIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/concept-unit-ids.js";
+ import type { ThematicUnit } from "../../../../schemas/index.js";
+@@ -11,3 +12,3 @@ export const usosDaLinguaThematicUnits: ThematicUnit[] = [
+     order: 1,
+-    prerequisiteUnitIds: [],
++    prerequisiteUnitIds: [conceptUnitIds.linguagens, conceptUnitIds.gramatica],
+   },

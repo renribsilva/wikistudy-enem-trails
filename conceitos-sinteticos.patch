@@ -1,0 +1,1201 @@
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/analise-e-sintese-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/analise-e-sintese-ids.ts
+deleted file mode 100644
+index 964e94c..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/analise-e-sintese-ids.ts
++++ /dev/null
+@@ -1,6 +0,0 @@
+-export const analiseESinteseThematicUnitsIds = {
+-  metalinguagemENaturezaDasLinguagens: "a73c2e91",
+-  analiseDoDiscurso: "b84d1f62",
+-  comparacaoETraducaoIntersemiotica: "c95e3a17",
+-  sinteseEProducaoDeResumos: "d26f4b83",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/arbitrariedade-motivacao-signo-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/arbitrariedade-motivacao-signo-ids.ts
+deleted file mode 100644
+index 4f45e8d..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/arbitrariedade-motivacao-signo-ids.ts
++++ /dev/null
+@@ -1,5 +0,0 @@
+-export const arbitrariedadeMotivacaoSignoThematicUnitsIds = {
+-  arbitrariedadeECriacaoCultural: "b71e4a92",
+-  motivacaoSocialDasEscolhas: "c83f2d16",
+-  adequacaoEPreconceitoLinguistico: "d94a6e31",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/classificacao-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/classificacao-ids.ts
+deleted file mode 100644
+index 9525687..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/classificacao-ids.ts
++++ /dev/null
+@@ -1,5 +0,0 @@
+-export const classificacaoThematicUnitsIds = {
+-  conceitoDeClassificacao: "a91c3e72",
+-  classesECategorias: "b42d8f15",
+-  classificacaoEContextualizacao: "c63e1a84",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/concept-unit-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/concept-unit-ids.ts
+new file mode 100644
+index 0000000..9f1cea2
+--- /dev/null
++++ b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/concept-unit-ids.ts
+@@ -0,0 +1,25 @@
++// Um id por conceito. Nunca mudam.
++export const conceptUnitIds = {
++  linguagens: "471316cd",
++  signosESimbolos: "5ade85d4",
++  denotacaoEConotacao: "8c31a7f2",
++  gramatica: "d42e690b",
++  texto: "a73f1c85",
++  interlocucaoSignificacaoDialogismo: "e91b460a",
++  analiseESintese: "f27a91c4",
++  correlacaoIdentidadeIntegracao: "b83d62e1",
++  classificacao: "c94e17a5",
++  informacaoERedundancia: "d65f28b3",
++  hipertexto: "a41e73d8",
++  metalinguagem: "b72d49e6",
++  cultura: "e16a35c9",
++  globalizacaoLocalizacao: "c93f71a2",
++  arbitrariedadeMotivacaoSigno: "d27b84e1",
++  negociacaoDeSentidos: "6c1e8b36",
++  significadoEVisaoDeMundo: "286fc98e",
++  desfrute: "86fe2ac0",
++  etica: "8b2f7cb3",
++  cidadania: "e83a825a",
++  conhecimento: "15913602",
++  imaginarioColetivo: "89359c52",
++} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/correlacao-identidade-integracao-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/correlacao-identidade-integracao-ids.ts
+deleted file mode 100644
+index 7fd4fe9..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/correlacao-identidade-integracao-ids.ts
++++ /dev/null
+@@ -1,5 +0,0 @@
+-export const correlacaoIdentidadeIntegracaoThematicUnitsIds = {
+-  correlacaoEntreLinguagens: "a82d4e71",
+-  identidadeDasLinguagens: "b35f9a26",
+-  integracaoDasLinguagens: "c64e1b83",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/cultura-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/cultura-ids.ts
+deleted file mode 100644
+index 7c71276..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/cultura-ids.ts
++++ /dev/null
+@@ -1,5 +0,0 @@
+-export const culturaThematicUnitsIds = {
+-  conceitoDeCultura: "12a4d747",
+-  producaoEDiversidadeCultural: "b42d9f15",
+-  patrimonioEAnaliseCritica: "98e49a80",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/denotacao-e-conotacao-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/denotacao-e-conotacao-ids.ts
+deleted file mode 100644
+index 0a099e6..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/denotacao-e-conotacao-ids.ts
++++ /dev/null
+@@ -1,6 +0,0 @@
+-export const denotacaoEConotacaoThematicUnitsIds = {
+-  conceitoDeDenotacao: "c71a9e42",
+-  conceitoDeConotacao: "b82d5f16",
+-  contextoEConstrucaoDeSentidos: "e34a8c91",
+-  leituraEInterpretacao: "d93b6e20",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/globalizacao-localizacao-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/globalizacao-localizacao-ids.ts
+deleted file mode 100644
+index 8ac3d85..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/globalizacao-localizacao-ids.ts
++++ /dev/null
+@@ -1,5 +0,0 @@
+-export const globalizacaoLocalizacaoThematicUnitsIds = {
+-  globalizacaoECirculacaoCultural: "e72a91c4",
+-  identidadeCulturalEDiversidade: "f38b62d1",
+-  etnocentrismoERelativizacaoCultural: "a64d19e7",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/gramatica-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/gramatica-ids.ts
+deleted file mode 100644
+index 7441c83..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/gramatica-ids.ts
++++ /dev/null
+@@ -1,6 +0,0 @@
+-export const gramaticaThematicUnitsIds = {
+-  conceitoDeGramatica: "a81c3e72",
+-  gramaticaDasLinguagens: "ed9b5d58",
+-  sintaxeEOrganizacaoDosSaberes: "93a89dc0",
+-  adequacaoEEstilo: "d95f2b31",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/hipertexto-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/hipertexto-ids.ts
+deleted file mode 100644
+index b11228f..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/hipertexto-ids.ts
++++ /dev/null
+@@ -1,5 +0,0 @@
+-export const hipertextoThematicUnitsIds = {
+-  conceitoDeHipertexto: "a72c9e41",
+-  navegacaoESelecaoDeInformacoes: "b35d1f82",
+-  hipertextoETecnologiasDaInformacao: "c84e2a63",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/informacao-e-redundancia-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/informacao-e-redundancia-ids.ts
+deleted file mode 100644
+index 51318c6..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/informacao-e-redundancia-ids.ts
++++ /dev/null
+@@ -1,5 +0,0 @@
+-export const informacaoERedundanciaThematicUnitsIds = {
+-  conceitoDeInformacaoERedundancia: "a71c3e92",
+-  informacaoERedundanciaNaComunicacao: "b84d2f15",
+-  informacaoERedundanciaENaCultura: "c96e1a43",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/interlocucao-siginificado-dialogismo-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/interlocucao-siginificado-dialogismo-ids.ts
+deleted file mode 100644
+index af89cc3..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/interlocucao-siginificado-dialogismo-ids.ts
++++ /dev/null
+@@ -1,5 +0,0 @@
+-export const interlocucaoSignificacaoDialogismoThematicUnitsIds = {
+-  interlocucaoESociointeracao: "a83f2c71",
+-  contextoEProducaoDeSentidos: "b46d9e25",
+-  dialogismoEIntertextualidade: "c91a5f38",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/linguagens-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/linguagens-ids.ts
+deleted file mode 100644
+index 90d7828..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/linguagens-ids.ts
++++ /dev/null
+@@ -1,9 +0,0 @@
+-export const linguagensThematicUnitsIds = {
+-  conceitoDeLinguagem: "a9f2c700",
+-  significacaoColetiva: "1c2a77ab",
+-  arbitrariedadeConvencao: "be62a4f9",
+-  linguagemCorporal: "6fa8ca99",
+-  signosIconicos: "a29fb676",
+-  cruzamentoDeLinguagens: "29ebd23b",
+-  linguagemDigital: "bab9714e",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/metalinguagem-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/metalinguagem-ids.ts
+deleted file mode 100644
+index aacfaff..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/metalinguagem-ids.ts
++++ /dev/null
+@@ -1,5 +0,0 @@
+-export const metalinguagemThematicUnitsIds = {
+-  conceitoDeMetalinguagem: "e59f7a3b",
+-  metalinguagemNasLinguagens: "164ffdcb",
+-  metalinguagemEReflexaoCritica: "7bc03f72",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/outros-conceitos.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/outros-conceitos.ts
+deleted file mode 100644
+index 2e6ed18..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/outros-conceitos.ts
++++ /dev/null
+@@ -1,13 +0,0 @@
+-export const outrosConceitosThematicUnitsIds = {
+-  negociacaoDeSentidos: "f72a91c4",
+-  significacaoEVisaoDeMundo: "e83b62d1",
+-  equipamentoConceitual: "d94c17a5",
+-  patrimonioCulturalEContextualizacao: "c65e28b3",
+-  imaginarioColetivoEConstrucaoSocial: "a41f73d8",
+-  estilosDeEpocaEEstilosIndividuais: "b82d49e6",
+-  identidadeCulturalECidadania: "b1c4044b",
+-  variacaoLinguisticaEEstilo: "8f36f80d",
+-  dadosInformacaoEConhecimento: "ecd4b2e3",
+-  tecnologiaDaInformacaoEConstrucaoSocial: "6cc1839f",
+-  analiseCriticaDaInformacaoEDosSaberes: "b64c92d7",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/signos-e-simbolos-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/signos-e-simbolos-ids.ts
+deleted file mode 100644
+index 252a425..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/signos-e-simbolos-ids.ts
++++ /dev/null
+@@ -1,8 +0,0 @@
+-export const signosThematicUnitsIds = {
+-  conceitoDeSigno: "f6ca5944",
+-  indices: "da207fe4",
+-  icones: "5a0a1e18",
+-  signosConvencionais: "5f48fe3c",
+-  simbolos: "1f65680d",
+-  dimensaoSocialDosSignos: "3e5c1f42",
+-} as const;
+diff --git a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/texto-ids.ts b/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/texto-ids.ts
+deleted file mode 100644
+index be55b59..0000000
+--- a/src/ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/texto-ids.ts
++++ /dev/null
+@@ -1,6 +0,0 @@
+-export const textoThematicUnitsIds = {
+-  conceitoDeTexto: "34f4cc19",
+-  textoEComunicacao: "9a766382",
+-  textoESociedade: "9f02dcdc",
+-  organizacaoEEstilo: "d16f5b94",
+-} as const;
+diff --git a/src/ids/lc/themes-ids/concepts-of-languages-ids.ts b/src/ids/lc/themes-ids/concepts-of-languages-ids.ts
+index 5e3e44e..a7e82cc 100644
+--- a/src/ids/lc/themes-ids/concepts-of-languages-ids.ts
++++ b/src/ids/lc/themes-ids/concepts-of-languages-ids.ts
+@@ -1,18 +1,6 @@
++// Os três eixos do PCN+.
+ export const conceptOfLanguagesThemesIds = {
+-  linguagens: "471316cd",
+-  signosESimbolos: "5ade85d4",
+-  denotacaoEConotacao: "8c31a7f2",
+-  gramatica: "d42e690b",
+-  texto: "a73f1c85",
+-  interlocucaoSignificacaoDialogismo: "e91b460a",
+-  analiseESintese: "f27a91c4",
+-  correlacaoIdentidadeIntegracao: "b83d62e1",
+-  classificacao: "c94e17a5",
+-  informacaoERedundancia: "d65f28b3",
+-  hipertexto: "a41e73d8",
+-  metalinguagem: "b72d49e6",
+-  cultura: "e16a35c9",
+-  globalizacaoLocalizacao: "c93f71a2",
+-  arbitrariedadeMotivacaoSigno: "d27b84e1",
+-  outrosConceitos: "a58e36f4",
++  representacaoEComunicacao: "74d160b1",
++  investigacaoECompreensao: "6ded5f36",
++  contextualizacaoSociocultural: "6924acaf",
+ } as const;
+diff --git a/src/learning-content/lc/all.ts b/src/learning-content/lc/all.ts
+index 160dab1..916684c 100644
+--- a/src/learning-content/lc/all.ts
++++ b/src/learning-content/lc/all.ts
+@@ -14,18 +14,5 @@ import {
+   linguaPortuguesaThematicUnitTopics,
+-  linguagensThematicUnits,
+-  signosThematicUnits,
+-  analiseESinteseThematicUnits,
+-  arbitrariedadeMotivacaoSignoThematicUnits,
+-  classificacaoThematicUnits,
+-  correlacaoIdentidadeIntegracaoThematicUnits,
+-  culturaThematicUnits,
+-  denotacaoEConotacaoThematicUnits,
+-  globalizacaoLocalizacaoThematicUnits,
+-  gramaticaThematicUnits,
+-  hipertextoThematicUnits,
+-  informacaoERedundanciaThematicUnits,
+-  interlocucaoSignificacaoDialogismoThematicUnits,
+-  metalinguagemThematicUnits,
+-  outrosConceitosThematicUnits,
+-  textoThematicUnits,
++  representacaoComunicacaoThematicUnits,
++  investigacaoCompreensaoThematicUnits,
++  contextualizacaoSocioculturalThematicUnits,
+ } from "./index.js";
+@@ -46,18 +33,5 @@ export const lcThemes: Theme[] = [
+ export const lcThematicUnits: ThematicUnit[] = [
+-  ...linguagensThematicUnits,
+-  ...signosThematicUnits,
+-  ...analiseESinteseThematicUnits,
+-  ...arbitrariedadeMotivacaoSignoThematicUnits,
+-  ...classificacaoThematicUnits,
+-  ...correlacaoIdentidadeIntegracaoThematicUnits,
+-  ...culturaThematicUnits,
+-  ...denotacaoEConotacaoThematicUnits,
+-  ...globalizacaoLocalizacaoThematicUnits,
+-  ...gramaticaThematicUnits,
+-  ...hipertextoThematicUnits,
+-  ...informacaoERedundanciaThematicUnits,
+-  ...interlocucaoSignificacaoDialogismoThematicUnits,
+-  ...metalinguagemThematicUnits,
+-  ...outrosConceitosThematicUnits,
+-  ...textoThematicUnits,
++  ...representacaoComunicacaoThematicUnits,
++  ...investigacaoCompreensaoThematicUnits,
++  ...contextualizacaoSocioculturalThematicUnits,
+   ...usosDaLinguaThematicUnits,
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/analise-e-sintese.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/analise-e-sintese.ts
+deleted file mode 100644
+index 01786c5..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/analise-e-sintese.ts
++++ /dev/null
+@@ -1,30 +0,0 @@
+-import { analiseESinteseThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/analise-e-sintese-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const analiseESinteseThematicUnits: ThematicUnit[] = [
+-  {
+-    id: analiseESinteseThematicUnitsIds.metalinguagemENaturezaDasLinguagens,
+-    themeId: conceptOfLanguagesThemesIds.analiseESintese,
+-    title: "Metalinguagem e natureza das linguagens",
+-    order: 1,
+-  },
+-  {
+-    id: analiseESinteseThematicUnitsIds.analiseDoDiscurso,
+-    themeId: conceptOfLanguagesThemesIds.analiseESintese,
+-    title: "Análise do discurso e funcionamento das linguagens",
+-    order: 2,
+-  },
+-  {
+-    id: analiseESinteseThematicUnitsIds.comparacaoETraducaoIntersemiotica,
+-    themeId: conceptOfLanguagesThemesIds.analiseESintese,
+-    title: "Comparação e tradução intersemiótica entre linguagens",
+-    order: 3,
+-  },
+-  {
+-    id: analiseESinteseThematicUnitsIds.sinteseEProducaoDeResumos,
+-    themeId: conceptOfLanguagesThemesIds.analiseESintese,
+-    title: "Síntese e produção de resumos",
+-    order: 4,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/arbitrariedade-motivacao-signo.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/arbitrariedade-motivacao-signo.ts
+deleted file mode 100644
+index 8934b32..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/arbitrariedade-motivacao-signo.ts
++++ /dev/null
+@@ -1,24 +0,0 @@
+-import { arbitrariedadeMotivacaoSignoThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/arbitrariedade-motivacao-signo-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const arbitrariedadeMotivacaoSignoThematicUnits: ThematicUnit[] = [
+-  {
+-    id: arbitrariedadeMotivacaoSignoThematicUnitsIds.arbitrariedadeECriacaoCultural,
+-    themeId: conceptOfLanguagesThemesIds.arbitrariedadeMotivacaoSigno,
+-    title: "Arbitrariedade do signo e criação cultural das linguagens",
+-    order: 1,
+-  },
+-  {
+-    id: arbitrariedadeMotivacaoSignoThematicUnitsIds.motivacaoSocialDasEscolhas,
+-    themeId: conceptOfLanguagesThemesIds.arbitrariedadeMotivacaoSigno,
+-    title: "Motivação social das escolhas linguísticas",
+-    order: 2,
+-  },
+-  {
+-    id: arbitrariedadeMotivacaoSignoThematicUnitsIds.adequacaoEPreconceitoLinguistico,
+-    themeId: conceptOfLanguagesThemesIds.arbitrariedadeMotivacaoSigno,
+-    title: "Adequação linguística, relações entre certo e errado e preconceito linguístico",
+-    order: 3,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/classificacao.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/classificacao.ts
+deleted file mode 100644
+index 2c59968..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/classificacao.ts
++++ /dev/null
+@@ -1,24 +0,0 @@
+-import { classificacaoThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/classificacao-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const classificacaoThematicUnits: ThematicUnit[] = [
+-  {
+-    id: classificacaoThematicUnitsIds.conceitoDeClassificacao,
+-    themeId: conceptOfLanguagesThemesIds.classificacao,
+-    title: "Classificação: organização e agrupamento de elementos",
+-    order: 1,
+-  },
+-  {
+-    id: classificacaoThematicUnitsIds.classesECategorias,
+-    themeId: conceptOfLanguagesThemesIds.classificacao,
+-    title: "Classes e categorias: critérios de identificação e organização",
+-    order: 2,
+-  },
+-  {
+-    id: classificacaoThematicUnitsIds.classificacaoEContextualizacao,
+-    themeId: conceptOfLanguagesThemesIds.classificacao,
+-    title: "Classificação e contextualização no uso das linguagens",
+-    order: 3,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/contextualizacao-sociocultural.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/contextualizacao-sociocultural.ts
+new file mode 100644
+index 0000000..969ecaa
+--- /dev/null
++++ b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/contextualizacao-sociocultural.ts
+@@ -0,0 +1,67 @@
++import { conceptUnitIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/concept-unit-ids.js";
++import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
++import type { ThematicUnit } from "../../../../schemas/index.js";
++
++// Fonte: PCN+ Ensino Médio, Linguagens (2002), p. 50-53
++export const contextualizacaoSocioculturalThematicUnits: ThematicUnit[] = [
++  {
++    id: conceptUnitIds.cultura,
++    themeId: conceptOfLanguagesThemesIds.contextualizacaoSociocultural,
++    title: "Cultura",
++    order: 1,
++  },
++  {
++    id: conceptUnitIds.globalizacaoLocalizacao,
++    themeId: conceptOfLanguagesThemesIds.contextualizacaoSociocultural,
++    title: "Globalização versus localização",
++    order: 2,
++  },
++  {
++    id: conceptUnitIds.arbitrariedadeMotivacaoSigno,
++    themeId: conceptOfLanguagesThemesIds.contextualizacaoSociocultural,
++    title: "Arbitrariedade versus motivação dos signos e símbolos",
++    order: 3,
++  },
++  {
++    id: conceptUnitIds.negociacaoDeSentidos,
++    themeId: conceptOfLanguagesThemesIds.contextualizacaoSociocultural,
++    title: "Negociação de sentidos",
++    order: 4,
++  },
++  {
++    id: conceptUnitIds.significadoEVisaoDeMundo,
++    themeId: conceptOfLanguagesThemesIds.contextualizacaoSociocultural,
++    title: "Significado e visão de mundo",
++    order: 5,
++  },
++  {
++    id: conceptUnitIds.desfrute,
++    themeId: conceptOfLanguagesThemesIds.contextualizacaoSociocultural,
++    title: "Desfrute (fruição)",
++    order: 6,
++  },
++  {
++    id: conceptUnitIds.etica,
++    themeId: conceptOfLanguagesThemesIds.contextualizacaoSociocultural,
++    title: "Ética",
++    order: 7,
++  },
++  {
++    id: conceptUnitIds.cidadania,
++    themeId: conceptOfLanguagesThemesIds.contextualizacaoSociocultural,
++    title: "Cidadania",
++    order: 8,
++  },
++  {
++    id: conceptUnitIds.conhecimento,
++    themeId: conceptOfLanguagesThemesIds.contextualizacaoSociocultural,
++    title: "Conhecimento: dinâmica e construção coletiva",
++    order: 9,
++  },
++  {
++    id: conceptUnitIds.imaginarioColetivo,
++    themeId: conceptOfLanguagesThemesIds.contextualizacaoSociocultural,
++    title: "Imaginário coletivo",
++    order: 10,
++  },
++];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/correlacao-identidade-integracao.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/correlacao-identidade-integracao.ts
+deleted file mode 100644
+index e9dfbcd..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/correlacao-identidade-integracao.ts
++++ /dev/null
+@@ -1,24 +0,0 @@
+-import { correlacaoIdentidadeIntegracaoThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/correlacao-identidade-integracao-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const correlacaoIdentidadeIntegracaoThematicUnits: ThematicUnit[] = [
+-  {
+-    id: correlacaoIdentidadeIntegracaoThematicUnitsIds.correlacaoEntreLinguagens,
+-    themeId: conceptOfLanguagesThemesIds.correlacaoIdentidadeIntegracao,
+-    title: "Correlação entre diferentes linguagens",
+-    order: 1,
+-  },
+-  {
+-    id: correlacaoIdentidadeIntegracaoThematicUnitsIds.identidadeDasLinguagens,
+-    themeId: conceptOfLanguagesThemesIds.correlacaoIdentidadeIntegracao,
+-    title: "Identidade e especificidade das linguagens",
+-    order: 2,
+-  },
+-  {
+-    id: correlacaoIdentidadeIntegracaoThematicUnitsIds.integracaoDasLinguagens,
+-    themeId: conceptOfLanguagesThemesIds.correlacaoIdentidadeIntegracao,
+-    title: "Integração das linguagens e uso de recursos expressivos",
+-    order: 3,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/cultura.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/cultura.ts
+deleted file mode 100644
+index 937d689..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/cultura.ts
++++ /dev/null
+@@ -1,24 +0,0 @@
+-import { culturaThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/cultura-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const culturaThematicUnits: ThematicUnit[] = [
+-  {
+-    id: culturaThematicUnitsIds.conceitoDeCultura,
+-    themeId: conceptOfLanguagesThemesIds.cultura,
+-    title: "Cultura: produção humana e transmissão por meio das linguagens",
+-    order: 1,
+-  },
+-  {
+-    id: culturaThematicUnitsIds.producaoEDiversidadeCultural,
+-    themeId: conceptOfLanguagesThemesIds.cultura,
+-    title: "Produção e diversidade das manifestações culturais",
+-    order: 2,
+-  },
+-  {
+-    id: culturaThematicUnitsIds.patrimonioEAnaliseCritica,
+-    themeId: conceptOfLanguagesThemesIds.cultura,
+-    title: "Patrimônio cultural: contextualização, comparação e análise crítica",
+-    order: 3,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/denotacao-e-conotacao.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/denotacao-e-conotacao.ts
+deleted file mode 100644
+index 57cb0bd..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/denotacao-e-conotacao.ts
++++ /dev/null
+@@ -1,30 +0,0 @@
+-import { denotacaoEConotacaoThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/denotacao-e-conotacao-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const denotacaoEConotacaoThematicUnits: ThematicUnit[] = [
+-  {
+-    id: denotacaoEConotacaoThematicUnitsIds.conceitoDeDenotacao,
+-    themeId: conceptOfLanguagesThemesIds.denotacaoEConotacao,
+-    title: "Denotação: significado comum do signo",
+-    order: 1,
+-  },
+-  {
+-    id: denotacaoEConotacaoThematicUnitsIds.conceitoDeConotacao,
+-    themeId: conceptOfLanguagesThemesIds.denotacaoEConotacao,
+-    title: "Conotação: novos significados e linguagem figurada",
+-    order: 2,
+-  },
+-  {
+-    id: denotacaoEConotacaoThematicUnitsIds.contextoEConstrucaoDeSentidos,
+-    themeId: conceptOfLanguagesThemesIds.denotacaoEConotacao,
+-    title: "Contexto e usos da denotação e da conotação",
+-    order: 3,
+-  },
+-  {
+-    id: denotacaoEConotacaoThematicUnitsIds.leituraEInterpretacao,
+-    themeId: conceptOfLanguagesThemesIds.denotacaoEConotacao,
+-    title: "Denotação e conotação na leitura e interpretação",
+-    order: 4,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/globalizacao-localizacao.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/globalizacao-localizacao.ts
+deleted file mode 100644
+index aa8c68f..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/globalizacao-localizacao.ts
++++ /dev/null
+@@ -1,24 +0,0 @@
+-import { globalizacaoLocalizacaoThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/globalizacao-localizacao-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const globalizacaoLocalizacaoThematicUnits: ThematicUnit[] = [
+-  {
+-    id: globalizacaoLocalizacaoThematicUnitsIds.globalizacaoECirculacaoCultural,
+-    themeId: conceptOfLanguagesThemesIds.globalizacaoLocalizacao,
+-    title: "Globalização e circulação das manifestações culturais",
+-    order: 1,
+-  },
+-  {
+-    id: globalizacaoLocalizacaoThematicUnitsIds.identidadeCulturalEDiversidade,
+-    themeId: conceptOfLanguagesThemesIds.globalizacaoLocalizacao,
+-    title: "Identidade cultural e diversidade de contextos",
+-    order: 2,
+-  },
+-  {
+-    id: globalizacaoLocalizacaoThematicUnitsIds.etnocentrismoERelativizacaoCultural,
+-    themeId: conceptOfLanguagesThemesIds.globalizacaoLocalizacao,
+-    title: "Etnocentrismo, relativização cultural e preconceito",
+-    order: 3,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/gramatica.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/gramatica.ts
+deleted file mode 100644
+index 963f111..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/gramatica.ts
++++ /dev/null
+@@ -1,30 +0,0 @@
+-import { gramaticaThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/gramatica-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const gramaticaThematicUnits: ThematicUnit[] = [
+-  {
+-    id: gramaticaThematicUnitsIds.conceitoDeGramatica,
+-    themeId: conceptOfLanguagesThemesIds.gramatica,
+-    title: "Gramática: estrutura e funcionamento de uma linguagem",
+-    order: 1,
+-  },
+-  {
+-    id: gramaticaThematicUnitsIds.gramaticaDasLinguagens,
+-    themeId: conceptOfLanguagesThemesIds.gramatica,
+-    title: "Gramática das diferentes linguagens",
+-    order: 2,
+-  },
+-  {
+-    id: gramaticaThematicUnitsIds.sintaxeEOrganizacaoDosSaberes,
+-    themeId: conceptOfLanguagesThemesIds.gramatica,
+-    title: "Sintaxe e organização dos campos do conhecimento",
+-    order: 3,
+-  },
+-  {
+-    id: gramaticaThematicUnitsIds.adequacaoEEstilo,
+-    themeId: conceptOfLanguagesThemesIds.gramatica,
+-    title: "Adequação, erro e estilo nas linguagens",
+-    order: 4,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/hipertexto.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/hipertexto.ts
+deleted file mode 100644
+index 6bb69cb..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/hipertexto.ts
++++ /dev/null
+@@ -1,24 +0,0 @@
+-import { hipertextoThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/hipertexto-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const hipertextoThematicUnits: ThematicUnit[] = [
+-  {
+-    id: hipertextoThematicUnitsIds.conceitoDeHipertexto,
+-    themeId: conceptOfLanguagesThemesIds.hipertexto,
+-    title: "Hipertexto: organização não linear e associação entre conteúdos",
+-    order: 1,
+-  },
+-  {
+-    id: hipertextoThematicUnitsIds.navegacaoESelecaoDeInformacoes,
+-    themeId: conceptOfLanguagesThemesIds.hipertexto,
+-    title: "Navegação hipertextual e seleção de informações",
+-    order: 2,
+-  },
+-  {
+-    id: hipertextoThematicUnitsIds.hipertextoETecnologiasDaInformacao,
+-    themeId: conceptOfLanguagesThemesIds.hipertexto,
+-    title: "Hipertexto e tecnologias da informação",
+-    order: 3,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/index.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/index.ts
+index 8b4411b..c345dd9 100644
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/index.ts
++++ b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/index.ts
+@@ -1,16 +1,3 @@
+-export { linguagensThematicUnits } from "./linguagens.js";
+-export { signosThematicUnits } from "./signos-e-simbolos.js";
+-export { analiseESinteseThematicUnits } from "./analise-e-sintese.js";
+-export { arbitrariedadeMotivacaoSignoThematicUnits } from "./arbitrariedade-motivacao-signo.js";
+-export { classificacaoThematicUnits } from "./classificacao.js";
+-export { correlacaoIdentidadeIntegracaoThematicUnits } from "./correlacao-identidade-integracao.js";
+-export { culturaThematicUnits } from "./cultura.js";
+-export { denotacaoEConotacaoThematicUnits } from "./denotacao-e-conotacao.js";
+-export { globalizacaoLocalizacaoThematicUnits } from "./globalizacao-localizacao.js";
+-export { gramaticaThematicUnits } from "./gramatica.js";
+-export { hipertextoThematicUnits } from "./hipertexto.js";
+-export { informacaoERedundanciaThematicUnits } from "./informacao-e-redundancia.js";
+-export { interlocucaoSignificacaoDialogismoThematicUnits } from "./interlocucao-significado-dialogismo.js";
+-export { metalinguagemThematicUnits } from "./metalinguagem.js";
+-export { outrosConceitosThematicUnits } from "./outros-conceitos.js";
+-export { textoThematicUnits } from "./texto.js";
++export { representacaoComunicacaoThematicUnits } from "./representacao-comunicacao.js";
++export { investigacaoCompreensaoThematicUnits } from "./investigacao-compreensao.js";
++export { contextualizacaoSocioculturalThematicUnits } from "./contextualizacao-sociocultural.js";
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/informacao-e-redundancia.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/informacao-e-redundancia.ts
+deleted file mode 100644
+index cf92965..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/informacao-e-redundancia.ts
++++ /dev/null
+@@ -1,24 +0,0 @@
+-import { informacaoERedundanciaThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/informacao-e-redundancia-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const informacaoERedundanciaThematicUnits: ThematicUnit[] = [
+-  {
+-    id: informacaoERedundanciaThematicUnitsIds.conceitoDeInformacaoERedundancia,
+-    themeId: conceptOfLanguagesThemesIds.informacaoERedundancia,
+-    title: "Informação e redundância: conceitos fundamentais",
+-    order: 1,
+-  },
+-  {
+-    id: informacaoERedundanciaThematicUnitsIds.informacaoERedundanciaNaComunicacao,
+-    themeId: conceptOfLanguagesThemesIds.informacaoERedundancia,
+-    title: "Informação e redundância nos processos de comunicação",
+-    order: 2,
+-  },
+-  {
+-    id: informacaoERedundanciaThematicUnitsIds.informacaoERedundanciaENaCultura,
+-    themeId: conceptOfLanguagesThemesIds.informacaoERedundancia,
+-    title: "Informação, redundância e análise crítica da cultura",
+-    order: 3,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/interlocucao-significado-dialogismo.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/interlocucao-significado-dialogismo.ts
+deleted file mode 100644
+index 2395d2b..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/interlocucao-significado-dialogismo.ts
++++ /dev/null
+@@ -1,24 +0,0 @@
+-import { interlocucaoSignificacaoDialogismoThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/interlocucao-siginificado-dialogismo-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const interlocucaoSignificacaoDialogismoThematicUnits: ThematicUnit[] = [
+-  {
+-    id: interlocucaoSignificacaoDialogismoThematicUnitsIds.interlocucaoESociointeracao,
+-    themeId: conceptOfLanguagesThemesIds.interlocucaoSignificacaoDialogismo,
+-    title: "Interlocução e interação social na linguagem",
+-    order: 1,
+-  },
+-  {
+-    id: interlocucaoSignificacaoDialogismoThematicUnitsIds.contextoEProducaoDeSentidos,
+-    themeId: conceptOfLanguagesThemesIds.interlocucaoSignificacaoDialogismo,
+-    title: "Contexto de enunciação e produção de sentidos",
+-    order: 2,
+-  },
+-  {
+-    id: interlocucaoSignificacaoDialogismoThematicUnitsIds.dialogismoEIntertextualidade,
+-    themeId: conceptOfLanguagesThemesIds.interlocucaoSignificacaoDialogismo,
+-    title: "Dialogismo e intertextualidade: relações entre textos",
+-    order: 3,
+-  }
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/investigacao-compreensao.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/investigacao-compreensao.ts
+new file mode 100644
+index 0000000..7b7c01d
+--- /dev/null
++++ b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/investigacao-compreensao.ts
+@@ -0,0 +1,43 @@
++import { conceptUnitIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/concept-unit-ids.js";
++import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
++import type { ThematicUnit } from "../../../../schemas/index.js";
++
++// Fonte: PCN+ Ensino Médio, Linguagens (2002), p. 45-49
++export const investigacaoCompreensaoThematicUnits: ThematicUnit[] = [
++  {
++    id: conceptUnitIds.analiseESintese,
++    themeId: conceptOfLanguagesThemesIds.investigacaoECompreensao,
++    title: "Análise e síntese",
++    order: 1,
++  },
++  {
++    id: conceptUnitIds.correlacaoIdentidadeIntegracao,
++    themeId: conceptOfLanguagesThemesIds.investigacaoECompreensao,
++    title: "Correlação, identidade e integração",
++    order: 2,
++  },
++  {
++    id: conceptUnitIds.classificacao,
++    themeId: conceptOfLanguagesThemesIds.investigacaoECompreensao,
++    title: "Classificação",
++    order: 3,
++  },
++  {
++    id: conceptUnitIds.informacaoERedundancia,
++    themeId: conceptOfLanguagesThemesIds.investigacaoECompreensao,
++    title: "Informação versus redundância",
++    order: 4,
++  },
++  {
++    id: conceptUnitIds.hipertexto,
++    themeId: conceptOfLanguagesThemesIds.investigacaoECompreensao,
++    title: "Hipertexto",
++    order: 5,
++  },
++  {
++    id: conceptUnitIds.metalinguagem,
++    themeId: conceptOfLanguagesThemesIds.investigacaoECompreensao,
++    title: "Metalinguagem",
++    order: 6,
++  },
++];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/linguagens.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/linguagens.ts
+deleted file mode 100644
+index 28792b7..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/linguagens.ts
++++ /dev/null
+@@ -1,48 +0,0 @@
+-import { linguagensThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/linguagens-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const linguagensThematicUnits: ThematicUnit[] = [
+-  {
+-    id: linguagensThematicUnitsIds.conceitoDeLinguagem,
+-    themeId: conceptOfLanguagesThemesIds.linguagens,
+-    title: "Linguagem: sistema de signos e meio de comunicação",
+-    order: 1,
+-  },
+-  {
+-    id: linguagensThematicUnitsIds.significacaoColetiva,
+-    themeId: conceptOfLanguagesThemesIds.linguagens,
+-    title: "Linguagem e produção de significados coletivos",
+-    order: 2,
+-  },
+-  {
+-    id: linguagensThematicUnitsIds.arbitrariedadeConvencao,
+-    themeId: conceptOfLanguagesThemesIds.linguagens,
+-    title: "Arbitrariedade e convenção dos signos linguísticos",
+-    order: 3,
+-  },
+-  {
+-    id: linguagensThematicUnitsIds.linguagemCorporal,
+-    themeId: conceptOfLanguagesThemesIds.linguagens,
+-    title: "Linguagem corporal: gestos, posturas e expressões culturais",
+-    order: 4,
+-  },
+-  {
+-    id: linguagensThematicUnitsIds.signosIconicos,
+-    themeId: conceptOfLanguagesThemesIds.linguagens,
+-    title: "Linguagens não verbais: iconicidade e representação",
+-    order: 5,
+-  },
+-  {
+-    id: linguagensThematicUnitsIds.cruzamentoDeLinguagens,
+-    themeId: conceptOfLanguagesThemesIds.linguagens,
+-    title: "Cruzamento de linguagens: verbo-visual e audiovisual",
+-    order: 6,
+-  },
+-  {
+-    id: linguagensThematicUnitsIds.linguagemDigital,
+-    themeId: conceptOfLanguagesThemesIds.linguagens,
+-    title: "Linguagem digital: codificação, armazenamento e circulação da informação",
+-    order: 7,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/metalinguagem.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/metalinguagem.ts
+deleted file mode 100644
+index 9739881..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/metalinguagem.ts
++++ /dev/null
+@@ -1,24 +0,0 @@
+-import { metalinguagemThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/metalinguagem-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const metalinguagemThematicUnits: ThematicUnit[] = [
+-  {
+-    id: metalinguagemThematicUnitsIds.conceitoDeMetalinguagem,
+-    themeId: conceptOfLanguagesThemesIds.metalinguagem,
+-    title: "Metalinguagem: linguagem que se volta para si mesma",
+-    order: 1,
+-  },
+-  {
+-    id: metalinguagemThematicUnitsIds.metalinguagemNasLinguagens,
+-    themeId: conceptOfLanguagesThemesIds.metalinguagem,
+-    title: "Metalinguagem nas diferentes linguagens e manifestações culturais",
+-    order: 2,
+-  },
+-  {
+-    id: metalinguagemThematicUnitsIds.metalinguagemEReflexaoCritica,
+-    themeId: conceptOfLanguagesThemesIds.metalinguagem,
+-    title: "Metalinguagem como instrumento de análise e reflexão crítica",
+-    order: 3,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/outros-conceitos.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/outros-conceitos.ts
+deleted file mode 100644
+index 670c416..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/outros-conceitos.ts
++++ /dev/null
+@@ -1,72 +0,0 @@
+-import { outrosConceitosThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/outros-conceitos.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const outrosConceitosThematicUnits: ThematicUnit[] = [
+-  {
+-    id: outrosConceitosThematicUnitsIds.negociacaoDeSentidos,
+-    themeId: conceptOfLanguagesThemesIds.outrosConceitos,
+-    title: "Negociação de sentidos e dialogismo",
+-    order: 1,
+-  },
+-  {
+-    id: outrosConceitosThematicUnitsIds.significacaoEVisaoDeMundo,
+-    themeId: conceptOfLanguagesThemesIds.outrosConceitos,
+-    title: "Significação e construção de visões de mundo",
+-    order: 2,
+-  },
+-  {
+-    id: outrosConceitosThematicUnitsIds.equipamentoConceitual,
+-    themeId: conceptOfLanguagesThemesIds.outrosConceitos,
+-    title: "Equipamento conceitual: atitudes, valores e critérios de avaliação",
+-    order: 3,
+-  },
+-  {
+-    id: outrosConceitosThematicUnitsIds.patrimonioCulturalEContextualizacao,
+-    themeId: conceptOfLanguagesThemesIds.outrosConceitos,
+-    title: "Patrimônio cultural, fruição e contextualização das linguagens",
+-    order: 4,
+-  },
+-  {
+-    id: outrosConceitosThematicUnitsIds.imaginarioColetivoEConstrucaoSocial,
+-    themeId: conceptOfLanguagesThemesIds.outrosConceitos,
+-    title: "Imaginário coletivo e construção social das manifestações culturais",
+-    order: 5,
+-  },
+-  {
+-    id: outrosConceitosThematicUnitsIds.estilosDeEpocaEEstilosIndividuais,
+-    themeId: conceptOfLanguagesThemesIds.outrosConceitos,
+-    title: "Estilos de época e estilos individuais",
+-    order: 6,
+-  },
+-  {
+-    id: outrosConceitosThematicUnitsIds.identidadeCulturalECidadania,
+-    themeId: conceptOfLanguagesThemesIds.outrosConceitos,
+-    title: "Identidade cultural, cidadania e produção e consumo de bens culturais",
+-    order: 7,
+-  },
+-  {
+-    id: outrosConceitosThematicUnitsIds.variacaoLinguisticaEEstilo,
+-    themeId: conceptOfLanguagesThemesIds.outrosConceitos,
+-    title: "Variação das linguagens e estilo",
+-    order: 8,
+-  },
+-  {
+-    id: outrosConceitosThematicUnitsIds.dadosInformacaoEConhecimento,
+-    themeId: conceptOfLanguagesThemesIds.outrosConceitos,
+-    title: "Dados, informação e conhecimento",
+-    order: 9,
+-  },
+-  {
+-    id: outrosConceitosThematicUnitsIds.tecnologiaDaInformacaoEConstrucaoSocial,
+-    themeId: conceptOfLanguagesThemesIds.outrosConceitos,
+-    title: "Tecnologia da informação como construção social e ideológica",
+-    order: 10,
+-  },
+-  {
+-    id: outrosConceitosThematicUnitsIds.analiseCriticaDaInformacaoEDosSaberes,
+-    themeId: conceptOfLanguagesThemesIds.outrosConceitos,
+-    title: "Análise crítica da informação e dos saberes como construções humanas",
+-    order: 11,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/representacao-comunicacao.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/representacao-comunicacao.ts
+new file mode 100644
+index 0000000..c9be1e4
+--- /dev/null
++++ b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/representacao-comunicacao.ts
+@@ -0,0 +1,43 @@
++import { conceptUnitIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/concept-unit-ids.js";
++import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
++import type { ThematicUnit } from "../../../../schemas/index.js";
++
++// Fonte: PCN+ Ensino Médio, Linguagens (2002), p. 39-45
++export const representacaoComunicacaoThematicUnits: ThematicUnit[] = [
++  {
++    id: conceptUnitIds.linguagens,
++    themeId: conceptOfLanguagesThemesIds.representacaoEComunicacao,
++    title: "Linguagens: verbal, não verbal e digital",
++    order: 1,
++  },
++  {
++    id: conceptUnitIds.signosESimbolos,
++    themeId: conceptOfLanguagesThemesIds.representacaoEComunicacao,
++    title: "Signo e símbolo",
++    order: 2,
++  },
++  {
++    id: conceptUnitIds.denotacaoEConotacao,
++    themeId: conceptOfLanguagesThemesIds.representacaoEComunicacao,
++    title: "Denotação e conotação",
++    order: 3,
++  },
++  {
++    id: conceptUnitIds.gramatica,
++    themeId: conceptOfLanguagesThemesIds.representacaoEComunicacao,
++    title: "Gramática",
++    order: 4,
++  },
++  {
++    id: conceptUnitIds.texto,
++    themeId: conceptOfLanguagesThemesIds.representacaoEComunicacao,
++    title: "Texto",
++    order: 5,
++  },
++  {
++    id: conceptUnitIds.interlocucaoSignificacaoDialogismo,
++    themeId: conceptOfLanguagesThemesIds.representacaoEComunicacao,
++    title: "Interlocução, significação e dialogismo",
++    order: 6,
++  },
++];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/signos-e-simbolos.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/signos-e-simbolos.ts
+deleted file mode 100644
+index 693ce53..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/signos-e-simbolos.ts
++++ /dev/null
+@@ -1,42 +0,0 @@
+-import { signosThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/signos-e-simbolos-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const signosThematicUnits: ThematicUnit[] = [
+-  {
+-    id: signosThematicUnitsIds.conceitoDeSigno,
+-    themeId: conceptOfLanguagesThemesIds.signosESimbolos,
+-    title: "Signo: representação de algo para alguém",
+-    order: 1,
+-  },
+-  {
+-    id: signosThematicUnitsIds.indices,
+-    themeId: conceptOfLanguagesThemesIds.signosESimbolos,
+-    title: "Índice: sinais naturais e relações de causa e efeito",
+-    order: 2,
+-  },
+-  {
+-    id: signosThematicUnitsIds.icones,
+-    themeId: conceptOfLanguagesThemesIds.signosESimbolos,
+-    title: "Ícone: semelhança entre o signo e o objeto representado",
+-    order: 3,
+-  },
+-  {
+-    id: signosThematicUnitsIds.signosConvencionais,
+-    themeId: conceptOfLanguagesThemesIds.signosESimbolos,
+-    title: "Signos convencionais: acordos sociais e comunidades de significado",
+-    order: 4,
+-  },
+-  {
+-    id: signosThematicUnitsIds.simbolos,
+-    themeId: conceptOfLanguagesThemesIds.signosESimbolos,
+-    title: "Símbolo: representação convencional de ideias e valores",
+-    order: 5,
+-  },
+-  {
+-    id: signosThematicUnitsIds.dimensaoSocialDosSignos,
+-    themeId: conceptOfLanguagesThemesIds.signosESimbolos,
+-    title: "Signo e sociedade: construção da realidade, formação do indivíduo e interpretação cultural",
+-    order: 6,
+-  },
+-];
+diff --git a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/texto.ts b/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/texto.ts
+deleted file mode 100644
+index 2db3d6f..0000000
+--- a/src/learning-content/lc/thematic-units/concepts-of-language-thematic-units/texto.ts
++++ /dev/null
+@@ -1,30 +0,0 @@
+-import { textoThematicUnitsIds } from "../../../../ids/lc/thematic-unit-ids/concepts-of-languages-theme-ids/texto-ids.js";
+-import { conceptOfLanguagesThemesIds } from "../../../../ids/lc/themes-ids/concepts-of-languages-ids.js";
+-import type { ThematicUnit } from "../../../../schemas/index.js";
+-
+-export const textoThematicUnits: ThematicUnit[] = [
+-  {
+-    id: textoThematicUnitsIds.conceitoDeTexto,
+-    themeId: conceptOfLanguagesThemesIds.texto,
+-    title: "Texto: manifestação articulada das linguagens",
+-    order: 1,
+-  },
+-  {
+-    id: textoThematicUnitsIds.textoEComunicacao,
+-    themeId: conceptOfLanguagesThemesIds.texto,
+-    title: "Texto e comunicação: interlocução e produção de sentidos",
+-    order: 2,
+-  },
+-  {
+-    id: textoThematicUnitsIds.textoESociedade,
+-    themeId: conceptOfLanguagesThemesIds.texto,
+-    title: "Texto, sociedade e cultura: história e intertextualidade",
+-    order: 3,
+-  },
+-  {
+-    id: textoThematicUnitsIds.organizacaoEEstilo,
+-    themeId: conceptOfLanguagesThemesIds.texto,
+-    title: "Organização textual: padrões formais, inadequação e estilo",
+-    order: 4,
+-  },
+-];
+diff --git a/src/learning-content/lc/themes/concepts-of-languages.ts b/src/learning-content/lc/themes/concepts-of-languages.ts
+index 433800c..5ab5af8 100644
+--- a/src/learning-content/lc/themes/concepts-of-languages.ts
++++ b/src/learning-content/lc/themes/concepts-of-languages.ts
+@@ -6,14 +6,12 @@ import { deepFreeze } from "../../../utils/immutable.js";
+ export const conceptsOfLanguages: Theme[] = [
+-  // Fonte: PCN+ Ensino Médio, Linguagens (2002), p. 39
+   {
+-    id: conceptOfLanguagesThemesIds.linguagens,
++    id: conceptOfLanguagesThemesIds.representacaoEComunicacao,
+     moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Linguagens: verbal, não-verbal, digital",
++    title: "Representação e Comunicação",
+     order: 1,
+   },
+-  // Fonte: PCN+ Ensino Médio, Linguagens (2002), p. 40-41
+   {
+-    id: conceptOfLanguagesThemesIds.signosESimbolos,
++    id: conceptOfLanguagesThemesIds.investigacaoECompreensao,
+     moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Signo e símbolo",
++    title: "Investigação e Compreensão",
+     order: 2,
+@@ -21,85 +19,7 @@ export const conceptsOfLanguages: Theme[] = [
+   {
+-    id: conceptOfLanguagesThemesIds.denotacaoEConotacao,
++    id: conceptOfLanguagesThemesIds.contextualizacaoSociocultural,
+     moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Denotação e conotação",
++    title: "Contextualização Sociocultural",
+     order: 3,
+   },
+-  {
+-    id: conceptOfLanguagesThemesIds.gramatica,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Gramática",
+-    order: 4,
+-  },
+-  {
+-    id: conceptOfLanguagesThemesIds.texto,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Texto",
+-    order: 5,
+-  },
+-  {
+-    id: conceptOfLanguagesThemesIds.interlocucaoSignificacaoDialogismo,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Interlocução, significação e dialogismo",
+-    order: 6,
+-  },
+-  {
+-    id: conceptOfLanguagesThemesIds.analiseESintese,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Análise e síntese",
+-    order: 7,
+-  },
+-  {
+-    id: conceptOfLanguagesThemesIds.correlacaoIdentidadeIntegracao,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Correlação, identidade e integração",
+-    order: 8,
+-  },
+-  {
+-    id: conceptOfLanguagesThemesIds.classificacao,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Classificação",
+-    order: 9,
+-  },
+-  {
+-    id: conceptOfLanguagesThemesIds.informacaoERedundancia,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Informação versus redundância",
+-    order: 10,
+-  },
+-  {
+-    id: conceptOfLanguagesThemesIds.hipertexto,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Hipertexto",
+-    order: 11,
+-  },
+-  {
+-    id: conceptOfLanguagesThemesIds.metalinguagem,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Metalinguagem",
+-    order: 12,
+-  },
+-  {
+-    id: conceptOfLanguagesThemesIds.cultura,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Cultura",
+-    order: 13,
+-  },
+-  {
+-    id: conceptOfLanguagesThemesIds.globalizacaoLocalizacao,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Globalização versus localização",
+-    order: 14,
+-  },
+-  {
+-    id: conceptOfLanguagesThemesIds.arbitrariedadeMotivacaoSigno,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Arbitrariedade versus motivação dos signos e símbolos",
+-    order: 15,
+-  },
+-  {
+-    id: conceptOfLanguagesThemesIds.outrosConceitos,
+-    moduleId: lcModuleIds.conceptsOfLanguages,
+-    title: "Outros conceitos",
+-    order: 16,
+-  },
+ ];

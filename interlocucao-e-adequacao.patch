@@ -1,0 +1,89 @@
+diff --git a/src/ids/lc/thematic-unit-topics-ids/lingua-portuguesa-theme-ids/usos-da-lingua-thematic-units-ids/interlocucao-adequacao-ids.ts b/src/ids/lc/thematic-unit-topics-ids/lingua-portuguesa-theme-ids/usos-da-lingua-thematic-units-ids/interlocucao-adequacao-ids.ts
+new file mode 100644
+index 0000000..dd6daa0
+--- /dev/null
++++ b/src/ids/lc/thematic-unit-topics-ids/lingua-portuguesa-theme-ids/usos-da-lingua-thematic-units-ids/interlocucao-adequacao-ids.ts
+@@ -0,0 +1,5 @@
++export const interlocucaoAdequacaoThematicUnitTopicIds = {
++  interlocutoresEIntencao: "50534b4d",
++  tipoConformeFinalidade: "9f02a87f",
++  adequacaoDaLinguagem: "5a480bc0",
++} as const;
+diff --git a/src/learning-content/lc/all.ts b/src/learning-content/lc/all.ts
+index 82ee829..71e48b7 100644
+--- a/src/learning-content/lc/all.ts
++++ b/src/learning-content/lc/all.ts
+@@ -15,2 +15,3 @@ import {
+   tipologiaTextualThematicUnitTopics,
++  interlocucaoAdequacaoThematicUnitTopics,
+   representacaoComunicacaoThematicUnits,
+@@ -43,2 +44,3 @@ export const lcThematicUnitTopics: ThematicUnitTopic[] = [
+   ...tipologiaTextualThematicUnitTopics,
++  ...interlocucaoAdequacaoThematicUnitTopics,
+ ];
+diff --git a/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/index.ts b/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/index.ts
+index 85827ff..759adf1 100644
+--- a/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/index.ts
++++ b/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/index.ts
+@@ -2 +2,2 @@ export { linguaFaladaEscritaThematicUnitTopics } from "./lingua-falada-escrita.j
+ export { tipologiaTextualThematicUnitTopics } from "./tipologia-textual.js"
++export { interlocucaoAdequacaoThematicUnitTopics } from "./interlocucao-adequacao.js";
+diff --git a/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/interlocucao-adequacao.ts b/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/interlocucao-adequacao.ts
+new file mode 100644
+index 0000000..d05db14
+--- /dev/null
++++ b/src/learning-content/lc/thematic-unit-topics/lingua-portuguesa-theme/usos-da-lingua-thematic-units/interlocucao-adequacao.ts
+@@ -0,0 +1,33 @@
++import { usosDaLinguaThematicUnitIds } from "../../../../../ids/lc/thematic-unit-ids/lingua-portuguesa-theme-ids/usos-da-lingua-ids.js";
++import { interlocucaoAdequacaoThematicUnitTopicIds } from "../../../../../ids/lc/thematic-unit-topics-ids/lingua-portuguesa-theme-ids/usos-da-lingua-thematic-units-ids/interlocucao-adequacao-ids.js";
++import type { ThematicUnitTopic } from "../../../../../schemas/index.js";
++
++export const interlocucaoAdequacaoThematicUnitTopics: ThematicUnitTopic[] = [
++  // Fonte: PCN+, interlocução e adequação da linguagem ao contexto
++  {
++    id: interlocucaoAdequacaoThematicUnitTopicIds.interlocutoresEIntencao,
++    thematicUnitId: usosDaLinguaThematicUnitIds.tipologiaTextualInterlocucao,
++    title: "Quem fala, para quem e com que intenção",
++    keywords: ["interlocutores", "intenção", "público-alvo"],
++    skills: ["LC_H19", "LC_H23"],
++    order: 1,
++  },
++  // Fonte: PCN+, interlocução e adequação da linguagem ao contexto
++  {
++    id: interlocucaoAdequacaoThematicUnitTopicIds.tipoConformeFinalidade,
++    thematicUnitId: usosDaLinguaThematicUnitIds.tipologiaTextualInterlocucao,
++    title: "A escolha do tipo textual conforme a finalidade",
++    keywords: ["finalidade", "tipo textual", "gênero"],
++    skills: ["LC_H18", "LC_H23"],
++    order: 2,
++  },
++  // Fonte: PCN+, interlocução e adequação da linguagem ao contexto
++  {
++    id: interlocucaoAdequacaoThematicUnitTopicIds.adequacaoDaLinguagem,
++    thematicUnitId: usosDaLinguaThematicUnitIds.tipologiaTextualInterlocucao,
++    title: "A adequação da linguagem ao interlocutor e ao suporte",
++    keywords: ["formalidade", "registro", "adequação"],
++    skills: ["LC_H26", "LC_H27"],
++    order: 3,
++  },
++];
+diff --git a/src/learning-content/lc/thematic-units/lingua-portuguesa-thematic-units/usos-da-lingua.ts b/src/learning-content/lc/thematic-units/lingua-portuguesa-thematic-units/usos-da-lingua.ts
+index 80faf0a..8b169fc 100644
+--- a/src/learning-content/lc/thematic-units/lingua-portuguesa-thematic-units/usos-da-lingua.ts
++++ b/src/learning-content/lc/thematic-units/lingua-portuguesa-thematic-units/usos-da-lingua.ts
+@@ -19,3 +19,3 @@ export const usosDaLinguaThematicUnits: ThematicUnit[] = [
+     order: 2,
+-    prerequisiteUnitIds: [],
++    prerequisiteUnitIds: [conceptUnitIds.linguagens, conceptUnitIds.texto],
+   },
+@@ -24,5 +24,8 @@ export const usosDaLinguaThematicUnits: ThematicUnit[] = [
+     themeId: linguaPortuguesaThemeIds.usosDaLingua,
+-    title: "Tipologia textual; interlocução",
++    title: "Interlocução e adequação dos tipos textuais",
+     order: 3,
+-    prerequisiteUnitIds: [],
++    prerequisiteUnitIds: [
++      conceptUnitIds.texto,
++      conceptUnitIds.interlocucaoSignificacaoDialogismo,
++    ],
+   },
