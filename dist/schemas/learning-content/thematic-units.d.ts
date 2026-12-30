@@ -12,6 +12,7 @@ export declare const ThematicUnitSchema: z.ZodObject<{
         en: "en";
         es: "es";
     }>>;
+    minStudyMinutes: z.ZodOptional<z.ZodLiteral<15>>;
     prerequisiteUnitIds: z.ZodOptional<z.ZodArray<z.ZodString>>;
 }, z.core.$strict>;
 export type ThematicUnit = z.infer<typeof ThematicUnitSchema>;

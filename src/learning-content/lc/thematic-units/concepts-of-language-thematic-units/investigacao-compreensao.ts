@@ -10,6 +10,7 @@ export const investigacaoCompreensaoThematicUnits: ThematicUnit[] = [
     source: "PCN",
     title: "Análise e síntese",
     order: 1,
+    minStudyMinutes: 15,
   },
   {
     id: conceptUnitIds.correlacaoIdentidadeIntegracao,
@@ -17,6 +18,7 @@ export const investigacaoCompreensaoThematicUnits: ThematicUnit[] = [
     source: "PCN",
     title: "Correlação, identidade e integração",
     order: 2,
+    minStudyMinutes: 15,
   },
   {
     id: conceptUnitIds.classificacao,
@@ -24,6 +26,7 @@ export const investigacaoCompreensaoThematicUnits: ThematicUnit[] = [
     source: "PCN",
     title: "Classificação",
     order: 3,
+    minStudyMinutes: 15,
   },
   {
     id: conceptUnitIds.informacaoERedundancia,
@@ -31,6 +34,7 @@ export const investigacaoCompreensaoThematicUnits: ThematicUnit[] = [
     source: "PCN",
     title: "Informação versus redundância",
     order: 4,
+    minStudyMinutes: 15,
   },
   {
     id: conceptUnitIds.hipertexto,
@@ -38,6 +42,7 @@ export const investigacaoCompreensaoThematicUnits: ThematicUnit[] = [
     source: "PCN",
     title: "Hipertexto",
     order: 5,
+    minStudyMinutes: 15,
   },
   {
     id: conceptUnitIds.metalinguagem,
@@ -45,5 +50,6 @@ export const investigacaoCompreensaoThematicUnits: ThematicUnit[] = [
     source: "PCN",
     title: "Metalinguagem",
     order: 6,
+    minStudyMinutes: 15,
   },
 ];

@@ -208,6 +208,25 @@ getStudyTime(filtro?)
 
 Soma os minutos dos tópicos, contando cada um uma só vez. O filtro aceita `moduleId`, `themeId`, `thematicUnitId`, `skill` e `language`, que podem ser combinados. Informe `language` para não somar os dois idiomas de língua estrangeira. As unidades de conceitos não têm tópicos e não entram no total.
 
+### Unidades programáveis
+
+```ts
+getSchedulableUnits(filtro?)
+```
+
+Lista o que um planejador pode agendar: os tópicos pendentes e os pré-requisitos pendentes de que eles dependem. O filtro aceita `language` e `doneIds` (tópicos e unidades de conceitos já concluídos).
+
+| Campo | Conteúdo |
+| --- | --- |
+| `id` | identificador do tópico ou da unidade de conceitos |
+| `type` | `"topic"` ou `"prerequisite"` |
+| `moduleId`, `themeId`, `thematicUnitId` | posição no conteúdo |
+| `durationInMinutes` | tempo mínimo, sempre múltiplo de 15 |
+| `skills` | habilidades (vazio nos pré-requisitos) |
+| `prerequisiteIds` | o que precisa vir antes |
+
+Cada pré-requisito aparece uma só vez e dura 15 minutos. Uma unidade de conceitos de que nenhum tópico pendente depende não entra. A biblioteca não calcula prioridades nem conhece o planejador.
+
 ### Metadados
 
 ```ts

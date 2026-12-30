@@ -65,6 +65,17 @@ export type {
 } from "./progress/index.js";
 
 // ============================================================
+// PLANEJAMENTO
+// ============================================================
+
+export { getSchedulableUnits } from "./schedule/index.js";
+
+export type {
+  SchedulableUnit,
+  SchedulableUnitsFilter,
+} from "./schedule/index.js";
+
+// ============================================================
 // METADADOS
 // ============================================================
 

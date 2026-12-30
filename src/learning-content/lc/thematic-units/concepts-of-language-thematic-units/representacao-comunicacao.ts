@@ -10,6 +10,7 @@ export const representacaoComunicacaoThematicUnits: ThematicUnit[] = [
     source: "PCN",
     title: "Linguagens: verbal, não verbal e digital",
     order: 1,
+    minStudyMinutes: 15,
   },
   {
     id: conceptUnitIds.signosESimbolos,
@@ -17,6 +18,7 @@ export const representacaoComunicacaoThematicUnits: ThematicUnit[] = [
     source: "PCN",
     title: "Signo, símbolo, índice e ícone",
     order: 2,
+    minStudyMinutes: 15,
   },
   {
     id: conceptUnitIds.denotacaoEConotacao,
@@ -24,6 +26,7 @@ export const representacaoComunicacaoThematicUnits: ThematicUnit[] = [
     source: "PCN",
     title: "Denotação e conotação",
     order: 3,
+    minStudyMinutes: 15,
   },
   {
     id: conceptUnitIds.gramatica,
@@ -31,6 +34,7 @@ export const representacaoComunicacaoThematicUnits: ThematicUnit[] = [
     source: "PCN",
     title: "Gramática",
     order: 4,
+    minStudyMinutes: 15,
   },
   {
     id: conceptUnitIds.texto,
@@ -38,6 +42,7 @@ export const representacaoComunicacaoThematicUnits: ThematicUnit[] = [
     source: "PCN",
     title: "Texto",
     order: 5,
+    minStudyMinutes: 15,
   },
   {
     id: conceptUnitIds.interlocucaoSignificacaoDialogismo,
@@ -45,5 +50,6 @@ export const representacaoComunicacaoThematicUnits: ThematicUnit[] = [
     source: "PCN",
     title: "Interlocução, significação e dialogismo",
     order: 6,
+    minStudyMinutes: 15,
   },
 ];

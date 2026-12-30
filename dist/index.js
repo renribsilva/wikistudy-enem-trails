@@ -19,6 +19,10 @@ export * from "./learning-content/lc/index.js";
 // ============================================================
 export { getSkillCoverage, getCompetencyCoverage, getThemeCoverage, getStudyTime, } from "./progress/index.js";
 // ============================================================
+// PLANEJAMENTO
+// ============================================================
+export { getSchedulableUnits } from "./schedule/index.js";
+// ============================================================
 // METADADOS
 // ============================================================
 export { getMetadata } from "./metadata/index.js";

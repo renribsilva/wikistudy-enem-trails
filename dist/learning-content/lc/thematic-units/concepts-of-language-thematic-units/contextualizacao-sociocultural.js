@@ -8,6 +8,7 @@ export const contextualizacaoSocioculturalThematicUnits = [
         source: "PCN",
         title: "Cultura",
         order: 1,
+        minStudyMinutes: 15,
     },
     {
         id: conceptUnitIds.globalizacaoLocalizacao,
@@ -15,6 +16,7 @@ export const contextualizacaoSocioculturalThematicUnits = [
         source: "PCN",
         title: "Globalização versus localização",
         order: 2,
+        minStudyMinutes: 15,
     },
     {
         id: conceptUnitIds.arbitrariedadeMotivacaoSigno,
@@ -22,6 +24,7 @@ export const contextualizacaoSocioculturalThematicUnits = [
         source: "PCN",
         title: "Arbitrariedade versus motivação dos signos e símbolos",
         order: 3,
+        minStudyMinutes: 15,
     },
     {
         id: conceptUnitIds.negociacaoDeSentidos,
@@ -29,6 +32,7 @@ export const contextualizacaoSocioculturalThematicUnits = [
         source: "PCN",
         title: "Negociação de sentidos",
         order: 4,
+        minStudyMinutes: 15,
     },
     {
         id: conceptUnitIds.significadoEVisaoDeMundo,
@@ -36,6 +40,7 @@ export const contextualizacaoSocioculturalThematicUnits = [
         source: "PCN",
         title: "Significado e visão de mundo",
         order: 5,
+        minStudyMinutes: 15,
     },
     {
         id: conceptUnitIds.desfrute,
@@ -43,6 +48,7 @@ export const contextualizacaoSocioculturalThematicUnits = [
         source: "PCN",
         title: "Desfrute (fruição)",
         order: 6,
+        minStudyMinutes: 15,
     },
     {
         id: conceptUnitIds.etica,
@@ -50,6 +56,7 @@ export const contextualizacaoSocioculturalThematicUnits = [
         source: "PCN",
         title: "Ética",
         order: 7,
+        minStudyMinutes: 15,
     },
     {
         id: conceptUnitIds.cidadania,
@@ -57,6 +64,7 @@ export const contextualizacaoSocioculturalThematicUnits = [
         source: "PCN",
         title: "Cidadania",
         order: 8,
+        minStudyMinutes: 15,
     },
     {
         id: conceptUnitIds.conhecimento,
@@ -64,6 +72,7 @@ export const contextualizacaoSocioculturalThematicUnits = [
         source: "PCN",
         title: "Conhecimento: dinâmica e construção coletiva",
         order: 9,
+        minStudyMinutes: 15,
     },
     {
         id: conceptUnitIds.imaginarioColetivo,
@@ -71,6 +80,7 @@ export const contextualizacaoSocioculturalThematicUnits = [
         source: "PCN",
         title: "Imaginário coletivo",
         order: 10,
+        minStudyMinutes: 15,
     },
 ];
 //# sourceMappingURL=contextualizacao-sociocultural.js.map

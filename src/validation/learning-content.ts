@@ -176,6 +176,18 @@ export function validateLearningContent(): void {
   }
 
   // ==========================================================
+  // TEMPO DOS PRÉ-REQUISITOS
+  // ==========================================================
+
+  for (const unit of thematicUnits) {
+    if (conceptUnitIds.has(unit.id) !== (unit.minStudyMinutes !== undefined)) {
+      throw new Error(
+        `"minStudyMinutes" deve existir só nas unidades de conceitos: "${unit.id}".`
+      );
+    }
+  }
+
+  // ==========================================================
   // ORDENAÇÃO
   // ==========================================================
 
