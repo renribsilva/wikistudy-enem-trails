@@ -4,5 +4,6 @@ export declare const lcModuleIds: {
     readonly linguaEstrangeira: "1298165c";
     readonly educacaoFisica: "24be11d7";
     readonly arte: "250bf5fd";
+    readonly informatica: "b7d47500";
 };
 //# sourceMappingURL=modules-ids.d.ts.map

@@ -27,4 +27,12 @@ export const generosTextuaisThematicUnitTopics: ThematicUnitTopic[] = [
     skills: ["LC_H18"],
     order: 3,
   },
+  {
+    id: generosTextuaisThematicUnitTopicIds.persuasaoEmCampanhas,
+    thematicUnitId: usosDaLinguaThematicUnitIds.generosTextuais,
+    title: "Persuasão em campanhas e publicidade: recursos verbais e não verbais",
+    keywords: ["publicidade", "propaganda", "campanha", "persuasão", "recursos verbais e não verbais", "mudança de comportamento"],
+    skills: ["LC_H21"],
+    order: 4,
+  },
 ];

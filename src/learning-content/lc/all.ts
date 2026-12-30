@@ -14,6 +14,17 @@ import {
   educacaoFisicaThemes,
   arteModule,
   arteThemes,
+  informaticaModule,
+  informaticaThemes,
+  ferramentaDoCotidianoThematicUnits,
+  mediadorDaComunicacaoThematicUnits,
+  armazenagemEBuscaThematicUnits,
+  disseminacaoThematicUnits,
+  informaticaNoDiaADiaThematicUnitTopics,
+  comunicacaoEmRedeThematicUnitTopics,
+  impactosSociaisThematicUnitTopics,
+  buscaEAvaliacaoThematicUnitTopics,
+  publicacaoEHipertextoThematicUnitTopics,
   fazerArtisticoThematicUnits,
   apreciacaoDaArteThematicUnits,
   arteNaSociedadeThematicUnits,
@@ -84,6 +95,7 @@ export const lcModules: Module[] = [
   linguaEstrangeiraModule,
   educacaoFisicaModule,
   arteModule,
+  informaticaModule,
 ];
 
 export const lcThemes: Theme[] = [
@@ -92,6 +104,7 @@ export const lcThemes: Theme[] = [
   ...linguaEstrangeiraThemes,
   ...educacaoFisicaThemes,
   ...arteThemes,
+  ...informaticaThemes,
 ];
 
 export const lcThematicUnits: ThematicUnit[] = [
@@ -111,6 +124,10 @@ export const lcThematicUnits: ThematicUnit[] = [
   ...fazerArtisticoThematicUnits,
   ...apreciacaoDaArteThematicUnits,
   ...arteNaSociedadeThematicUnits,
+  ...ferramentaDoCotidianoThematicUnits,
+  ...mediadorDaComunicacaoThematicUnits,
+  ...armazenagemEBuscaThematicUnits,
+  ...disseminacaoThematicUnits,
 ];
 
 export const lcThematicUnitTopics: ThematicUnitTopic[] = [
@@ -155,6 +172,11 @@ export const lcThematicUnitTopics: ThematicUnitTopic[] = [
   ...apreciarPesquisarEPreservarThematicUnitTopics,
   ...diversidadeEValorDaArteThematicUnitTopics,
   ...arteNoTempoThematicUnitTopics,
+  ...informaticaNoDiaADiaThematicUnitTopics,
+  ...comunicacaoEmRedeThematicUnitTopics,
+  ...impactosSociaisThematicUnitTopics,
+  ...buscaEAvaliacaoThematicUnitTopics,
+  ...publicacaoEHipertextoThematicUnitTopics,
 ];
 
 deepFreeze(lcModules);

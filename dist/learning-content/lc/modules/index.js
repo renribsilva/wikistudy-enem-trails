@@ -24,4 +24,9 @@ export const arteModule = {
     title: "Arte",
     order: 5,
 };
+export const informaticaModule = {
+    id: lcModuleIds.informatica,
+    title: "Informática",
+    order: 6,
+};
 //# sourceMappingURL=index.js.map

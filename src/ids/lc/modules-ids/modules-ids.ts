@@ -4,4 +4,5 @@ export const lcModuleIds = {
   linguaEstrangeira: "1298165c",
   educacaoFisica: "24be11d7",
   arte: "250bf5fd",
+  informatica: "b7d47500",
 } as const;

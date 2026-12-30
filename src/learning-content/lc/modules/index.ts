@@ -30,3 +30,9 @@ export const arteModule: Module = {
   title: "Arte",
   order: 5,
 };
+
+export const informaticaModule: Module = {
+  id: lcModuleIds.informatica,
+  title: "Informática",
+  order: 6,
+};

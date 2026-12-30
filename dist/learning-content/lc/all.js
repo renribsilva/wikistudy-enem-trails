@@ -1,5 +1,5 @@
 import { deepFreeze } from "../../utils/immutable.js";
-import { conceptOfLanguagesModule, linguaPortuguesaModule, linguaEstrangeiraModule, linguaEstrangeiraThemes, educacaoFisicaModule, educacaoFisicaThemes, arteModule, arteThemes, fazerArtisticoThematicUnits, apreciacaoDaArteThematicUnits, arteNaSociedadeThematicUnits, expressaoELinguagensDaArteThematicUnitTopics, apreciarPesquisarEPreservarThematicUnitTopics, diversidadeEValorDaArteThematicUnitTopics, arteNoTempoThematicUnitTopics, praticasCorporaisThematicUnits, corpoSaudeThematicUnits, praticasDaCulturaCorporalThematicUnitTopics, atividadeFisicaESaudeThematicUnitTopics, corpoEMidiaThematicUnitTopics, linguagemCorporalEInclusaoThematicUnitTopics, leituraThematicUnits, repertorioThematicUnits, estruturaInglesThematicUnits, estruturaEspanholThematicUnits, verbosEspanholThematicUnitTopics, substantivosEDeterminantesEspanholThematicUnitTopics, pronomesEspanholThematicUnitTopics, modificadoresEPreposicoesEspanholThematicUnitTopics, oracoesEConexaoEspanholThematicUnitTopics, transformacoesEspanholThematicUnitTopics, formacaoDePalavrasEspanholThematicUnitTopics, leituraEmLinguaEstrangeiraThematicUnitTopics, vocabularioEmContextoThematicUnitTopics, verbosThematicUnitTopics, substantivosEDeterminantesThematicUnitTopics, pronomesThematicUnitTopics, modificadoresEPreposicoesThematicUnitTopics, oracoesEConexaoThematicUnitTopics, transformacoesThematicUnitTopics, formacaoDePalavrasThematicUnitTopics, conceptsOfLanguages, linguaPortuguesaThemes, usosDaLinguaThematicUnits, dialogoEntreTextosThematicUnits, ensinoDeGramaticaThematicUnits, textoImaginarioThematicUnits, clicheThematicUnitTopics, preconceitoEParodiaThematicUnitTopics, identidadeNacionalThematicUnitTopics, gramaticalidadeThematicUnitTopics, gramaticaEErroThematicUnitTopics, cienciaVersusAchismoThematicUnitTopics, funcaoIntertextualidadeThematicUnitTopics, protagonistaDoDiscursoThematicUnitTopics, linguaFaladaEscritaThematicUnitTopics, tipologiaTextualThematicUnitTopics, interlocucaoAdequacaoThematicUnitTopics, giriaContextoThematicUnitTopics, linguaContextoThematicUnitTopics, generosTextuaisThematicUnitTopics, funcoesDaLinguagemThematicUnitTopics, patrimonioLinguisticoThematicUnitTopics, efeitosDeSentidoThematicUnitTopics, representacaoComunicacaoThematicUnits, investigacaoCompreensaoThematicUnits, contextualizacaoSocioculturalThematicUnits, } from "./index.js";
+import { conceptOfLanguagesModule, linguaPortuguesaModule, linguaEstrangeiraModule, linguaEstrangeiraThemes, educacaoFisicaModule, educacaoFisicaThemes, arteModule, arteThemes, informaticaModule, informaticaThemes, ferramentaDoCotidianoThematicUnits, mediadorDaComunicacaoThematicUnits, armazenagemEBuscaThematicUnits, disseminacaoThematicUnits, informaticaNoDiaADiaThematicUnitTopics, comunicacaoEmRedeThematicUnitTopics, impactosSociaisThematicUnitTopics, buscaEAvaliacaoThematicUnitTopics, publicacaoEHipertextoThematicUnitTopics, fazerArtisticoThematicUnits, apreciacaoDaArteThematicUnits, arteNaSociedadeThematicUnits, expressaoELinguagensDaArteThematicUnitTopics, apreciarPesquisarEPreservarThematicUnitTopics, diversidadeEValorDaArteThematicUnitTopics, arteNoTempoThematicUnitTopics, praticasCorporaisThematicUnits, corpoSaudeThematicUnits, praticasDaCulturaCorporalThematicUnitTopics, atividadeFisicaESaudeThematicUnitTopics, corpoEMidiaThematicUnitTopics, linguagemCorporalEInclusaoThematicUnitTopics, leituraThematicUnits, repertorioThematicUnits, estruturaInglesThematicUnits, estruturaEspanholThematicUnits, verbosEspanholThematicUnitTopics, substantivosEDeterminantesEspanholThematicUnitTopics, pronomesEspanholThematicUnitTopics, modificadoresEPreposicoesEspanholThematicUnitTopics, oracoesEConexaoEspanholThematicUnitTopics, transformacoesEspanholThematicUnitTopics, formacaoDePalavrasEspanholThematicUnitTopics, leituraEmLinguaEstrangeiraThematicUnitTopics, vocabularioEmContextoThematicUnitTopics, verbosThematicUnitTopics, substantivosEDeterminantesThematicUnitTopics, pronomesThematicUnitTopics, modificadoresEPreposicoesThematicUnitTopics, oracoesEConexaoThematicUnitTopics, transformacoesThematicUnitTopics, formacaoDePalavrasThematicUnitTopics, conceptsOfLanguages, linguaPortuguesaThemes, usosDaLinguaThematicUnits, dialogoEntreTextosThematicUnits, ensinoDeGramaticaThematicUnits, textoImaginarioThematicUnits, clicheThematicUnitTopics, preconceitoEParodiaThematicUnitTopics, identidadeNacionalThematicUnitTopics, gramaticalidadeThematicUnitTopics, gramaticaEErroThematicUnitTopics, cienciaVersusAchismoThematicUnitTopics, funcaoIntertextualidadeThematicUnitTopics, protagonistaDoDiscursoThematicUnitTopics, linguaFaladaEscritaThematicUnitTopics, tipologiaTextualThematicUnitTopics, interlocucaoAdequacaoThematicUnitTopics, giriaContextoThematicUnitTopics, linguaContextoThematicUnitTopics, generosTextuaisThematicUnitTopics, funcoesDaLinguagemThematicUnitTopics, patrimonioLinguisticoThematicUnitTopics, efeitosDeSentidoThematicUnitTopics, representacaoComunicacaoThematicUnits, investigacaoCompreensaoThematicUnits, contextualizacaoSocioculturalThematicUnits, } from "./index.js";
 // Ao criar um arquivo de conteúdo, registre-o aqui.
 // As consultas, a cobertura e a validação leem estas listas.
 export const lcModules = [
@@ -8,6 +8,7 @@ export const lcModules = [
     linguaEstrangeiraModule,
     educacaoFisicaModule,
     arteModule,
+    informaticaModule,
 ];
 export const lcThemes = [
     ...conceptsOfLanguages,
@@ -15,6 +16,7 @@ export const lcThemes = [
     ...linguaEstrangeiraThemes,
     ...educacaoFisicaThemes,
     ...arteThemes,
+    ...informaticaThemes,
 ];
 export const lcThematicUnits = [
     ...representacaoComunicacaoThematicUnits,
@@ -33,6 +35,10 @@ export const lcThematicUnits = [
     ...fazerArtisticoThematicUnits,
     ...apreciacaoDaArteThematicUnits,
     ...arteNaSociedadeThematicUnits,
+    ...ferramentaDoCotidianoThematicUnits,
+    ...mediadorDaComunicacaoThematicUnits,
+    ...armazenagemEBuscaThematicUnits,
+    ...disseminacaoThematicUnits,
 ];
 export const lcThematicUnitTopics = [
     ...linguaFaladaEscritaThematicUnitTopics,
@@ -76,6 +82,11 @@ export const lcThematicUnitTopics = [
     ...apreciarPesquisarEPreservarThematicUnitTopics,
     ...diversidadeEValorDaArteThematicUnitTopics,
     ...arteNoTempoThematicUnitTopics,
+    ...informaticaNoDiaADiaThematicUnitTopics,
+    ...comunicacaoEmRedeThematicUnitTopics,
+    ...impactosSociaisThematicUnitTopics,
+    ...buscaEAvaliacaoThematicUnitTopics,
+    ...publicacaoEHipertextoThematicUnitTopics,
 ];
 deepFreeze(lcModules);
 deepFreeze(lcThemes);
