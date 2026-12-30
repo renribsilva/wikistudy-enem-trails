@@ -10,6 +10,14 @@ import {
   linguaPortuguesaModule,
   linguaEstrangeiraModule,
   linguaEstrangeiraThemes,
+  educacaoFisicaModule,
+  educacaoFisicaThemes,
+  praticasCorporaisThematicUnits,
+  corpoSaudeThematicUnits,
+  praticasDaCulturaCorporalThematicUnitTopics,
+  atividadeFisicaESaudeThematicUnitTopics,
+  corpoEMidiaThematicUnitTopics,
+  linguagemCorporalEInclusaoThematicUnitTopics,
   leituraThematicUnits,
   repertorioThematicUnits,
   estruturaInglesThematicUnits,
@@ -65,12 +73,14 @@ export const lcModules: Module[] = [
   conceptOfLanguagesModule,
   linguaPortuguesaModule,
   linguaEstrangeiraModule,
+  educacaoFisicaModule,
 ];
 
 export const lcThemes: Theme[] = [
   ...conceptsOfLanguages,
   ...linguaPortuguesaThemes,
   ...linguaEstrangeiraThemes,
+  ...educacaoFisicaThemes,
 ];
 
 export const lcThematicUnits: ThematicUnit[] = [
@@ -85,6 +95,8 @@ export const lcThematicUnits: ThematicUnit[] = [
   ...repertorioThematicUnits,
   ...estruturaInglesThematicUnits,
   ...estruturaEspanholThematicUnits,
+  ...praticasCorporaisThematicUnits,
+  ...corpoSaudeThematicUnits,
 ];
 
 export const lcThematicUnitTopics: ThematicUnitTopic[] = [
@@ -121,6 +133,10 @@ export const lcThematicUnitTopics: ThematicUnitTopic[] = [
   ...oracoesEConexaoEspanholThematicUnitTopics,
   ...transformacoesEspanholThematicUnitTopics,
   ...formacaoDePalavrasEspanholThematicUnitTopics,
+  ...praticasDaCulturaCorporalThematicUnitTopics,
+  ...atividadeFisicaESaudeThematicUnitTopics,
+  ...corpoEMidiaThematicUnitTopics,
+  ...linguagemCorporalEInclusaoThematicUnitTopics,
 ];
 
 deepFreeze(lcModules);

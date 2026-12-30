@@ -14,4 +14,9 @@ export const linguaEstrangeiraModule = {
     title: "Língua Estrangeira Moderna",
     order: 3,
 };
+export const educacaoFisicaModule = {
+    id: lcModuleIds.educacaoFisica,
+    title: "Educação Física",
+    order: 4,
+};
 //# sourceMappingURL=index.js.map

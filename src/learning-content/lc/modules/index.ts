@@ -18,3 +18,9 @@ export const linguaEstrangeiraModule: Module = {
   title: "Língua Estrangeira Moderna",
   order: 3,
 };
+
+export const educacaoFisicaModule: Module = {
+  id: lcModuleIds.educacaoFisica,
+  title: "Educação Física",
+  order: 4,
+};
