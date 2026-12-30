@@ -13,6 +13,14 @@ import {
   leituraThematicUnits,
   repertorioThematicUnits,
   estruturaInglesThematicUnits,
+  estruturaEspanholThematicUnits,
+  verbosEspanholThematicUnitTopics,
+  substantivosEDeterminantesEspanholThematicUnitTopics,
+  pronomesEspanholThematicUnitTopics,
+  modificadoresEPreposicoesEspanholThematicUnitTopics,
+  oracoesEConexaoEspanholThematicUnitTopics,
+  transformacoesEspanholThematicUnitTopics,
+  formacaoDePalavrasEspanholThematicUnitTopics,
   leituraEmLinguaEstrangeiraThematicUnitTopics,
   vocabularioEmContextoThematicUnitTopics,
   verbosThematicUnitTopics,
@@ -76,6 +84,7 @@ export const lcThematicUnits: ThematicUnit[] = [
   ...leituraThematicUnits,
   ...repertorioThematicUnits,
   ...estruturaInglesThematicUnits,
+  ...estruturaEspanholThematicUnits,
 ];
 
 export const lcThematicUnitTopics: ThematicUnitTopic[] = [
@@ -105,6 +114,13 @@ export const lcThematicUnitTopics: ThematicUnitTopic[] = [
   ...oracoesEConexaoThematicUnitTopics,
   ...transformacoesThematicUnitTopics,
   ...formacaoDePalavrasThematicUnitTopics,
+  ...verbosEspanholThematicUnitTopics,
+  ...substantivosEDeterminantesEspanholThematicUnitTopics,
+  ...pronomesEspanholThematicUnitTopics,
+  ...modificadoresEPreposicoesEspanholThematicUnitTopics,
+  ...oracoesEConexaoEspanholThematicUnitTopics,
+  ...transformacoesEspanholThematicUnitTopics,
+  ...formacaoDePalavrasEspanholThematicUnitTopics,
 ];
 
 deepFreeze(lcModules);

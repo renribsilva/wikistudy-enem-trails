@@ -8,6 +8,10 @@ export declare const ThematicUnitSchema: z.ZodObject<{
         PCN: "PCN";
         autor: "autor";
     }>;
+    language: z.ZodOptional<z.ZodEnum<{
+        en: "en";
+        es: "es";
+    }>>;
     prerequisiteUnitIds: z.ZodOptional<z.ZodArray<z.ZodString>>;
 }, z.core.$strict>;
 export type ThematicUnit = z.infer<typeof ThematicUnitSchema>;

@@ -6,6 +6,8 @@ export const ThematicUnitSchema = z.strictObject({
     order: z.number().int().positive(),
     // "PCN": unidade da tabela do PCN+. "autor": acrescentada pelo autor do pacote.
     source: z.enum(["PCN", "autor"]),
+    // Só nas unidades que valem para um idioma de língua estrangeira.
+    language: z.enum(["en", "es"]).optional(),
     // Unidades de conceitos que o estudante deve ver antes.
     prerequisiteUnitIds: z.array(z.string().regex(/^[0-9a-f]{8}$/)).optional(),
 });

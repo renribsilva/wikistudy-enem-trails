@@ -1,14 +1,16 @@
 import { deepFreeze } from "../../utils/immutable.js";
-import { conceptOfLanguagesModule, linguaPortuguesaModule, conceptsOfLanguages, linguaPortuguesaThemes, usosDaLinguaThematicUnits, dialogoEntreTextosThematicUnits, ensinoDeGramaticaThematicUnits, textoImaginarioThematicUnits, clicheThematicUnitTopics, preconceitoEParodiaThematicUnitTopics, identidadeNacionalThematicUnitTopics, gramaticalidadeThematicUnitTopics, gramaticaEErroThematicUnitTopics, cienciaVersusAchismoThematicUnitTopics, funcaoIntertextualidadeThematicUnitTopics, protagonistaDoDiscursoThematicUnitTopics, linguaFaladaEscritaThematicUnitTopics, tipologiaTextualThematicUnitTopics, interlocucaoAdequacaoThematicUnitTopics, giriaContextoThematicUnitTopics, linguaContextoThematicUnitTopics, generosTextuaisThematicUnitTopics, funcoesDaLinguagemThematicUnitTopics, patrimonioLinguisticoThematicUnitTopics, efeitosDeSentidoThematicUnitTopics, representacaoComunicacaoThematicUnits, investigacaoCompreensaoThematicUnits, contextualizacaoSocioculturalThematicUnits, } from "./index.js";
+import { conceptOfLanguagesModule, linguaPortuguesaModule, linguaEstrangeiraModule, linguaEstrangeiraThemes, leituraThematicUnits, repertorioThematicUnits, estruturaInglesThematicUnits, estruturaEspanholThematicUnits, verbosEspanholThematicUnitTopics, substantivosEDeterminantesEspanholThematicUnitTopics, pronomesEspanholThematicUnitTopics, modificadoresEPreposicoesEspanholThematicUnitTopics, oracoesEConexaoEspanholThematicUnitTopics, transformacoesEspanholThematicUnitTopics, formacaoDePalavrasEspanholThematicUnitTopics, leituraEmLinguaEstrangeiraThematicUnitTopics, vocabularioEmContextoThematicUnitTopics, verbosThematicUnitTopics, substantivosEDeterminantesThematicUnitTopics, pronomesThematicUnitTopics, modificadoresEPreposicoesThematicUnitTopics, oracoesEConexaoThematicUnitTopics, transformacoesThematicUnitTopics, formacaoDePalavrasThematicUnitTopics, conceptsOfLanguages, linguaPortuguesaThemes, usosDaLinguaThematicUnits, dialogoEntreTextosThematicUnits, ensinoDeGramaticaThematicUnits, textoImaginarioThematicUnits, clicheThematicUnitTopics, preconceitoEParodiaThematicUnitTopics, identidadeNacionalThematicUnitTopics, gramaticalidadeThematicUnitTopics, gramaticaEErroThematicUnitTopics, cienciaVersusAchismoThematicUnitTopics, funcaoIntertextualidadeThematicUnitTopics, protagonistaDoDiscursoThematicUnitTopics, linguaFaladaEscritaThematicUnitTopics, tipologiaTextualThematicUnitTopics, interlocucaoAdequacaoThematicUnitTopics, giriaContextoThematicUnitTopics, linguaContextoThematicUnitTopics, generosTextuaisThematicUnitTopics, funcoesDaLinguagemThematicUnitTopics, patrimonioLinguisticoThematicUnitTopics, efeitosDeSentidoThematicUnitTopics, representacaoComunicacaoThematicUnits, investigacaoCompreensaoThematicUnits, contextualizacaoSocioculturalThematicUnits, } from "./index.js";
 // Ao criar um arquivo de conteúdo, registre-o aqui.
 // As consultas, a cobertura e a validação leem estas listas.
 export const lcModules = [
     conceptOfLanguagesModule,
     linguaPortuguesaModule,
+    linguaEstrangeiraModule,
 ];
 export const lcThemes = [
     ...conceptsOfLanguages,
     ...linguaPortuguesaThemes,
+    ...linguaEstrangeiraThemes,
 ];
 export const lcThematicUnits = [
     ...representacaoComunicacaoThematicUnits,
@@ -18,6 +20,10 @@ export const lcThematicUnits = [
     ...dialogoEntreTextosThematicUnits,
     ...ensinoDeGramaticaThematicUnits,
     ...textoImaginarioThematicUnits,
+    ...leituraThematicUnits,
+    ...repertorioThematicUnits,
+    ...estruturaInglesThematicUnits,
+    ...estruturaEspanholThematicUnits,
 ];
 export const lcThematicUnitTopics = [
     ...linguaFaladaEscritaThematicUnitTopics,
@@ -37,6 +43,22 @@ export const lcThematicUnitTopics = [
     ...clicheThematicUnitTopics,
     ...preconceitoEParodiaThematicUnitTopics,
     ...identidadeNacionalThematicUnitTopics,
+    ...leituraEmLinguaEstrangeiraThematicUnitTopics,
+    ...vocabularioEmContextoThematicUnitTopics,
+    ...verbosThematicUnitTopics,
+    ...substantivosEDeterminantesThematicUnitTopics,
+    ...pronomesThematicUnitTopics,
+    ...modificadoresEPreposicoesThematicUnitTopics,
+    ...oracoesEConexaoThematicUnitTopics,
+    ...transformacoesThematicUnitTopics,
+    ...formacaoDePalavrasThematicUnitTopics,
+    ...verbosEspanholThematicUnitTopics,
+    ...substantivosEDeterminantesEspanholThematicUnitTopics,
+    ...pronomesEspanholThematicUnitTopics,
+    ...modificadoresEPreposicoesEspanholThematicUnitTopics,
+    ...oracoesEConexaoEspanholThematicUnitTopics,
+    ...transformacoesEspanholThematicUnitTopics,
+    ...formacaoDePalavrasEspanholThematicUnitTopics,
 ];
 deepFreeze(lcModules);
 deepFreeze(lcThemes);

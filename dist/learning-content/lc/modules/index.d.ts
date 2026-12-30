@@ -1,4 +1,5 @@
 import type { Module } from "../../../schemas/index.js";
 export declare const conceptOfLanguagesModule: Module;
 export declare const linguaPortuguesaModule: Module;
+export declare const linguaEstrangeiraModule: Module;
 //# sourceMappingURL=index.d.ts.map

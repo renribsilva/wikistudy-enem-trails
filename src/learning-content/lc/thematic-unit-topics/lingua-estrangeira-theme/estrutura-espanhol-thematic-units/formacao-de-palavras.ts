@@ -1,0 +1,30 @@
+import { estruturaEspanholThematicUnitIds } from "../../../../../ids/lc/thematic-unit-ids/lingua-estrangeira-theme-ids/estrutura-espanhol-ids.js";
+import { formacaoDePalavrasEspanholThematicUnitTopicIds } from "../../../../../ids/lc/thematic-unit-topics-ids/lingua-estrangeira-theme-ids/estrutura-espanhol-thematic-units-ids/formacao-de-palavras-ids.js";
+import type { ThematicUnitTopic } from "../../../../../schemas/index.js";
+
+export const formacaoDePalavrasEspanholThematicUnitTopics: ThematicUnitTopic[] = [
+  {
+    id: formacaoDePalavrasEspanholThematicUnitTopicIds.heterossemanticos,
+    thematicUnitId: estruturaEspanholThematicUnitIds.formacaoDePalavras,
+    title: "Heterossemânticos (falsos amigos)",
+    keywords: ["heterossemânticos", "falsos amigos"],
+    skills: ["LC_H5", "LC_H7"],
+    order: 1,
+  },
+  {
+    id: formacaoDePalavrasEspanholThematicUnitTopicIds.heterotonicos,
+    thematicUnitId: estruturaEspanholThematicUnitIds.formacaoDePalavras,
+    title: "Heterotônicos",
+    keywords: ["heterotônicos", "sílaba tônica"],
+    skills: ["LC_H5", "LC_H7"],
+    order: 2,
+  },
+  {
+    id: formacaoDePalavrasEspanholThematicUnitTopicIds.prefixosESufixos,
+    thematicUnitId: estruturaEspanholThematicUnitIds.formacaoDePalavras,
+    title: "Prefixos e sufixos, diminutivos e aumentativos",
+    keywords: ["prefijos", "sufijos", "diminutivos", "aumentativos"],
+    skills: ["LC_H5", "LC_H7"],
+    order: 3,
+  },
+];

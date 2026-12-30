@@ -61,5 +61,10 @@ test("cobertura considera o idioma escolhido", () => {
   const { themeId } = unit;
 
   assert.equal(pkg.getThemeCoverage(themeId, [topic.id], "en").done, 1);
-  assert.equal(pkg.getThemeCoverage(themeId, [topic.id], "es").ratio, null);
+  assert.equal(pkg.getThemeCoverage(themeId, [topic.id], "es").done, 0);
+
+  const all = pkg.getThematicUnitTopicsByTheme(themeId).length;
+  const en = pkg.getThemeCoverage(themeId, [], "en").total;
+  const es = pkg.getThemeCoverage(themeId, [], "es").total;
+  assert.equal(en + es, all);
 });

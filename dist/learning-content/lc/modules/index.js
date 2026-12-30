@@ -9,4 +9,9 @@ export const linguaPortuguesaModule = {
     title: "Língua Portuguesa",
     order: 2,
 };
+export const linguaEstrangeiraModule = {
+    id: lcModuleIds.linguaEstrangeira,
+    title: "Língua Estrangeira Moderna",
+    order: 3,
+};
 //# sourceMappingURL=index.js.map
