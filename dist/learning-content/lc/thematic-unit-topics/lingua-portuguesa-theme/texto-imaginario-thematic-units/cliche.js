@@ -9,6 +9,7 @@ export const clicheThematicUnitTopics = [
         keywords: ["lugar-comum", "frase feita", "estereótipo"],
         skills: ["LC_H16", "LC_H22"],
         order: 1,
+        minStudyMinutes: 30,
     },
     // Fonte: proposta do projeto para a unidade do PCN+
     {
@@ -18,6 +19,7 @@ export const clicheThematicUnitTopics = [
         keywords: ["estilo de época", "personagem-tipo", "idealização", "verossimilhança"],
         skills: ["LC_H15", "LC_H16"],
         order: 2,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=cliche.js.map

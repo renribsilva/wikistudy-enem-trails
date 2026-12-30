@@ -8,6 +8,7 @@ export const formacaoDePalavrasEspanholThematicUnitTopics = [
         keywords: ["heterossemânticos", "falsos amigos"],
         skills: ["LC_H5", "LC_H7"],
         order: 1,
+        minStudyMinutes: 45,
     },
     {
         id: formacaoDePalavrasEspanholThematicUnitTopicIds.heterotonicos,
@@ -16,6 +17,7 @@ export const formacaoDePalavrasEspanholThematicUnitTopics = [
         keywords: ["heterotônicos", "sílaba tônica"],
         skills: ["LC_H5", "LC_H7"],
         order: 2,
+        minStudyMinutes: 15,
     },
     {
         id: formacaoDePalavrasEspanholThematicUnitTopicIds.prefixosESufixos,
@@ -24,6 +26,7 @@ export const formacaoDePalavrasEspanholThematicUnitTopics = [
         keywords: ["prefijos", "sufijos", "diminutivos", "aumentativos"],
         skills: ["LC_H5", "LC_H7"],
         order: 3,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=formacao-de-palavras.js.map

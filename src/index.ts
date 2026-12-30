@@ -53,6 +53,7 @@ export {
   getSkillCoverage,
   getCompetencyCoverage,
   getThemeCoverage,
+  getStudyTime,
 } from "./progress/index.js";
 
 export type {
@@ -60,6 +61,7 @@ export type {
   CompetencyCoverage,
   ThemeCoverage,
   ForeignLanguage,
+  StudyTimeFilter,
 } from "./progress/index.js";
 
 // ============================================================

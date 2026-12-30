@@ -8,6 +8,7 @@ export const leituraEmLinguaEstrangeiraThematicUnitTopics = [
         keywords: ["ideia geral", "informação específica", "pistas verbais e não verbais", "inferência"],
         skills: ["LC_H6"],
         order: 1,
+        minStudyMinutes: 60,
     },
     {
         id: leituraEmLinguaEstrangeiraThematicUnitTopicIds.generoFuncaoRegistro,
@@ -16,6 +17,7 @@ export const leituraEmLinguaEstrangeiraThematicUnitTopics = [
         keywords: ["gênero textual", "função social", "interlocutores", "registro formal e informal"],
         skills: ["LC_H7"],
         order: 2,
+        minStudyMinutes: 45,
     },
     {
         id: leituraEmLinguaEstrangeiraThematicUnitTopicIds.diversidade,
@@ -24,6 +26,7 @@ export const leituraEmLinguaEstrangeiraThematicUnitTopics = [
         keywords: ["produção cultural", "literatura", "música", "variantes", "visões de mundo"],
         skills: ["LC_H8"],
         order: 3,
+        minStudyMinutes: 45,
     },
 ];
 //# sourceMappingURL=leitura-em-lingua-estrangeira.js.map

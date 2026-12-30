@@ -8,6 +8,7 @@ export const expressaoELinguagensDaArteThematicUnitTopics = [
         keywords: ["expressão", "comunicação", "representação"],
         skills: ["LC_H12"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: expressaoELinguagensDaArteThematicUnitTopicIds.tecnicasEMateriais,
@@ -16,6 +17,7 @@ export const expressaoELinguagensDaArteThematicUnitTopics = [
         keywords: ["técnicas", "materiais", "suportes", "procedimentos"],
         skills: ["LC_H12"],
         order: 2,
+        minStudyMinutes: 30,
     },
     {
         id: expressaoELinguagensDaArteThematicUnitTopicIds.elementosDasLinguagens,
@@ -24,6 +26,7 @@ export const expressaoELinguagensDaArteThematicUnitTopics = [
         keywords: ["artes visuais", "audiovisual", "música", "dança", "teatro"],
         skills: ["LC_H12", "LC_H14"],
         order: 3,
+        minStudyMinutes: 45,
     },
 ];
 //# sourceMappingURL=expressao-e-linguagens-da-arte.js.map

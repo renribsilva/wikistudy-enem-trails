@@ -10,6 +10,7 @@ export const giriaContextoThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["gíria", "grupo social", "identidade", "socioleto", "Pajubá"],
     skills: ["LC_H25"],
     order: 1,
+    minStudyMinutes: 30,
   },
   {
     id: giriaContextoThematicUnitTopicIds.adequacaoDaGiria,
@@ -18,6 +19,7 @@ export const giriaContextoThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["adequação", "situação de uso", "variante"],
     skills: ["LC_H26"],
     order: 2,
+    minStudyMinutes: 30,
   },
   {
     id: giriaContextoThematicUnitTopicIds.estrangeirismosNeologismos,
@@ -26,5 +28,6 @@ export const giriaContextoThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["estrangeirismo", "neologismo", "abreviação"],
     skills: ["LC_H25", "LC_H26"],
     order: 3,
+    minStudyMinutes: 30,
   },
 ];

@@ -10,6 +10,7 @@ export const expressaoELinguagensDaArteThematicUnitTopics: ThematicUnitTopic[] =
     keywords: ["expressão", "comunicação", "representação"],
     skills: ["LC_H12"],
     order: 1,
+    minStudyMinutes: 30,
   },
   {
     id: expressaoELinguagensDaArteThematicUnitTopicIds.tecnicasEMateriais,
@@ -18,6 +19,7 @@ export const expressaoELinguagensDaArteThematicUnitTopics: ThematicUnitTopic[] =
     keywords: ["técnicas", "materiais", "suportes", "procedimentos"],
     skills: ["LC_H12"],
     order: 2,
+    minStudyMinutes: 30,
   },
   {
     id: expressaoELinguagensDaArteThematicUnitTopicIds.elementosDasLinguagens,
@@ -26,5 +28,6 @@ export const expressaoELinguagensDaArteThematicUnitTopics: ThematicUnitTopic[] =
     keywords: ["artes visuais", "audiovisual", "música", "dança", "teatro"],
     skills: ["LC_H12", "LC_H14"],
     order: 3,
+    minStudyMinutes: 45,
   },
 ];

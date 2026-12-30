@@ -8,6 +8,7 @@ export const atividadeFisicaESaudeThematicUnitTopics = [
         keywords: ["sedentarismo", "hábitos", "saúde", "postura"],
         skills: ["LC_H10"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: atividadeFisicaESaudeThematicUnitTopicIds.autonomia,
@@ -16,6 +17,7 @@ export const atividadeFisicaESaudeThematicUnitTopics = [
         keywords: ["autonomia", "planejamento", "por quê, para quê e como"],
         skills: ["LC_H10"],
         order: 2,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=atividade-fisica-e-saude.js.map

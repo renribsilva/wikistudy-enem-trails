@@ -10,6 +10,7 @@ export const formacaoDePalavrasThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["false friends", "cognatos"],
     skills: ["LC_H5", "LC_H7"],
     order: 1,
+    minStudyMinutes: 30,
   },
   {
     id: formacaoDePalavrasThematicUnitTopicIds.prefixosESufixos,
@@ -18,5 +19,6 @@ export const formacaoDePalavrasThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["prefixes", "suffixes"],
     skills: ["LC_H5", "LC_H7"],
     order: 2,
+    minStudyMinutes: 30,
   },
 ];

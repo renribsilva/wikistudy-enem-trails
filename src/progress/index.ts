@@ -126,3 +126,36 @@ export function getThemeCoverage(
     ratio: total > 0 ? count / total : null,
   };
 }
+
+// ============================================================
+// TEMPO DE ESTUDO
+// ============================================================
+
+export type StudyTimeFilter = {
+  moduleId?: string;
+  themeId?: string;
+  thematicUnitId?: string;
+  skill?: string;
+  language?: ForeignLanguage;
+};
+
+/**
+ * Soma, em minutos, o tempo mínimo dos tópicos que atendem a todos os filtros.
+ * Cada tópico entra uma só vez. Sem filtros, é o tempo do curso todo.
+ */
+export function getStudyTime(filter: StudyTimeFilter = {}): number {
+  const { moduleId, themeId, thematicUnitId, skill, language } = filter;
+
+  return allTopics(language)
+    .filter((topic) => {
+      const unit = getThematicUnitById(topic.thematicUnitId);
+
+      return (
+        (!thematicUnitId || topic.thematicUnitId === thematicUnitId) &&
+        (!themeId || unit?.themeId === themeId) &&
+        (!moduleId || getThemeById(unit?.themeId ?? "")?.moduleId === moduleId) &&
+        (!skill || topic.skills.includes(skill))
+      );
+    })
+    .reduce((sum, topic) => sum + topic.minStudyMinutes, 0);
+}

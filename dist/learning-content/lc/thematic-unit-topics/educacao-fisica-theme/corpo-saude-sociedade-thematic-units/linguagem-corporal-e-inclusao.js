@@ -8,6 +8,7 @@ export const linguagemCorporalEInclusaoThematicUnitTopics = [
         keywords: ["linguagem corporal", "gesto", "interação social", "cultura"],
         skills: ["LC_H11"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: linguagemCorporalEInclusaoThematicUnitTopicIds.limitesEAdaptacao,
@@ -16,6 +17,7 @@ export const linguagemCorporalEInclusaoThematicUnitTopics = [
         keywords: ["inclusão", "adaptação", "deficiência", "limites"],
         skills: ["LC_H11"],
         order: 2,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=linguagem-corporal-e-inclusao.js.map

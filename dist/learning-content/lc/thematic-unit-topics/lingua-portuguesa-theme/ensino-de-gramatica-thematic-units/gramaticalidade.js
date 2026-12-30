@@ -9,6 +9,7 @@ export const gramaticalidadeThematicUnitTopics = [
         keywords: ["descrição", "norma", "linguística"],
         skills: ["LC_H27"],
         order: 1,
+        minStudyMinutes: 30,
     },
     // Fonte: proposta do projeto para a unidade do PCN+
     {
@@ -18,6 +19,7 @@ export const gramaticalidadeThematicUnitTopics = [
         keywords: ["gramaticalidade", "estrutura", "falante"],
         skills: ["LC_H25", "LC_H27"],
         order: 2,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=gramaticalidade.js.map

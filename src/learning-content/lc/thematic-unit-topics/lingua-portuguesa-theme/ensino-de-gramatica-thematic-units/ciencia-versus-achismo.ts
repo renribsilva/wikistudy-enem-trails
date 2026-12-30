@@ -11,6 +11,7 @@ export const cienciaVersusAchismoThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["mudança linguística", "norma", "história"],
     skills: ["LC_H27"],
     order: 1,
+    minStudyMinutes: 30,
   },
   // Fonte: proposta do projeto para a unidade do PCN+
   {
@@ -20,5 +21,6 @@ export const cienciaVersusAchismoThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["evidência", "achismo", "preconceito linguístico"],
     skills: ["LC_H26"],
     order: 2,
+    minStudyMinutes: 30,
   },
 ];

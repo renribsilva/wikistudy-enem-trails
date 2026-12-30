@@ -8,6 +8,7 @@ export const modificadoresEPreposicoesThematicUnitTopics = [
         keywords: ["adjectives", "adverbs", "word order"],
         skills: ["LC_H7"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: modificadoresEPreposicoesThematicUnitTopicIds.grausDosAdjetivos,
@@ -16,6 +17,7 @@ export const modificadoresEPreposicoesThematicUnitTopics = [
         keywords: ["comparative", "superlative"],
         skills: ["LC_H7"],
         order: 2,
+        minStudyMinutes: 30,
     },
     {
         id: modificadoresEPreposicoesThematicUnitTopicIds.preposicoes,
@@ -24,6 +26,7 @@ export const modificadoresEPreposicoesThematicUnitTopics = [
         keywords: ["prepositions"],
         skills: ["LC_H7"],
         order: 3,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=modificadores-e-preposicoes.js.map

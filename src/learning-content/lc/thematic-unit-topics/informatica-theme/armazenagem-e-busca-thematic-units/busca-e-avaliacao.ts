@@ -10,6 +10,7 @@ export const buscaEAvaliacaoThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["busca", "palavras-chave", "seleção de informações"],
     skills: ["LC_H3"],
     order: 1,
+    minStudyMinutes: 30,
   },
   {
     id: buscaEAvaliacaoThematicUnitTopicIds.confiabilidadeDasFontes,
@@ -18,5 +19,6 @@ export const buscaEAvaliacaoThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["fontes", "confiabilidade", "procedência", "leitura crítica"],
     skills: ["LC_H3", "LC_H4"],
     order: 2,
+    minStudyMinutes: 30,
   },
 ];

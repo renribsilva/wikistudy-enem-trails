@@ -8,6 +8,7 @@ export const verbosThematicUnitTopics = [
         keywords: ["verb tenses", "afirmativa", "negativa", "interrogativa"],
         skills: ["LC_H7"],
         order: 1,
+        minStudyMinutes: 60,
     },
     {
         id: verbosThematicUnitTopicIds.regularesEIrregulares,
@@ -16,6 +17,7 @@ export const verbosThematicUnitTopics = [
         keywords: ["regular verbs", "irregular verbs"],
         skills: ["LC_H7"],
         order: 2,
+        minStudyMinutes: 30,
     },
     {
         id: verbosThematicUnitTopicIds.usoEnfaticoDeDo,
@@ -24,6 +26,7 @@ export const verbosThematicUnitTopics = [
         keywords: ["do", "does", "did", "ênfase"],
         skills: ["LC_H7"],
         order: 3,
+        minStudyMinutes: 15,
     },
     {
         id: verbosThematicUnitTopicIds.infinitivoEGerundio,
@@ -32,6 +35,7 @@ export const verbosThematicUnitTopics = [
         keywords: ["infinitive", "gerund"],
         skills: ["LC_H7"],
         order: 4,
+        minStudyMinutes: 45,
     },
     {
         id: verbosThematicUnitTopicIds.verbosComPreposicao,
@@ -40,6 +44,7 @@ export const verbosThematicUnitTopics = [
         keywords: ["verb + preposition"],
         skills: ["LC_H7"],
         order: 5,
+        minStudyMinutes: 30,
     },
     {
         id: verbosThematicUnitTopicIds.phrasalVerbs,
@@ -48,6 +53,7 @@ export const verbosThematicUnitTopics = [
         keywords: ["phrasal verbs", "partículas"],
         skills: ["LC_H7"],
         order: 6,
+        minStudyMinutes: 60,
     },
 ];
 //# sourceMappingURL=verbos.js.map

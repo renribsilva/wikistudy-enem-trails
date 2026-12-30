@@ -48,4 +48,20 @@ export function getThemeCoverage(themeId, doneIds, language) {
         ratio: total > 0 ? count / total : null,
     };
 }
+/**
+ * Soma, em minutos, o tempo mínimo dos tópicos que atendem a todos os filtros.
+ * Cada tópico entra uma só vez. Sem filtros, é o tempo do curso todo.
+ */
+export function getStudyTime(filter = {}) {
+    const { moduleId, themeId, thematicUnitId, skill, language } = filter;
+    return allTopics(language)
+        .filter((topic) => {
+        const unit = getThematicUnitById(topic.thematicUnitId);
+        return ((!thematicUnitId || topic.thematicUnitId === thematicUnitId) &&
+            (!themeId || unit?.themeId === themeId) &&
+            (!moduleId || getThemeById(unit?.themeId ?? "")?.moduleId === moduleId) &&
+            (!skill || topic.skills.includes(skill)));
+    })
+        .reduce((sum, topic) => sum + topic.minStudyMinutes, 0);
+}
 //# sourceMappingURL=index.js.map

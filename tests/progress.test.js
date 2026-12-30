@@ -68,3 +68,18 @@ test("cobertura considera o idioma escolhido", () => {
   const es = pkg.getThemeCoverage(themeId, [], "es").total;
   assert.equal(en + es, all);
 });
+
+test("tempo de estudo soma cada tópico uma vez", () => {
+  const sum = (list) => list.reduce((s, t) => s + t.minStudyMinutes, 0);
+  const [topic] = pkg.getThematicUnitTopics();
+  const { thematicUnitId } = topic;
+  const units = pkg.getThematicUnits();
+
+  assert.equal(pkg.getStudyTime(), sum(pkg.getThematicUnitTopics()));
+  assert.equal(pkg.getStudyTime({ thematicUnitId }), sum(pkg.getThematicUnitTopicsByUnit(thematicUnitId)));
+  assert.equal(pkg.getStudyTime({ moduleId: "x" }), 0);
+
+  const es = new Set(units.filter((u) => u.language === "es").map((u) => u.id));
+  const spanish = pkg.getThematicUnitTopics().filter((t) => es.has(t.thematicUnitId));
+  assert.equal(pkg.getStudyTime({ language: "en" }), pkg.getStudyTime() - sum(spanish));
+});

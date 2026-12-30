@@ -8,6 +8,7 @@ export const efeitosDeSentidoThematicUnitTopics = [
         keywords: ["ironia", "humor", "contraste", "quebra de convenções"],
         skills: ["LC_H19", "LC_H22"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: efeitosDeSentidoThematicUnitTopicIds.ambiguidadeDuploSentido,
@@ -16,6 +17,7 @@ export const efeitosDeSentidoThematicUnitTopics = [
         keywords: ["ambiguidade", "duplo sentido", "intenção"],
         skills: ["LC_H19", "LC_H22"],
         order: 2,
+        minStudyMinutes: 30,
     },
     {
         id: efeitosDeSentidoThematicUnitTopicIds.intensificacaoQuebra,
@@ -24,6 +26,7 @@ export const efeitosDeSentidoThematicUnitTopics = [
         keywords: ["intensificação", "repetição", "expectativa"],
         skills: ["LC_H19", "LC_H22"],
         order: 3,
+        minStudyMinutes: 15,
     },
 ];
 //# sourceMappingURL=efeitos-de-sentido.js.map

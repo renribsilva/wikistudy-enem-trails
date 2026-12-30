@@ -8,6 +8,7 @@ export const comunicacaoEmRedeThematicUnitTopics = [
         keywords: ["rede", "internet", "intranet"],
         skills: ["LC_H29"],
         order: 1,
+        minStudyMinutes: 15,
     },
     {
         id: comunicacaoEmRedeThematicUnitTopicIds.ferramentasDeComunicacao,
@@ -16,6 +17,7 @@ export const comunicacaoEmRedeThematicUnitTopics = [
         keywords: ["e-mail", "fórum", "bate-papo", "redes sociais", "linguagem digital"],
         skills: ["LC_H1", "LC_H28", "LC_H29"],
         order: 2,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=comunicacao-em-rede.js.map

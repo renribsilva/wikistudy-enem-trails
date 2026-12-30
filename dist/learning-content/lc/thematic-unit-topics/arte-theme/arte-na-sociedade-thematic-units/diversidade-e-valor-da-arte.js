@@ -8,6 +8,7 @@ export const diversidadeEValorDaArteThematicUnitTopics = [
         keywords: ["funções da arte", "artista", "meio cultural", "valor social"],
         skills: ["LC_H12"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: diversidadeEValorDaArteThematicUnitTopicIds.belezaEPreconceito,
@@ -16,6 +17,7 @@ export const diversidadeEValorDaArteThematicUnitTopics = [
         keywords: ["padrões de beleza", "preconceito", "culturas"],
         skills: ["LC_H13"],
         order: 2,
+        minStudyMinutes: 30,
     },
     {
         id: diversidadeEValorDaArteThematicUnitTopicIds.gruposSociaisEEtnicos,
@@ -24,6 +26,7 @@ export const diversidadeEValorDaArteThematicUnitTopics = [
         keywords: ["artesanato", "festas populares", "rituais", "matrizes africanas e indígenas"],
         skills: ["LC_H14"],
         order: 3,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=diversidade-e-valor-da-arte.js.map

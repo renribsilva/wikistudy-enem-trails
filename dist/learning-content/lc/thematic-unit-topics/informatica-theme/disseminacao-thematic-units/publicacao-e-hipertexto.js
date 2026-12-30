@@ -8,6 +8,7 @@ export const publicacaoEHipertextoThematicUnitTopics = [
         keywords: ["hipertexto", "links", "multimídia", "não linearidade"],
         skills: ["LC_H1"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: publicacaoEHipertextoThematicUnitTopicIds.producaoColaborativa,
@@ -16,6 +17,7 @@ export const publicacaoEHipertextoThematicUnitTopics = [
         keywords: ["colaboração", "publicação", "participação social", "cibercultura"],
         skills: ["LC_H2", "LC_H30"],
         order: 2,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=publicacao-e-hipertexto.js.map

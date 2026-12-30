@@ -4,7 +4,7 @@ export { PcnCompetencySchema, ModuleSchema, ThemeSchema, ThematicUnitSchema, The
 export type { PcnCompetency, Module, Theme, ThematicUnit, ThematicUnitTopic, } from "./schemas/index.js";
 export { validateAllData, validateEnemMatrix, } from "./validation/index.js";
 export * from "./learning-content/lc/index.js";
-export { getSkillCoverage, getCompetencyCoverage, getThemeCoverage, } from "./progress/index.js";
-export type { SkillCoverage, CompetencyCoverage, ThemeCoverage, ForeignLanguage, } from "./progress/index.js";
+export { getSkillCoverage, getCompetencyCoverage, getThemeCoverage, getStudyTime, } from "./progress/index.js";
+export type { SkillCoverage, CompetencyCoverage, ThemeCoverage, ForeignLanguage, StudyTimeFilter, } from "./progress/index.js";
 export { getModules, getModuleById, getThemes, getThemeById, getThemesByModule, getThematicUnits, getThematicUnitById, getThematicUnitsByTheme, getThematicUnitTopics, getThematicUnitTopicById, getThematicUnitTopicsByUnit, getThematicUnitTopicsByTheme, getThemeByThematicUnitTopic, getPrerequisiteUnits, } from "./queries/index.js";
 //# sourceMappingURL=index.d.ts.map

@@ -10,6 +10,7 @@ export const vocabularioEmContextoThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["campo semântico", "tema", "contexto"],
     skills: ["LC_H5"],
     order: 1,
+    minStudyMinutes: 45,
   },
   {
     id: vocabularioEmContextoThematicUnitTopicIds.expressoesEDicionario,
@@ -18,5 +19,6 @@ export const vocabularioEmContextoThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["expressões idiomáticas", "gírias", "dicionário", "acepções"],
     skills: ["LC_H5", "LC_H6"],
     order: 2,
+    minStudyMinutes: 30,
   },
 ];

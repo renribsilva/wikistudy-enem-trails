@@ -11,6 +11,7 @@ export const funcaoIntertextualidadeThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["intertextualidade", "citação", "alusão"],
     skills: ["LC_H22"],
     order: 1,
+    minStudyMinutes: 30,
   },
   // Fonte: proposta do projeto para a unidade do PCN+
   {
@@ -20,5 +21,6 @@ export const funcaoIntertextualidadeThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["função", "intenção", "efeito de sentido"],
     skills: ["LC_H22", "LC_H23"],
     order: 2,
+    minStudyMinutes: 30,
   },
 ];

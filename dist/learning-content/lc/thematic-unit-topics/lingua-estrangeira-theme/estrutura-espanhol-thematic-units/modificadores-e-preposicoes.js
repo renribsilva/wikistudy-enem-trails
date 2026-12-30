@@ -8,6 +8,7 @@ export const modificadoresEPreposicoesEspanholThematicUnitTopics = [
         keywords: ["adjetivos", "apócope", "gran", "buen"],
         skills: ["LC_H7"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: modificadoresEPreposicoesEspanholThematicUnitTopicIds.grausDosAdjetivos,
@@ -16,6 +17,7 @@ export const modificadoresEPreposicoesEspanholThematicUnitTopics = [
         keywords: ["comparativo", "superlativo"],
         skills: ["LC_H7"],
         order: 2,
+        minStudyMinutes: 30,
     },
     {
         id: modificadoresEPreposicoesEspanholThematicUnitTopicIds.adverbios,
@@ -24,6 +26,7 @@ export const modificadoresEPreposicoesEspanholThematicUnitTopics = [
         keywords: ["adverbios", "muy", "mucho"],
         skills: ["LC_H7"],
         order: 3,
+        minStudyMinutes: 30,
     },
     {
         id: modificadoresEPreposicoesEspanholThematicUnitTopicIds.preposicoes,
@@ -32,6 +35,7 @@ export const modificadoresEPreposicoesEspanholThematicUnitTopics = [
         keywords: ["preposiciones"],
         skills: ["LC_H7"],
         order: 4,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=modificadores-e-preposicoes.js.map

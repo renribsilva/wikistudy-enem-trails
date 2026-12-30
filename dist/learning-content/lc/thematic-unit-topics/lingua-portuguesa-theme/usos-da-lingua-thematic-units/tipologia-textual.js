@@ -21,6 +21,7 @@ export const tipologiaTextualThematicUnitTopics = [
         ],
         skills: ["LC_H18"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: tipologiaTextualThematicUnitTopicIds.textoDescritivo,
@@ -37,6 +38,7 @@ export const tipologiaTextualThematicUnitTopics = [
         ],
         skills: ["LC_H18"],
         order: 2,
+        minStudyMinutes: 30,
     },
     {
         id: tipologiaTextualThematicUnitTopicIds.textoExpositivo,
@@ -51,6 +53,7 @@ export const tipologiaTextualThematicUnitTopics = [
         ],
         skills: ["LC_H18"],
         order: 3,
+        minStudyMinutes: 30,
     },
     {
         id: tipologiaTextualThematicUnitTopicIds.textoArgumentativo,
@@ -66,6 +69,7 @@ export const tipologiaTextualThematicUnitTopics = [
         ],
         skills: ["LC_H18", "LC_H23", "LC_H24"],
         order: 4,
+        minStudyMinutes: 60,
     },
     {
         id: tipologiaTextualThematicUnitTopicIds.textoInjuntivo,
@@ -80,6 +84,7 @@ export const tipologiaTextualThematicUnitTopics = [
         ],
         skills: ["LC_H18"],
         order: 5,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=tipologia-textual.js.map

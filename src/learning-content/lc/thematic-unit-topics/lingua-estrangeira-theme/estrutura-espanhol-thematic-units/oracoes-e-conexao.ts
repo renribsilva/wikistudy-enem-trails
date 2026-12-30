@@ -10,6 +10,7 @@ export const oracoesEConexaoEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["conectores", "conjunciones", "marcadores discursivos"],
     skills: ["LC_H7"],
     order: 1,
+    minStudyMinutes: 45,
   },
   {
     id: oracoesEConexaoEspanholThematicUnitTopicIds.condicionais,
@@ -18,5 +19,6 @@ export const oracoesEConexaoEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["si", "condicionales"],
     skills: ["LC_H7"],
     order: 2,
+    minStudyMinutes: 45,
   },
 ];

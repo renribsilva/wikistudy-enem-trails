@@ -10,6 +10,7 @@ export const pronomesThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["subject pronouns", "object pronouns"],
     skills: ["LC_H7"],
     order: 1,
+    minStudyMinutes: 30,
   },
   {
     id: pronomesThematicUnitTopicIds.possessivos,
@@ -18,6 +19,7 @@ export const pronomesThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["possessive adjectives", "possessive pronouns"],
     skills: ["LC_H7"],
     order: 2,
+    minStudyMinutes: 30,
   },
   {
     id: pronomesThematicUnitTopicIds.reflexivos,
@@ -26,6 +28,7 @@ export const pronomesThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["reflexive pronouns"],
     skills: ["LC_H7"],
     order: 3,
+    minStudyMinutes: 15,
   },
   {
     id: pronomesThematicUnitTopicIds.indefinidos,
@@ -34,6 +37,7 @@ export const pronomesThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["some", "any", "no", "every"],
     skills: ["LC_H7"],
     order: 4,
+    minStudyMinutes: 30,
   },
   {
     id: pronomesThematicUnitTopicIds.relativos,
@@ -42,6 +46,7 @@ export const pronomesThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["who", "which", "that", "whose"],
     skills: ["LC_H7"],
     order: 5,
+    minStudyMinutes: 45,
   },
   {
     id: pronomesThematicUnitTopicIds.interrogativos,
@@ -50,5 +55,6 @@ export const pronomesThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["what", "who", "which", "question words"],
     skills: ["LC_H7"],
     order: 6,
+    minStudyMinutes: 15,
   },
 ];

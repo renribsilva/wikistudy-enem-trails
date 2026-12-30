@@ -10,6 +10,7 @@ export const corpoEMidiaThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["padrões de corpo", "mídia", "esporte-espetáculo", "consumo"],
     skills: ["LC_H10"],
     order: 1,
+    minStudyMinutes: 30,
   },
   {
     id: corpoEMidiaThematicUnitTopicIds.anabolizantesERiscos,
@@ -18,5 +19,6 @@ export const corpoEMidiaThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["anabolizantes", "lesões", "alto rendimento"],
     skills: ["LC_H10"],
     order: 2,
+    minStudyMinutes: 30,
   },
 ];

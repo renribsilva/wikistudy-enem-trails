@@ -8,6 +8,7 @@ export const arteNoTempoThematicUnitTopics = [
         keywords: ["história da arte", "períodos", "contexto"],
         skills: ["LC_H13"],
         order: 1,
+        minStudyMinutes: 60,
     },
     {
         id: arteNoTempoThematicUnitTopicIds.vanguardasEModernismo,
@@ -16,6 +17,7 @@ export const arteNoTempoThematicUnitTopics = [
         keywords: ["vanguardas europeias", "Semana de Arte Moderna", "Modernismo"],
         skills: ["LC_H13", "LC_H14"],
         order: 2,
+        minStudyMinutes: 60,
     },
     {
         id: arteNoTempoThematicUnitTopicIds.arteContemporanea,
@@ -24,6 +26,7 @@ export const arteNoTempoThematicUnitTopics = [
         keywords: ["arte contemporânea", "instalação", "performance", "arte digital"],
         skills: ["LC_H13", "LC_H14"],
         order: 3,
+        minStudyMinutes: 45,
     },
 ];
 //# sourceMappingURL=arte-no-tempo.js.map

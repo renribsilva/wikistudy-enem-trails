@@ -19,4 +19,16 @@ export type ThemeCoverage = {
  * Retorna `undefined` quando o tema não existe.
  */
 export declare function getThemeCoverage(themeId: string, doneIds: readonly string[], language?: ForeignLanguage): ThemeCoverage | undefined;
+export type StudyTimeFilter = {
+    moduleId?: string;
+    themeId?: string;
+    thematicUnitId?: string;
+    skill?: string;
+    language?: ForeignLanguage;
+};
+/**
+ * Soma, em minutos, o tempo mínimo dos tópicos que atendem a todos os filtros.
+ * Cada tópico entra uma só vez. Sem filtros, é o tempo do curso todo.
+ */
+export declare function getStudyTime(filter?: StudyTimeFilter): number;
 //# sourceMappingURL=index.d.ts.map

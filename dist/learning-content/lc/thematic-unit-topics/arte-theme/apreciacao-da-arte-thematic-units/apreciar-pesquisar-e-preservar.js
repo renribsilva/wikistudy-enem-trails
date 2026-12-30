@@ -8,6 +8,7 @@ export const apreciarPesquisarEPreservarThematicUnitTopics = [
         keywords: ["fruição", "análise", "interpretação"],
         skills: ["LC_H12", "LC_H13"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: apreciarPesquisarEPreservarThematicUnitTopicIds.documentacaoEDifusao,
@@ -16,6 +17,7 @@ export const apreciarPesquisarEPreservarThematicUnitTopics = [
         keywords: ["museus", "acervos", "patrimônio", "pesquisa"],
         skills: ["LC_H12"],
         order: 2,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=apreciar-pesquisar-e-preservar.js.map

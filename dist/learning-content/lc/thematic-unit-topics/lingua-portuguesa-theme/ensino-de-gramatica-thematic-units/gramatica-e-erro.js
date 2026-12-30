@@ -9,6 +9,7 @@ export const gramaticaEErroThematicUnitTopics = [
         keywords: ["erro", "desvio", "adequação"],
         skills: ["LC_H26", "LC_H27"],
         order: 1,
+        minStudyMinutes: 30,
     },
     // Fonte: proposta do projeto para a unidade do PCN+
     {
@@ -18,6 +19,7 @@ export const gramaticaEErroThematicUnitTopics = [
         keywords: ["norma-padrão", "escrita", "oralidade"],
         skills: ["LC_H27"],
         order: 2,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=gramatica-e-erro.js.map

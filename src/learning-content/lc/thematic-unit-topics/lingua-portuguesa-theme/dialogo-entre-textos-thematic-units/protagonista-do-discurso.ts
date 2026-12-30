@@ -11,6 +11,7 @@ export const protagonistaDoDiscursoThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["ponto de vista", "opinião", "comparação", "texto e discurso"],
     skills: ["LC_H22"],
     order: 1,
+    minStudyMinutes: 30,
   },
   // Fonte: proposta do projeto para a unidade do PCN+
   {
@@ -20,5 +21,6 @@ export const protagonistaDoDiscursoThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["autoria", "posicionamento", "argumentação"],
     skills: ["LC_H22", "LC_H24"],
     order: 2,
+    minStudyMinutes: 30,
   },
 ];

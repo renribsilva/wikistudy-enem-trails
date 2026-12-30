@@ -9,6 +9,7 @@ export const interlocucaoAdequacaoThematicUnitTopics = [
         keywords: ["interlocutores", "intenção", "público-alvo"],
         skills: ["LC_H19", "LC_H23"],
         order: 1,
+        minStudyMinutes: 30,
     },
     // Fonte: PCN+, interlocução e adequação da linguagem ao contexto
     {
@@ -18,6 +19,7 @@ export const interlocucaoAdequacaoThematicUnitTopics = [
         keywords: ["finalidade", "tipo textual", "gênero"],
         skills: ["LC_H18", "LC_H23"],
         order: 2,
+        minStudyMinutes: 30,
     },
     // Fonte: PCN+, interlocução e adequação da linguagem ao contexto
     {
@@ -27,6 +29,7 @@ export const interlocucaoAdequacaoThematicUnitTopics = [
         keywords: ["formalidade", "registro", "adequação"],
         skills: ["LC_H26", "LC_H27"],
         order: 3,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=interlocucao-adequacao.js.map

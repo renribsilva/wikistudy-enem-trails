@@ -17,7 +17,7 @@ export * from "./learning-content/lc/index.js";
 // ============================================================
 // COBERTURA E PROGRESSO
 // ============================================================
-export { getSkillCoverage, getCompetencyCoverage, getThemeCoverage, } from "./progress/index.js";
+export { getSkillCoverage, getCompetencyCoverage, getThemeCoverage, getStudyTime, } from "./progress/index.js";
 // ============================================================
 // CONSULTAS — LEARNING CONTENT
 // ============================================================

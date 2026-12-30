@@ -8,6 +8,7 @@ export const praticasDaCulturaCorporalThematicUnitTopics = [
         keywords: ["jogos", "brincadeiras populares", "regras"],
         skills: ["LC_H9"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: praticasDaCulturaCorporalThematicUnitTopicIds.esportes,
@@ -16,6 +17,7 @@ export const praticasDaCulturaCorporalThematicUnitTopics = [
         keywords: ["esportes", "regras", "competição", "códigos universais"],
         skills: ["LC_H9"],
         order: 2,
+        minStudyMinutes: 30,
     },
     {
         id: praticasDaCulturaCorporalThematicUnitTopicIds.dancas,
@@ -24,6 +26,7 @@ export const praticasDaCulturaCorporalThematicUnitTopics = [
         keywords: ["danças populares", "ritmo", "expressão"],
         skills: ["LC_H9"],
         order: 3,
+        minStudyMinutes: 30,
     },
     {
         id: praticasDaCulturaCorporalThematicUnitTopicIds.ginasticas,
@@ -32,6 +35,7 @@ export const praticasDaCulturaCorporalThematicUnitTopics = [
         keywords: ["ginástica", "condicionamento", "academia"],
         skills: ["LC_H9"],
         order: 4,
+        minStudyMinutes: 30,
     },
     {
         id: praticasDaCulturaCorporalThematicUnitTopicIds.lutas,
@@ -40,6 +44,7 @@ export const praticasDaCulturaCorporalThematicUnitTopics = [
         keywords: ["lutas", "capoeira", "artes marciais"],
         skills: ["LC_H9"],
         order: 5,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=praticas-da-cultura-corporal.js.map

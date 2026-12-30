@@ -16,6 +16,7 @@ export const linguaContextoThematicUnitTopics = [
         ],
         skills: ["LC_H25"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: linguaContextoThematicUnitTopicIds.somPalavraFrase,
@@ -24,6 +25,7 @@ export const linguaContextoThematicUnitTopics = [
         keywords: ["variação fonética", "variação lexical", "variação morfológica", "variação sintática"],
         skills: ["LC_H25"],
         order: 2,
+        minStudyMinutes: 45,
     },
     {
         id: linguaContextoThematicUnitTopicIds.registroNormaPreconceito,
@@ -32,6 +34,7 @@ export const linguaContextoThematicUnitTopics = [
         keywords: ["registro formal", "registro informal", "variação diafásica", "norma-padrão", "preconceito linguístico"],
         skills: ["LC_H26", "LC_H27"],
         order: 3,
+        minStudyMinutes: 45,
     },
 ];
 //# sourceMappingURL=lingua-contexto.js.map

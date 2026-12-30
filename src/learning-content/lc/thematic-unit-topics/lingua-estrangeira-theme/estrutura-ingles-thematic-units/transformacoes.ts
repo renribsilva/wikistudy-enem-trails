@@ -10,6 +10,7 @@ export const transformacoesThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["direct speech", "reported speech"],
     skills: ["LC_H7"],
     order: 1,
+    minStudyMinutes: 45,
   },
   {
     id: transformacoesThematicUnitTopicIds.vozPassiva,
@@ -18,6 +19,7 @@ export const transformacoesThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["passive voice"],
     skills: ["LC_H7"],
     order: 2,
+    minStudyMinutes: 45,
   },
   {
     id: transformacoesThematicUnitTopicIds.causativa,
@@ -26,6 +28,7 @@ export const transformacoesThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["causative", "have", "get"],
     skills: ["LC_H7"],
     order: 3,
+    minStudyMinutes: 30,
   },
   {
     id: transformacoesThematicUnitTopicIds.temporaisComTake,
@@ -34,5 +37,6 @@ export const transformacoesThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["it takes", "tempo necessário"],
     skills: ["LC_H7"],
     order: 4,
+    minStudyMinutes: 15,
   },
 ];

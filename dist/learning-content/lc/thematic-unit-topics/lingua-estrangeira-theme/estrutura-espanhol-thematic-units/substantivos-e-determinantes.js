@@ -8,6 +8,7 @@ export const substantivosEDeterminantesEspanholThematicUnitTopics = [
         keywords: ["artículos", "al", "del", "lo"],
         skills: ["LC_H7"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: substantivosEDeterminantesEspanholThematicUnitTopicIds.generoENumero,
@@ -16,6 +17,7 @@ export const substantivosEDeterminantesEspanholThematicUnitTopics = [
         keywords: ["gênero", "número", "heterogenéricos"],
         skills: ["LC_H7"],
         order: 2,
+        minStudyMinutes: 30,
     },
     {
         id: substantivosEDeterminantesEspanholThematicUnitTopicIds.possessivosEDemonstrativos,
@@ -24,6 +26,7 @@ export const substantivosEDeterminantesEspanholThematicUnitTopics = [
         keywords: ["posesivos", "demostrativos"],
         skills: ["LC_H7"],
         order: 3,
+        minStudyMinutes: 30,
     },
     {
         id: substantivosEDeterminantesEspanholThematicUnitTopicIds.indefinidosENumerais,
@@ -32,6 +35,7 @@ export const substantivosEDeterminantesEspanholThematicUnitTopics = [
         keywords: ["indefinidos", "numerales"],
         skills: ["LC_H7"],
         order: 4,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=substantivos-e-determinantes.js.map

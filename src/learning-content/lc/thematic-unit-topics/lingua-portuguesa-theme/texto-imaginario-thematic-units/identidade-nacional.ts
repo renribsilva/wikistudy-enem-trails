@@ -11,6 +11,7 @@ export const identidadeNacionalThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["cânone", "memória", "valores permanentes"],
     skills: ["LC_H17", "LC_H20"],
     order: 1,
+    minStudyMinutes: 30,
   },
   // Fonte: proposta do projeto para a unidade do PCN+
   {
@@ -20,5 +21,6 @@ export const identidadeNacionalThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["cordel", "oralidade", "cantiga", "lenda"],
     skills: ["LC_H14", "LC_H20"],
     order: 2,
+    minStudyMinutes: 30,
   },
 ];

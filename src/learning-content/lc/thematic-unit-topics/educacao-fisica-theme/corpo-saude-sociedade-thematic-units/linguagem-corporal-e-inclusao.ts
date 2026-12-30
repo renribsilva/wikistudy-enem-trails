@@ -10,6 +10,7 @@ export const linguagemCorporalEInclusaoThematicUnitTopics: ThematicUnitTopic[] =
     keywords: ["linguagem corporal", "gesto", "interação social", "cultura"],
     skills: ["LC_H11"],
     order: 1,
+    minStudyMinutes: 30,
   },
   {
     id: linguagemCorporalEInclusaoThematicUnitTopicIds.limitesEAdaptacao,
@@ -18,5 +19,6 @@ export const linguagemCorporalEInclusaoThematicUnitTopics: ThematicUnitTopic[] =
     keywords: ["inclusão", "adaptação", "deficiência", "limites"],
     skills: ["LC_H11"],
     order: 2,
+    minStudyMinutes: 30,
   },
 ];

@@ -8,6 +8,7 @@ export const substantivosEDeterminantesThematicUnitTopics = [
         keywords: ["a", "an", "the"],
         skills: ["LC_H7"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: substantivosEDeterminantesThematicUnitTopicIds.plurais,
@@ -16,6 +17,7 @@ export const substantivosEDeterminantesThematicUnitTopics = [
         keywords: ["plural"],
         skills: ["LC_H7"],
         order: 2,
+        minStudyMinutes: 30,
     },
     {
         id: substantivosEDeterminantesThematicUnitTopicIds.contaveisEIncontaveis,
@@ -24,6 +26,7 @@ export const substantivosEDeterminantesThematicUnitTopics = [
         keywords: ["count nouns", "mass nouns"],
         skills: ["LC_H7"],
         order: 3,
+        minStudyMinutes: 30,
     },
     {
         id: substantivosEDeterminantesThematicUnitTopicIds.quantifiers,
@@ -32,6 +35,7 @@ export const substantivosEDeterminantesThematicUnitTopics = [
         keywords: ["much", "many", "few", "little", "a lot of", "lots of", "a few", "a little"],
         skills: ["LC_H7"],
         order: 4,
+        minStudyMinutes: 30,
     },
     {
         id: substantivosEDeterminantesThematicUnitTopicIds.casoGenitivo,
@@ -40,6 +44,7 @@ export const substantivosEDeterminantesThematicUnitTopics = [
         keywords: ["genitive case", "posse"],
         skills: ["LC_H7"],
         order: 5,
+        minStudyMinutes: 15,
     },
 ];
 //# sourceMappingURL=substantivos-e-determinantes.js.map

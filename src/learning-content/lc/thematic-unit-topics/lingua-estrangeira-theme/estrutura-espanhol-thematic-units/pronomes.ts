@@ -10,6 +10,7 @@ export const pronomesEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["tú", "vos", "usted", "voseo"],
     skills: ["LC_H7"],
     order: 1,
+    minStudyMinutes: 30,
   },
   {
     id: pronomesEspanholThematicUnitTopicIds.complementos,
@@ -18,6 +19,7 @@ export const pronomesEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["complemento directo", "complemento indirecto", "lo", "le"],
     skills: ["LC_H7"],
     order: 2,
+    minStudyMinutes: 45,
   },
   {
     id: pronomesEspanholThematicUnitTopicIds.reflexivos,
@@ -26,6 +28,7 @@ export const pronomesEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["pronombres reflexivos"],
     skills: ["LC_H7"],
     order: 3,
+    minStudyMinutes: 15,
   },
   {
     id: pronomesEspanholThematicUnitTopicIds.relativos,
@@ -34,6 +37,7 @@ export const pronomesEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["que", "quien", "cuyo", "donde"],
     skills: ["LC_H7"],
     order: 4,
+    minStudyMinutes: 30,
   },
   {
     id: pronomesEspanholThematicUnitTopicIds.interrogativos,
@@ -42,5 +46,6 @@ export const pronomesEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["qué", "cuál", "quién", "cómo"],
     skills: ["LC_H7"],
     order: 5,
+    minStudyMinutes: 15,
   },
 ];

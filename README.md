@@ -191,6 +191,23 @@ Essas funções recebem os identificadores dos tópicos concluídos e calculam o
 
 O pacote não armazena informações individuais dos estudantes. A persistência dos tópicos concluídos deve ser implementada pela aplicação consumidora.
 
+### Tempo de estudo
+
+Cada tópico tem `minStudyMinutes`: 15, 30, 45 ou 60 minutos. É uma estimativa do tempo mínimo para o primeiro estudo, sem revisões nem exercícios extras. O PCN+ não informa tempos.
+
+| Minutos | Tipo de tópico |
+| --- | --- |
+| 15 | Um conceito ou item pontual |
+| 30 | Um conceito com aplicação em textos |
+| 45 | Vários conceitos relacionados ou comparações |
+| 60 | Assunto amplo, que pede prática |
+
+```ts
+getStudyTime(filtro?)
+```
+
+Soma os minutos dos tópicos, contando cada um uma só vez. O filtro aceita `moduleId`, `themeId`, `thematicUnitId`, `skill` e `language`, que podem ser combinados. Informe `language` para não somar os dois idiomas de língua estrangeira. As unidades de conceitos não têm tópicos e não entram no total.
+
 ### Idioma de língua estrangeira
 
 As unidades que valem para um só idioma têm `language` (`"en"` ou `"es"`). Passe o idioma do estudante em `language` para que as unidades do outro idioma fiquem fora da cobertura. Sem ele, todas entram.

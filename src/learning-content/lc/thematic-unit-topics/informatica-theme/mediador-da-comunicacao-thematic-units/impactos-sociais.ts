@@ -10,6 +10,7 @@ export const impactosSociaisThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["inclusão digital", "exclusão digital", "acesso"],
     skills: ["LC_H2", "LC_H28"],
     order: 1,
+    minStudyMinutes: 30,
   },
   {
     id: impactosSociaisThematicUnitTopicIds.desinformacaoEPrivacidade,
@@ -18,5 +19,6 @@ export const impactosSociaisThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["desinformação", "privacidade", "segurança", "ética digital"],
     skills: ["LC_H4", "LC_H28"],
     order: 2,
+    minStudyMinutes: 30,
   },
 ];

@@ -9,6 +9,7 @@ export const cienciaVersusAchismoThematicUnitTopics = [
         keywords: ["mudança linguística", "norma", "história"],
         skills: ["LC_H27"],
         order: 1,
+        minStudyMinutes: 30,
     },
     // Fonte: proposta do projeto para a unidade do PCN+
     {
@@ -18,6 +19,7 @@ export const cienciaVersusAchismoThematicUnitTopics = [
         keywords: ["evidência", "achismo", "preconceito linguístico"],
         skills: ["LC_H26"],
         order: 2,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=ciencia-versus-achismo.js.map

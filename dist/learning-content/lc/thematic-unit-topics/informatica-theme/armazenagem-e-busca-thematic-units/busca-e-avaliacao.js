@@ -8,6 +8,7 @@ export const buscaEAvaliacaoThematicUnitTopics = [
         keywords: ["busca", "palavras-chave", "seleção de informações"],
         skills: ["LC_H3"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: buscaEAvaliacaoThematicUnitTopicIds.confiabilidadeDasFontes,
@@ -16,6 +17,7 @@ export const buscaEAvaliacaoThematicUnitTopics = [
         keywords: ["fontes", "confiabilidade", "procedência", "leitura crítica"],
         skills: ["LC_H3", "LC_H4"],
         order: 2,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=busca-e-avaliacao.js.map

@@ -9,6 +9,7 @@ export const protagonistaDoDiscursoThematicUnitTopics = [
         keywords: ["ponto de vista", "opinião", "comparação", "texto e discurso"],
         skills: ["LC_H22"],
         order: 1,
+        minStudyMinutes: 30,
     },
     // Fonte: proposta do projeto para a unidade do PCN+
     {
@@ -18,6 +19,7 @@ export const protagonistaDoDiscursoThematicUnitTopics = [
         keywords: ["autoria", "posicionamento", "argumentação"],
         skills: ["LC_H22", "LC_H24"],
         order: 2,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=protagonista-do-discurso.js.map

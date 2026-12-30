@@ -10,6 +10,7 @@ export const verbosEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["indicativo", "presente", "pretéritos", "futuro", "condicional"],
     skills: ["LC_H7"],
     order: 1,
+    minStudyMinutes: 60,
   },
   {
     id: verbosEspanholThematicUnitTopicIds.subjuntivoEImperativo,
@@ -18,6 +19,7 @@ export const verbosEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["subjuntivo", "imperativo"],
     skills: ["LC_H7"],
     order: 2,
+    minStudyMinutes: 60,
   },
   {
     id: verbosEspanholThematicUnitTopicIds.regularesEIrregulares,
@@ -26,6 +28,7 @@ export const verbosEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["verbos regulares", "verbos irregulares"],
     skills: ["LC_H7"],
     order: 3,
+    minStudyMinutes: 30,
   },
   {
     id: verbosEspanholThematicUnitTopicIds.perifrases,
@@ -34,6 +37,7 @@ export const verbosEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["perífrasis verbales", "ir a + infinitivo", "estar + gerundio"],
     skills: ["LC_H7"],
     order: 4,
+    minStudyMinutes: 45,
   },
   {
     id: verbosEspanholThematicUnitTopicIds.gustarESemelhantes,
@@ -42,6 +46,7 @@ export const verbosEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["gustar", "encantar", "doler"],
     skills: ["LC_H7"],
     order: 5,
+    minStudyMinutes: 30,
   },
   {
     id: verbosEspanholThematicUnitTopicIds.serEEstar,
@@ -50,5 +55,6 @@ export const verbosEspanholThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["ser", "estar"],
     skills: ["LC_H7"],
     order: 6,
+    minStudyMinutes: 45,
   },
 ];

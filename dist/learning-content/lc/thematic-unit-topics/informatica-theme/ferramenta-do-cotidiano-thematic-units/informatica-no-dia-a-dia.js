@@ -8,6 +8,7 @@ export const informaticaNoDiaADiaThematicUnitTopics = [
         keywords: ["equipamentos", "sistema operacional", "editor de texto", "planilha", "apresentação"],
         skills: ["LC_H29"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: informaticaNoDiaADiaThematicUnitTopicIds.trabalhoEEstudo,
@@ -16,6 +17,7 @@ export const informaticaNoDiaADiaThematicUnitTopics = [
         keywords: ["trabalho", "estudo", "arquivos", "organização"],
         skills: ["LC_H30"],
         order: 2,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=informatica-no-dia-a-dia.js.map

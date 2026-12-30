@@ -11,6 +11,7 @@ export const preconceitoEParodiaThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["estereótipo social", "discriminação", "ponto de vista"],
     skills: ["LC_H13", "LC_H15"],
     order: 1,
+    minStudyMinutes: 30,
   },
   // Fonte: proposta do projeto para a unidade do PCN+
   {
@@ -20,5 +21,6 @@ export const preconceitoEParodiaThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["paródia", "ironia", "humor", "intenção"],
     skills: ["LC_H16", "LC_H22"],
     order: 2,
+    minStudyMinutes: 30,
   },
 ];

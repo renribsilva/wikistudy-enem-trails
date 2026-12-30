@@ -8,6 +8,7 @@ export const funcoesDaLinguagemThematicUnitTopics = [
         keywords: ["referente", "emissor", "receptor", "apelo"],
         skills: ["LC_H19"],
         order: 1,
+        minStudyMinutes: 30,
     },
     {
         id: funcoesDaLinguagemThematicUnitTopicIds.poeticaFaticaMetalinguistica,
@@ -16,6 +17,7 @@ export const funcoesDaLinguagemThematicUnitTopics = [
         keywords: ["mensagem", "canal", "código", "metalinguagem"],
         skills: ["LC_H19"],
         order: 2,
+        minStudyMinutes: 30,
     },
     {
         id: funcoesDaLinguagemThematicUnitTopicIds.funcoesSociais,
@@ -24,6 +26,7 @@ export const funcoesDaLinguagemThematicUnitTopics = [
         keywords: ["intercompreensão", "representação", "integração", "internacionalização"],
         skills: ["LC_H19"],
         order: 3,
+        minStudyMinutes: 30,
     },
 ];
 //# sourceMappingURL=funcoes-da-linguagem.js.map

@@ -10,6 +10,7 @@ export const linguaFaladaEscritaThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["língua falada", "língua escrita", "modalidade gestual", "interação", "marcas de oralidade"],
     skills: ["LC_H25", "LC_H26"],
     order: 1,
+    minStudyMinutes: 45,
   },
   {
     id: linguaFaladaEscritaThematicUnitTopicIds.gramaticaNatural,
@@ -18,6 +19,7 @@ export const linguaFaladaEscritaThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["gramática internalizada", "automatização", "estranhamento", "redundância", "concordância"],
     skills: ["LC_H25", "LC_H27"],
     order: 2,
+    minStudyMinutes: 45,
   },
   {
     id: linguaFaladaEscritaThematicUnitTopicIds.linguaIdiomaLetramento,
@@ -26,5 +28,6 @@ export const linguaFaladaEscritaThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["linguagem", "língua", "idioma", "código", "alfabetização", "letramento"],
     skills: ["LC_H26", "LC_H27"],
     order: 3,
+    minStudyMinutes: 45,
   },
 ];

@@ -8,6 +8,7 @@ export const oracoesEConexaoThematicUnitTopics = [
         keywords: ["conjunctions", "linkers"],
         skills: ["LC_H7"],
         order: 1,
+        minStudyMinutes: 45,
     },
     {
         id: oracoesEConexaoThematicUnitTopicIds.condicionais,
@@ -16,6 +17,7 @@ export const oracoesEConexaoThematicUnitTopics = [
         keywords: ["conditionals", "if clauses"],
         skills: ["LC_H7"],
         order: 2,
+        minStudyMinutes: 45,
     },
     {
         id: oracoesEConexaoThematicUnitTopicIds.tagQuestions,
@@ -24,6 +26,7 @@ export const oracoesEConexaoThematicUnitTopics = [
         keywords: ["tag questions", "confirmação"],
         skills: ["LC_H7"],
         order: 3,
+        minStudyMinutes: 15,
     },
     {
         id: oracoesEConexaoThematicUnitTopicIds.additionsToRemarks,
@@ -32,6 +35,7 @@ export const oracoesEConexaoThematicUnitTopics = [
         keywords: ["so do I", "neither do I"],
         skills: ["LC_H7"],
         order: 4,
+        minStudyMinutes: 15,
     },
     {
         id: oracoesEConexaoThematicUnitTopicIds.alsoTooEither,
@@ -40,6 +44,7 @@ export const oracoesEConexaoThematicUnitTopics = [
         keywords: ["also", "too", "either", "neither", "nor"],
         skills: ["LC_H7"],
         order: 5,
+        minStudyMinutes: 15,
     },
 ];
 //# sourceMappingURL=oracoes-e-conexao.js.map

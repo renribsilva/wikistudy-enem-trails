@@ -10,6 +10,7 @@ export const generosTextuaisThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["função social", "finalidade comunicativa", "gênero textual", "gênero discursivo", "tema", "estrutura composicional", "estilo"],
     skills: ["LC_H18", "LC_H23"],
     order: 1,
+    minStudyMinutes: 45,
   },
   {
     id: generosTextuaisThematicUnitTopicIds.primariosESecundarios,
@@ -18,6 +19,7 @@ export const generosTextuaisThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["gêneros primários", "gêneros secundários", "jornalístico", "publicitário", "científico"],
     skills: ["LC_H18"],
     order: 2,
+    minStudyMinutes: 30,
   },
   {
     id: generosTextuaisThematicUnitTopicIds.digitaisESuportes,
@@ -26,6 +28,7 @@ export const generosTextuaisThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["gêneros digitais", "suporte", "revista", "lambe-lambe", "hipertextualidade"],
     skills: ["LC_H18"],
     order: 3,
+    minStudyMinutes: 30,
   },
   {
     id: generosTextuaisThematicUnitTopicIds.persuasaoEmCampanhas,
@@ -34,5 +37,6 @@ export const generosTextuaisThematicUnitTopics: ThematicUnitTopic[] = [
     keywords: ["publicidade", "propaganda", "campanha", "persuasão", "recursos verbais e não verbais", "mudança de comportamento"],
     skills: ["LC_H21"],
     order: 4,
+    minStudyMinutes: 30,
   },
 ];

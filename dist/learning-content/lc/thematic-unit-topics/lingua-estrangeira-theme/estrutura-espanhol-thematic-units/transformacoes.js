@@ -8,6 +8,7 @@ export const transformacoesEspanholThematicUnitTopics = [
         keywords: ["estilo directo", "estilo indirecto"],
         skills: ["LC_H7"],
         order: 1,
+        minStudyMinutes: 45,
     },
     {
         id: transformacoesEspanholThematicUnitTopicIds.vozPassivaESe,
@@ -16,6 +17,7 @@ export const transformacoesEspanholThematicUnitTopics = [
         keywords: ["voz pasiva", "se impersonal", "pasiva refleja"],
         skills: ["LC_H7"],
         order: 2,
+        minStudyMinutes: 45,
     },
 ];
 //# sourceMappingURL=transformacoes.js.map
