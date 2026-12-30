@@ -19,6 +19,10 @@ export * from "./learning-content/lc/index.js";
 // ============================================================
 export { getSkillCoverage, getCompetencyCoverage, getThemeCoverage, getStudyTime, } from "./progress/index.js";
 // ============================================================
+// METADADOS
+// ============================================================
+export { getMetadata } from "./metadata/index.js";
+// ============================================================
 // CONSULTAS — LEARNING CONTENT
 // ============================================================
 export { getModules, getModuleById, getThemes, getThemeById, getThemesByModule, getThematicUnits, getThematicUnitById, getThematicUnitsByTheme, getThematicUnitTopics, getThematicUnitTopicById, getThematicUnitTopicsByUnit, getThematicUnitTopicsByTheme, getThemeByThematicUnitTopic, getPrerequisiteUnits, } from "./queries/index.js";

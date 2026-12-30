@@ -65,6 +65,19 @@ export type {
 } from "./progress/index.js";
 
 // ============================================================
+// METADADOS
+// ============================================================
+
+export { getMetadata } from "./metadata/index.js";
+
+export type {
+  Metadata,
+  ModuleMetadata,
+  ThemeMetadata,
+  UnitMetadata,
+} from "./metadata/index.js";
+
+// ============================================================
 // CONSULTAS — LEARNING CONTENT
 // ============================================================
 

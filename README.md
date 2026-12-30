@@ -208,6 +208,23 @@ getStudyTime(filtro?)
 
 Soma os minutos dos tópicos, contando cada um uma só vez. O filtro aceita `moduleId`, `themeId`, `thematicUnitId`, `skill` e `language`, que podem ser combinados. Informe `language` para não somar os dois idiomas de língua estrangeira. As unidades de conceitos não têm tópicos e não entram no total.
 
+### Metadados
+
+```ts
+getMetadata(language?)
+```
+
+Retorna a versão, a referência e o total de módulos, temas, unidades temáticas, tópicos e minutos de estudo. Em `modules`, traz os mesmos números por módulo, tema e unidade temática:
+
+```ts
+const metadata = getMetadata("en");
+
+metadata.studyMinutes; // curso todo
+metadata.modules[0].themes[0].thematicUnits[0].counts.topics;
+```
+
+Os números são calculados a partir do conteúdo. Sem `language`, os dois idiomas de língua estrangeira entram nas somas.
+
 ### Idioma de língua estrangeira
 
 As unidades que valem para um só idioma têm `language` (`"en"` ou `"es"`). Passe o idioma do estudante em `language` para que as unidades do outro idioma fiquem fora da cobertura. Sem ele, todas entram.

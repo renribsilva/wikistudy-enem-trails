@@ -6,5 +6,7 @@ export { validateAllData, validateEnemMatrix, } from "./validation/index.js";
 export * from "./learning-content/lc/index.js";
 export { getSkillCoverage, getCompetencyCoverage, getThemeCoverage, getStudyTime, } from "./progress/index.js";
 export type { SkillCoverage, CompetencyCoverage, ThemeCoverage, ForeignLanguage, StudyTimeFilter, } from "./progress/index.js";
+export { getMetadata } from "./metadata/index.js";
+export type { Metadata, ModuleMetadata, ThemeMetadata, UnitMetadata, } from "./metadata/index.js";
 export { getModules, getModuleById, getThemes, getThemeById, getThemesByModule, getThematicUnits, getThematicUnitById, getThematicUnitsByTheme, getThematicUnitTopics, getThematicUnitTopicById, getThematicUnitTopicsByUnit, getThematicUnitTopicsByTheme, getThemeByThematicUnitTopic, getPrerequisiteUnits, } from "./queries/index.js";
 //# sourceMappingURL=index.d.ts.map
