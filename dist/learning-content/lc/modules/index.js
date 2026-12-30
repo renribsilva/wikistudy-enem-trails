@@ -19,4 +19,9 @@ export const educacaoFisicaModule = {
     title: "Educação Física",
     order: 4,
 };
+export const arteModule = {
+    id: lcModuleIds.arte,
+    title: "Arte",
+    order: 5,
+};
 //# sourceMappingURL=index.js.map

@@ -12,6 +12,15 @@ import {
   linguaEstrangeiraThemes,
   educacaoFisicaModule,
   educacaoFisicaThemes,
+  arteModule,
+  arteThemes,
+  fazerArtisticoThematicUnits,
+  apreciacaoDaArteThematicUnits,
+  arteNaSociedadeThematicUnits,
+  expressaoELinguagensDaArteThematicUnitTopics,
+  apreciarPesquisarEPreservarThematicUnitTopics,
+  diversidadeEValorDaArteThematicUnitTopics,
+  arteNoTempoThematicUnitTopics,
   praticasCorporaisThematicUnits,
   corpoSaudeThematicUnits,
   praticasDaCulturaCorporalThematicUnitTopics,
@@ -74,6 +83,7 @@ export const lcModules: Module[] = [
   linguaPortuguesaModule,
   linguaEstrangeiraModule,
   educacaoFisicaModule,
+  arteModule,
 ];
 
 export const lcThemes: Theme[] = [
@@ -81,6 +91,7 @@ export const lcThemes: Theme[] = [
   ...linguaPortuguesaThemes,
   ...linguaEstrangeiraThemes,
   ...educacaoFisicaThemes,
+  ...arteThemes,
 ];
 
 export const lcThematicUnits: ThematicUnit[] = [
@@ -97,6 +108,9 @@ export const lcThematicUnits: ThematicUnit[] = [
   ...estruturaEspanholThematicUnits,
   ...praticasCorporaisThematicUnits,
   ...corpoSaudeThematicUnits,
+  ...fazerArtisticoThematicUnits,
+  ...apreciacaoDaArteThematicUnits,
+  ...arteNaSociedadeThematicUnits,
 ];
 
 export const lcThematicUnitTopics: ThematicUnitTopic[] = [
@@ -137,6 +151,10 @@ export const lcThematicUnitTopics: ThematicUnitTopic[] = [
   ...atividadeFisicaESaudeThematicUnitTopics,
   ...corpoEMidiaThematicUnitTopics,
   ...linguagemCorporalEInclusaoThematicUnitTopics,
+  ...expressaoELinguagensDaArteThematicUnitTopics,
+  ...apreciarPesquisarEPreservarThematicUnitTopics,
+  ...diversidadeEValorDaArteThematicUnitTopics,
+  ...arteNoTempoThematicUnitTopics,
 ];
 
 deepFreeze(lcModules);

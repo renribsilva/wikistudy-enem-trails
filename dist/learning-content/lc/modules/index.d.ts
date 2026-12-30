@@ -3,4 +3,5 @@ export declare const conceptOfLanguagesModule: Module;
 export declare const linguaPortuguesaModule: Module;
 export declare const linguaEstrangeiraModule: Module;
 export declare const educacaoFisicaModule: Module;
+export declare const arteModule: Module;
 //# sourceMappingURL=index.d.ts.map

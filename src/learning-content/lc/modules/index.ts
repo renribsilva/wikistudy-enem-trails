@@ -24,3 +24,9 @@ export const educacaoFisicaModule: Module = {
   title: "Educação Física",
   order: 4,
 };
+
+export const arteModule: Module = {
+  id: lcModuleIds.arte,
+  title: "Arte",
+  order: 5,
+};

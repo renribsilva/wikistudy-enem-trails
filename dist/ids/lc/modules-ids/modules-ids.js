@@ -3,5 +3,6 @@ export const lcModuleIds = {
     linguaPortuguesa: "c84e2a91",
     linguaEstrangeira: "1298165c",
     educacaoFisica: "24be11d7",
+    arte: "250bf5fd",
 };
 //# sourceMappingURL=modules-ids.js.map
